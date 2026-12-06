@@ -116,6 +116,7 @@ for f in sorted(glob.glob(R + 'data/villages/*.json')):
                 k = sum(1 for r in rows if not flt or r.get(flt.get('col', ''), '') in flt.get('vals', []))
             except Exception: k = 0
         e['n'] += k or 0; e['places'][j['id']] = e['places'].get(j['id'], 0) + (k or 0)
+        e.setdefault('vcode', {}).setdefault(j['id'], (d.get('sources') or [{}])[0].get('code', ''))   # шифр дела этой деревни — для вести о новой деревне
 for g, e in G.items():
     ys = sorted(e['years']); yr = ys[0] if len(ys) == 1 else f'{ys[0]}–{ys[-1]}'
     if g == 'ani':
@@ -134,7 +135,23 @@ for g, e in G.items():
     pl, rc = forms(len(e['places']), *PL), forms(e['n'], *REC)
     dc = forms(e['docs'], ('документ', 'документа', 'документов'), ('дакумент', 'дакументы', 'дакументаў'), ('document', 'documents')) if e.get('docs') else {}
     items.append({'key': 'd:' + g, 'title': title, 'code': {l: ' · '.join(x for x in [code[l], dc.get(l), pl[l], rc[l]] if x) for l in pl}, 'href': href,
-                  'path': ['data/docs/' + x for x in sorted(e['folders'])]})
+                  'path': ['data/docs/' + x for x in sorted(e['folders'])], 'places': sorted(e['places'])})
+    # новая деревня в сборном документе (решение Артёма 06.12.2026): людям важно, что обновилась деревня, а не в каком она деле, —
+    # своя весть «<деревня> — <документ>» (ключ «d:<документ>#<id места>»), какой бы малой ни была прибавка. Деревни документа
+    # помнятся в added.json (places); новый документ целиком — одна весть документа, без вестей по деревням.
+    # Церковные документы (метрики, списки прихожан) — по-прежнему: пополнение — весть только при 200+ записях.
+    og = old.get('d:' + g)
+    if g != 'ani' and og and 'places' in og:
+        for vid in sorted(e['places']):
+            vk = f'd:{g}#{vid}'
+            if vk not in old and vid in og['places']: continue
+            vn = (V.get(vid) or {}).get('name') or {}
+            if not vn: continue
+            t = e['title']; low = lambda x: x[:1].lower() + x[1:] if x else x
+            vc = forms(e['places'][vid], *REC)
+            items.append({'key': vk, 'title': {l: f"{vn.get(l, vn.get('ru', ''))} — {low(short(t[l]))}, {yr}" for l in t},
+                          'code': {l: ' · '.join(x for x in [short(e['vcode'].get(vid) or e['code']), vc[l]] if x) for l in t},
+                          'href': 'derevnja.html?v=' + vid, 'path': ['data/docs/' + x for x in sorted(e['folders'])]})
 out = []
 for it in items:
     paths = it.pop('path'); paths = paths if isinstance(paths, list) else [paths]
@@ -149,7 +166,7 @@ out.sort(key=lambda x: x['date'], reverse=True)
 # у каждого документа должен быть указан, кто прислал (решение автора 05.12.2026: иначе «Возный» пишет «привезено» без имени
 # Без подписи — не страшно (вести без имени); выдумывать отправителя нельзя. Новая весть без подписи — просто сообщение в выводе.
 def _podpis(x):
-    m = re.search(r'derevnja\.html\?v=([^&#]+)', x.get('href', '')); tk = x['key'][2:] if x['key'].startswith('d:') else ''
+    m = re.search(r'derevnja\.html\?v=([^&#]+)', x.get('href', '')); tk = x['key'][2:].split('#')[0] if x['key'].startswith('d:') else ''
     try:
         if m:
             w = json.load(open(R + f'data/villages/{m.group(1)}.json', encoding='utf-8'))
