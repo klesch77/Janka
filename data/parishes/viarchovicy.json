@@ -13,9 +13,9 @@
  "rite": "east",
  "panorama": "img/viarchovicy-panorama.webp",
  "description": {
-  "ru": "Православный приход в деревне Верховичи Брестского уезда Гродненской губернии (Высоколитовское благочиние; ныне Каменецкий район), церковь святителя Николая Чудотворца. Деревни прихода: Каленковичи, Бушмичи, Подбурье, Радевичи, Ювсичи, Березовка; у невест встречаются и деревни других приходов. Индекс составлен вручную Макарием по метрической книге 1883 года (ЛГИА, ф. 605, оп. 20, д. 660): браки, смерти и 10 крещений.",
-  "be": "Праваслаўная парафія ў вёсцы Вярховічы Брэсцкага павета Гродзенскай губерні (Высокалітоўскае благачынне; цяпер Камянецкі раён), царква свяціцеля Мікалая Цудатворца. Вёскі парафіі: Каленкавічы, Бушмічы, Падбур’е, Радзевічы, Юўсічы, Беразоўка; у нявест сустракаюцца і вёскі іншых парафій. Індэкс складзены ўручную Макарыем па метрычнай кнізе 1883 года (ЛДГА, ф. 605, воп. 20, спр. 660): шлюбы, смерці і 10 хрышчэнняў.",
-  "en": "Orthodox parish in the village of Viarchovičy, Brest district, Hrodna province (Vysokaje deanery; now Kamianiec district), church of St Nicholas the Wonderworker. Parish villages: Kalenkavičy, Bušmičy, Padbur’je, Radzievičy, Juŭsičy, Bierazoŭka; brides also come from villages of other parishes. The index was compiled by hand by Makary from the metric book of 1883 (LVIA, f. 605, op. 20, d. 660): marriages, deaths and 10 baptisms."
+  "ru": "Православный приход в деревне Верховичи Брестского уезда Гродненской губернии (Высоколитовское благочиние; ныне Каменецкий район), церковь святителя Николая Чудотворца. Деревни прихода: Каленковичи, Бушмичи, Подбурье, Радевичи, Ювсичи, Березовка; у невест встречаются и деревни других приходов. Индекс составлен вручную Макарием по метрической книге 1883 года (ЛГИА, ф. 605, оп. 20, д. 660): браки, смерти и 10 крещений. Смерти 1884 года из того же дела — 94 записи, тоже вручную Макарием.",
+  "be": "Праваслаўная парафія ў вёсцы Вярховічы Брэсцкага павета Гродзенскай губерні (Высокалітоўскае благачынне; цяпер Камянецкі раён), царква свяціцеля Мікалая Цудатворца. Вёскі парафіі: Каленкавічы, Бушмічы, Падбур’е, Радзевічы, Юўсічы, Беразоўка; у нявест сустракаюцца і вёскі іншых парафій. Індэкс складзены ўручную Макарыем па метрычнай кнізе 1883 года (ЛДГА, ф. 605, воп. 20, спр. 660): шлюбы, смерці і 10 хрышчэнняў. Смерці 1884 года з той жа справы — 94 запісы, таксама ўручную Макарыем.",
+  "en": "Orthodox parish in the village of Viarchovičy, Brest district, Hrodna province (Vysokaje deanery; now Kamianiec district), church of St Nicholas the Wonderworker. Parish villages: Kalenkavičy, Bušmičy, Padbur’je, Radzievičy, Juŭsičy, Bierazoŭka; brides also come from villages of other parishes. The index was compiled by hand by Makary from the metric book of 1883 (LVIA, f. 605, op. 20, d. 660): marriages, deaths and 10 baptisms. Deaths of 1884 from the same file — 94 entries, also indexed by hand by Makary."
  },
  "records": {
   "kreshchenija": "data/parishes/viarchovicy/kreshchenija.csv",
@@ -49,8 +49,8 @@
  "sources": [
   {
    "code": "LVIA, ф. 605, оп. 20, д. 660",
-   "years": "1883",
-   "records": "крещения 10, браки 37, погребения 98",
+   "years": "1883–1884",
+   "records": "крещения 10, браки 37, погребения 98 (1883) и 94 (1884)",
    "link": ""
   },
   {
@@ -67,9 +67,9 @@
    "sex": "m",
    "sec": "records",
    "what": {
-    "ru": "метрические книги 1880, 1883",
-    "be": "метрычныя кнігі 1880, 1883",
-    "en": "metric books, 1880, 1883"
+    "ru": "метрические книги 1880, 1883, 1884",
+    "be": "метрычныя кнігі 1880, 1883, 1884",
+    "en": "metric books, 1880, 1883, 1884"
    },
    "uid": "gkWuzVmKqGUYsnp3KeWV0FIUuYo1"
   }

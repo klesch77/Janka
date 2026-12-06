@@ -3001,11 +3001,11 @@
   "lat": 52.4711,
   "lng": 23.511,
   "coverage": 1,
-  "years": "1880, 1883",
+  "years": "1880, 1883, 1884",
   "stats": {
    "b": 10,
    "m": 37,
-   "d": 196
+   "d": 290
   },
   "icon": "img/viarchovicy-icon.webp",
   "page": true,
