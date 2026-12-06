@@ -28,6 +28,10 @@ for p in S:
     if p.get('nameNow'): j['nameNow'] = p['nameNow']
     if p.get('region'): j['region'] = p['region']
     if p.get('osmId'): j['osmId'] = p['osmId']
+    if os.path.exists(f):   # истории деревни (06.12.2026) — не терять при пересборке
+        old = json.load(open(f, encoding='utf-8'))
+        for k in ('history', 'histSenders', 'historyPeople'):
+            if old.get(k): j[k] = old[k]
     json.dump(j, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 json.dump(V, open(VP, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(f'mesta-ruchnye: {len(S)} мест, новых {n}')

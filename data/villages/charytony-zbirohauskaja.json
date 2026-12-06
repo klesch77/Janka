@@ -1,0 +1,81 @@
+{
+ "id": "charytony-zbirohauskaja",
+ "name": {
+  "ru": "Харитоны",
+  "be": "Харытоны",
+  "en": "Charytony"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Харитоны Харытоны Charytony Грицук Hryciuk",
+ "docs": [],
+ "lat": 52.14867,
+ "lng": 23.86231,
+ "region": {
+  "ru": "Збироговская волость, Кобринский уезд",
+  "be": "Збірогаўская воласць, Кобрынскі павет",
+  "en": "Zbirohaŭ volost, Kobryn district"
+ },
+ "osmId": "242980205",
+ "history": [
+  {
+   "id": "charytony-1868-1",
+   "date": "1868–1869",
+   "source": "НИАБ в Гродно, ф. 1, оп. 27, д. 2259, лл. 1–3 · расшифровка ИИ (Gemini Neon)",
+   "title": {
+    "ru": "Прошение Осипа Грицука о сыне-рекруте",
+    "be": "Прашэнне Восіпа Грыцука пра сына-рэкрута",
+    "en": "Józef Hryciuk’s petition for his conscripted son"
+   },
+   "teaser": {
+    "ru": "В 1868 году крестьянин Осип Грицук из Харитон просил на высочайшее имя вернуть сына Леона, будто бы неправильно отданного в рекруты в 1866 году. Прошение оставили без последствий.",
+    "be": "У 1868 годзе селянін Восіп Грыцук з Харытон прасіў на імя імператара вярнуць сына Лявона, нібыта няправільна аддадзенага ў рэкруты ў 1866 годзе. Прашэнне пакінулі без наступстваў.",
+    "en": "In 1868 the peasant Józef Hryciuk of Charytony petitioned the Emperor to return his son Leon, allegedly wrongly conscripted in 1866. The petition was left without consequence."
+   },
+   "text": {
+    "ru": "На обложке дела: «Канцелярия Гродненского губернатора, стол 4. Дело № 886 по отношению статс-секретаря у принятия прошений об оставлении без последствий всеподданнейшего прошения крестьянина Осипа Грицука по делу о неправильной будто бы сдаче в рекруты сына его в 1866 году». Позднейшая приписка: «по прошению крестьянина Грицука об освобождении от военной службы его сына». Дело начато 9 декабря 1868 года, окончено 14 марта 1869 года.\n\nОсип Грицук, крестьянин деревни Харитоны Збироговской волости Кобринского уезда, просил на высочайшее имя вернуть ему сына Леона — по его словам, сына отдали в рекруты в 1866 году неправильно.\n\n5 декабря 1868 года статс-секретарь его императорского величества у принятия прошений князь Долгорукий (№ 9654) написал гродненскому губернатору: объявить Осипу Грицуку под подписку, что прошение оставлено без последствий. На просьбу об этом, поданную раньше по начальству, ему следует ждать решения, а в ходатайстве держаться установленного порядка и правил, «из которых изъятия не допускаются» (л. 1). В губернаторской канцелярии письмо получено 9 декабря.\n\n12 декабря 1868 года (№ 14602) губернатор предписал Кобринскому уездному полицейскому управлению объявить это Грицуку под подписку, а подписку прислать для приобщения к делам канцелярии (лл. 2–3, отпуск).",
+    "be": "На вокладцы справы: «Канцылярыя гродзенскага губернатара, стол 4. Справа № 886 па зносінах статс-сакратара па прыняцці прашэнняў аб пакінутым без наступстваў вернападданым прашэнні селяніна Восіпа Грыцука ў справе пра нібыта няправільную здачу ў рэкруты яго сына ў 1866 годзе». Пазнейшая прыпіска: «па прашэнні селяніна Грыцука аб вызваленні ад вайсковай службы яго сына». Справа пачата 9 снежня 1868 года, скончана 14 сакавіка 1869 года.\n\nВосіп Грыцук, селянін вёскі Харытоны Збірогаўскай воласці Кобрынскага павета, прасіў на імя імператара вярнуць яму сына Лявона — паводле яго слоў, сына аддалі ў рэкруты ў 1866 годзе няправільна.\n\n5 снежня 1868 года статс-сакратар яго імператарскай вялікасці па прыняцці прашэнняў князь Даўгарукі (№ 9654) напісаў гродзенскаму губернатару: аб’явіць Восіпу Грыцуку пад подпіс, што прашэнне пакінута без наступстваў. На просьбу пра гэта, пададзеную раней па начальстве, яму трэба чакаць рашэння, а ў хадайніцтве трымацца ўстаноўленага парадку і правілаў, з якіх выключэнняў не дапускаецца (л. 1). У губернатарскай канцылярыі ліст атрыманы 9 снежня.\n\n12 снежня 1868 года (№ 14602) губернатар загадаў Кобрынскаму павятоваму паліцэйскаму ўпраўленню аб’явіць гэта Грыцуку пад подпіс, а подпіс даслаць для далучэння да спраў канцылярыі (лл. 2–3, адпуск).",
+    "en": "The file cover reads: Chancellery of the Governor of Hrodna, desk 4, file no. 886, on the letter of the State Secretary for the Receipt of Petitions that the petition to the Emperor by the peasant Józef (Osip) Hryciuk, concerning the allegedly wrongful conscription of his son in 1866, be left without consequence. A later note adds: on the peasant Hryciuk’s petition to release his son from military service. The file was opened on 9 December 1868 and closed on 14 March 1869.\n\nJózef Hryciuk, a peasant of the village of Charytony in Zbirohaŭ volost, Kobryn district, petitioned the Emperor to have his son Leon returned to him: in his words, the son had been wrongly given up as a recruit in 1866.\n\nOn 5 December 1868 the State Secretary for the Receipt of Petitions, Prince Dolgorukov (no. 9654), wrote to the Governor of Hrodna: Hryciuk was to be informed, against his signature, that the petition had been left without consequence. He was to await a decision on the request he had already filed through the authorities, and to follow the established procedure and rules, from which no exceptions are allowed (f. 1). The Governor’s chancellery received the letter on 9 December.\n\nOn 12 December 1868 (no. 14602) the Governor instructed the Kobryn district police to inform Hryciuk against his signature and to send the signed acknowledgement for the chancellery’s files (ff. 2–3, file copy)."
+   }
+  }
+ ],
+ "histSenders": [
+  {
+   "name": "Александр (@aleksandr26)",
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13",
+   "sex": "m",
+   "sec": "hist",
+   "what": "сканы дела НИАБ в Гродно, ф. 1, оп. 27, д. 2259 (1868–1869)"
+  }
+ ],
+ "historyPeople": [
+  {
+   "name": "Осип Грицук",
+   "alt": "Осип Грицук Восіп Грыцук Józef Hryciuk Hrycuk",
+   "role": {
+    "ru": "крестьянин, отец; проситель",
+    "be": "селянін, бацька; праситель",
+    "en": "peasant, father; petitioner"
+   },
+   "place": "д. Харитоны",
+   "date": "1868",
+   "leaf": "лл. 1–3"
+  },
+  {
+   "name": "Леон Грицук",
+   "alt": "Леон Лявон Грицук Грыцук Leon Hryciuk Hrycuk",
+   "role": {
+    "ru": "сын; отдан в рекруты в 1866",
+    "be": "сын; аддадзены ў рэкруты ў 1866",
+    "en": "son; conscripted in 1866"
+   },
+   "place": "д. Харитоны",
+   "date": "1866",
+   "leaf": "лл. 1–3"
+  }
+ ]
+}

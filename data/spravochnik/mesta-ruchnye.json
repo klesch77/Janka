@@ -12929,6 +12929,30 @@
    "alt": "Глушки Глушок Глушкі Hluški Hłuszki",
    "osmId": "242982741",
    "volost": "svislackaja"
+  },
+  {
+   "id": "charytony-zbirohauskaja",
+   "name": {
+    "ru": "Харитоны",
+    "be": "Харытоны",
+    "en": "Charytony"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Збироговская волость, Кобринский уезд",
+    "be": "Збірогаўская воласць, Кобрынскі павет",
+    "en": "Zbirohaŭ volost, Kobryn district"
+   },
+   "lat": 52.14867,
+   "lng": 23.86231,
+   "parish": null,
+   "alt": "Харитоны Харытоны Charytony Грицук Hryciuk",
+   "osmId": "242980205",
+   "volost": "zbirohauskaja"
   }
  ]
 }

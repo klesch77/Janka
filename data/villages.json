@@ -68203,5 +68203,31 @@
    "be": "Вялікадолецкая воласць, Барысаўскі павет",
    "en": "Vialikadoleckaja volost, Barysaŭski district"
   }
+ },
+ {
+  "id": "charytony-zbirohauskaja",
+  "name": {
+   "ru": "Харитоны",
+   "be": "Харытоны",
+   "en": "Charytony"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.14867,
+  "lng": 23.86231,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Харитоны Харытоны Charytony Грицук Hryciuk",
+  "manual": true,
+  "region": {
+   "ru": "Збироговская волость, Кобринский уезд",
+   "be": "Збірогаўская воласць, Кобрынскі павет",
+   "en": "Zbirohaŭ volost, Kobryn district"
+  },
+  "osmId": "242980205"
  }
 ]
