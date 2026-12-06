@@ -13,23 +13,33 @@
  "rite": "east",
  "panorama": "img/astryna-panorama.webp",
  "description": {
-  "ru": "Православная церковь в местечке Острино Лидского уезда Виленской губернии; в записях — Острино, Пелевцы, Кривцы и другие деревни. Браки 1875–1894 годов из книги Остринской церкви о браке (ф. 916, оп. 3, д. 3). Частичные выписки: выписаны отдельные записи, не вся книга, свидетели не записывались. Если записи здесь нет, это не значит, что её нет в книге.",
-  "be": "Праваслаўная царква ў мястэчку Астрына Лідскага павета Віленскай губерні; у запісах — Астрына, Пелеўцы, Крыўцы і іншыя вёскі. Шлюбы 1875–1894 гадоў з кнігі Астрынскай царквы пра шлюб (ф. 916, воп. 3, спр. 3). Частковыя выпіскі: выпісаныя асобныя запісы, не ўся кніга, сведкі не запісваліся. Калі запісу тут няма, гэта не значыць, што яго няма ў кнізе.",
-  "en": "Orthodox church in the town of Astryna, Lida district, Vilna governorate; the entries mention Astryna, Pieleŭcy, Kryŭcy and other villages. Marriages of 1875–1894 from the marriage register of the Astryna church (f. 916, inv. 3, file 3). Partial extracts: individual entries, not the whole book; witnesses were not copied. If an entry is not here, it may still be in the book."
+  "ru": "Православная (Преображенская) церковь в местечке Острино Лидского уезда Виленской губернии; в записях — Острино, Пелевцы, Кривцы и другие деревни. Рождения 1845 и 1866 годов, смерть 1866 года (ф. 916, оп. 1, д. 2 и д. 16) и браки 1875–1894 годов (ф. 916, оп. 3, д. 3). Частичные выписки: выписаны отдельные записи, не вся книга. Если записи здесь нет, это не значит, что её нет в книге.",
+  "be": "Праваслаўная (Праабражэнская) царква ў мястэчку Астрына Лідскага павета Віленскай губерні; у запісах — Астрына, Пелеўцы, Крыўцы і іншыя вёскі. Нараджэнні 1845 і 1866 гадоў, смерць 1866 года (ф. 916, воп. 1, спр. 2 і спр. 16) і шлюбы 1875–1894 гадоў (ф. 916, воп. 3, спр. 3). Частковыя выпіскі: выпісаныя асобныя запісы, не ўся кніга. Калі запісу тут няма, гэта не значыць, што яго няма ў кнізе.",
+  "en": "Orthodox (Transfiguration) church in the town of Astryna, Lida district, Vilna governorate; the entries mention Astryna, Pieleŭcy, Kryŭcy and other villages. Births of 1845 and 1866, a death of 1866 (f. 916, inv. 1, files 2 and 16) and marriages of 1875–1894 (f. 916, inv. 3, file 3). Partial extracts: individual entries, not the whole book. If an entry is not here, it may still be in the book."
  },
  "records": {
-  "braki": "data/parishes/astryna/braki.csv"
+  "kreshchenija": "data/parishes/astryna/kreshchenija.csv",
+  "braki": "data/parishes/astryna/braki.csv",
+  "pogrebenija": "data/parishes/astryna/pogrebenija.csv"
  },
  "downloads": [
   {
+   "label": "CSV: крещения",
+   "href": "data/parishes/astryna/kreshchenija.csv"
+  },
+  {
    "label": "CSV: браки",
    "href": "data/parishes/astryna/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/astryna/pogrebenija.csv"
   }
  ],
  "chartNote": {
-  "ru": "частичные выписки, только браки",
-  "be": "частковыя выпіскі, толькі шлюбы",
-  "en": "partial extracts, marriages only"
+  "ru": "частичные выписки",
+  "be": "частковыя выпіскі",
+  "en": "partial extracts"
  },
  "finds": [],
  "sources": [
@@ -37,6 +47,18 @@
    "code": "НИАБ в Гродно, ф. 916, оп. 3, д. 3",
    "years": "1875–1894",
    "records": "браки 13",
+   "link": ""
+  },
+  {
+   "code": "НИАБ в Гродно, ф. 916, оп. 1, д. 2",
+   "years": "1845",
+   "records": "крещения 2",
+   "link": ""
+  },
+  {
+   "code": "НИАБ в Гродно, ф. 916, оп. 1, д. 16",
+   "years": "1866",
+   "records": "крещения 2, погребения 1",
    "link": ""
   }
  ],
@@ -47,9 +69,9 @@
    "sex": "m",
    "sec": "records",
    "what": {
-    "ru": "метрические книги 1875–1894",
-    "be": "метрычныя кнігі 1875–1894",
-    "en": "metric books, 1875–1894"
+    "ru": "метрические книги 1845–1894",
+    "be": "метрычныя кнігі 1845–1894",
+    "en": "metric books, 1845–1894"
    },
    "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
   }

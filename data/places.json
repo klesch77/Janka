@@ -3920,7 +3920,7 @@
   "stats": {
    "b": 0,
    "m": 28,
-   "d": 0
+   "d": 30
   },
   "icon": "img/jacviesk-icon.webp",
   "page": true,
@@ -3953,11 +3953,11 @@
   "lat": 53.7309,
   "lng": 24.5314,
   "coverage": 1,
-  "years": "1875–1894",
+  "years": "1845–1894",
   "stats": {
-   "b": 0,
+   "b": 4,
    "m": 13,
-   "d": 0
+   "d": 1
   },
   "icon": "img/astryna-icon.webp",
   "page": true,
@@ -3995,5 +3995,33 @@
    "hh": 251,
    "places": 18
   }
+ },
+ {
+  "id": "lida-kasciol",
+  "name": {
+   "ru": "Лида",
+   "be": "Ліда",
+   "en": "Lida"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рыма-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.8916,
+  "lng": 25.3023,
+  "coverage": 1,
+  "years": "1912–1913",
+  "stats": {
+   "b": 2,
+   "m": 0,
+   "d": 0
+  },
+  "icon": "img/lida-kasciol-icon.webp",
+  "page": true,
+  "alt": "Лида Ліда Lida Lida костёл касцёл kościół фарный фарны Лидский костёл",
+  "selective": true,
+  "vypiski": true
  }
 ]

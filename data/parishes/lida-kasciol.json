@@ -1,0 +1,57 @@
+{
+ "id": "lida-kasciol",
+ "name": {
+  "ru": "Лида",
+  "be": "Ліда",
+  "en": "Lida"
+ },
+ "church": {
+  "ru": "Римско-католический костёл · Лидский уезд",
+  "be": "Рыма-каталіцкі касцёл · Лідскі павет",
+  "en": "Roman Catholic church · Lida district"
+ },
+ "rite": "latin",
+ "panorama": "img/lida-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический (фарный) костёл в Лиде, Лидский уезд Виленской губернии. Рождения 1912–1913 годов из книги Лидского костёла о рождении 1911–1913 годов (ф. 293, оп. 3, д. 9). Частичные выписки: выписаны отдельные записи, не вся книга. Если записи здесь нет, это не значит, что её нет в книге.",
+  "be": "Рыма-каталіцкі (фарны) касцёл у Лідзе, Лідскі павет Віленскай губерні. Нараджэнні 1912–1913 гадоў з кнігі Лідскага касцёла пра нараджэнні 1911–1913 гадоў (ф. 293, воп. 3, спр. 9). Частковыя выпіскі: выпісаныя асобныя запісы, не ўся кніга. Калі запісу тут няма, гэта не значыць, што яго няма ў кнізе.",
+  "en": "Roman Catholic (parish) church in Lida, Lida district, Vilna governorate. Births of 1912–1913 from the Lida church register of births, 1911–1913 (f. 293, inv. 3, file 9). Partial extracts: individual entries, not the whole book. If an entry is not here, it may still be in the book."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/lida-kasciol/kreshchenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/lida-kasciol/kreshchenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "частичные выписки, только рождения",
+  "be": "частковыя выпіскі, толькі нараджэнні",
+  "en": "partial extracts, births only"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ в Гродно, ф. 293, оп. 3, д. 9",
+   "years": "1912–1913",
+   "records": "крещения 2",
+   "link": ""
+  }
+ ],
+ "alt": "Лида Ліда Lida Lida костёл касцёл kościół фарный фарны Лидский костёл",
+ "senders": [
+  {
+   "name": "Jan Kabay",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1912–1913",
+    "be": "метрычныя кнігі 1912–1913",
+    "en": "metric books, 1912–1913"
+   },
+   "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+  }
+ ]
+}
