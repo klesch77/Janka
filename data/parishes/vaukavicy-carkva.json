@@ -1,0 +1,56 @@
+{
+ "id": "vaukavicy-carkva",
+ "name": {
+  "ru": "Волковичи",
+  "be": "Ваўковічы",
+  "en": "Vaŭkovičy"
+ },
+ "church": {
+  "ru": "Волковичская церковь · Новогрудский уезд",
+  "be": "Ваўковіцкая царква · Навагрудскі павет",
+  "en": "Church of Vaŭkovičy · Navahrudak district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Православная церковь в Волковичах Новогрудского уезда (в 1920–1930-е — Новогрудский повят); в записях — Брольники, Баратин, Куписк, Омневичи, Несутычи и другие деревни. Браки 1921–1941 годов из книги Волковичской церкви о браках 1920–1943 годов (ф. 1826, оп. 1, д. 11). Частичные выписки: выписаны отдельные записи, не вся книга. Если записи здесь нет, это не значит, что её нет в книге.",
+  "be": "Праваслаўная царква ў Ваўковічах Навагрудскага павета (у 1920–1930-я — Навагрудскі павет Польшчы); у запісах — Брольнікі, Барацін, Куписк, Амневічы, Несутычы і іншыя вёскі. Шлюбы 1921–1941 гадоў з кнігі Ваўковіцкай царквы пра шлюбы 1920–1943 гадоў (ф. 1826, воп. 1, спр. 11). Частковыя выпіскі: выпісаныя асобныя запісы, не ўся кніга. Калі запісу тут няма, гэта не значыць, што яго няма ў кнізе.",
+  "en": "Orthodox church in Vaŭkovičy, Navahrudak district (Nowogródek county in the 1920s–1930s); the entries mention Brolniki, Baracin, Kupisk, Amnievičy, Niesutyčy and other villages. Marriages of 1921–1941 from the Vaŭkovičy church register of marriages, 1920–1943 (f. 1826, inv. 1, file 11). Partial extracts: individual entries, not the whole book. If an entry is not here, it may still be in the book."
+ },
+ "records": {
+  "braki": "data/parishes/vaukavicy-carkva/braki.csv"
+ },
+ "downloads": [
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/vaukavicy-carkva/braki.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "частичные выписки, только браки",
+  "be": "частковыя выпіскі, толькі шлюбы",
+  "en": "partial extracts, marriages only"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ в Гродно, ф. 1826, оп. 1, д. 11",
+   "years": "1921–1941",
+   "records": "браки 13",
+   "link": ""
+  }
+ ],
+ "alt": "Волковичи Ваўковічы Vaŭkovičy Wołkowicze Волковичская церковь Брольники Баратин Новик Вербицкий Кареличи",
+ "senders": [
+  {
+   "name": "Jan Kabay",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1921–1941",
+    "be": "метрычныя кнігі 1921–1941",
+    "en": "metric books, 1921–1941"
+   },
+   "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+  }
+ ]
+}

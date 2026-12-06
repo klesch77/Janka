@@ -1,0 +1,56 @@
+{
+ "id": "svislac-kasciol",
+ "name": {
+  "ru": "Свислочь",
+  "be": "Свіслач",
+  "en": "Svislač"
+ },
+ "church": {
+  "ru": "Свислочский костёл · Волковысский уезд",
+  "be": "Свіслацкі касцёл · Ваўкавыскі павет",
+  "en": "Svislač Catholic church · Vaŭkavysk district"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический костёл в местечке Свислочь Волковысского уезда Гродненской губернии. Смерть 1877 года из книги Свислочского костёла о смерти 1866–1887 годов (ф. 1809, оп. 2, д. 2). Точка на карте — местечко, место костёла не уточнено. Частичные выписки: выписаны отдельные записи, не вся книга. Если записи здесь нет, это не значит, что её нет в книге.",
+  "be": "Рыма-каталіцкі касцёл у мястэчку Свіслач Ваўкавыскага павета Гродзенскай губерні. Смерць 1877 года з кнігі Свіслацкага касцёла пра смерці 1866–1887 гадоў (ф. 1809, воп. 2, спр. 2). Кропка на карце — мястэчка, месца касцёла не ўдакладнена. Частковыя выпіскі: выпісаныя асобныя запісы, не ўся кніга. Калі запісу тут няма, гэта не значыць, што яго няма ў кнізе.",
+  "en": "Roman Catholic church in the town of Svislač, Vaŭkavysk district, Hrodna governorate. A death of 1877 from the Svislač church register of deaths, 1866–1887 (f. 1809, inv. 2, file 2). The map point is the town; the site of the church is not established. Partial extracts: individual entries, not the whole book. If an entry is not here, it may still be in the book."
+ },
+ "records": {
+  "pogrebenija": "data/parishes/svislac-kasciol/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/svislac-kasciol/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "частичные выписки, только смерти",
+  "be": "частковыя выпіскі, толькі смерці",
+  "en": "partial extracts, deaths only"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ в Гродно, ф. 1809, оп. 2, д. 2",
+   "years": "1877",
+   "records": "погребения 1",
+   "link": ""
+  }
+ ],
+ "alt": "Свислочь Свіслач Svislač Swisłocz Свислочский костёл Свіслацкі касцёл",
+ "senders": [
+  {
+   "name": "Jan Kabay",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1877",
+    "be": "метрычныя кнігі 1877",
+    "en": "metric books, 1877"
+   },
+   "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+  }
+ ]
+}

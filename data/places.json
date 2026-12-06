@@ -3918,7 +3918,7 @@
   "coverage": 1,
   "years": "1824–1912",
   "stats": {
-   "b": 0,
+   "b": 52,
    "m": 28,
    "d": 30
   },
@@ -3955,9 +3955,9 @@
   "coverage": 1,
   "years": "1845–1894",
   "stats": {
-   "b": 4,
-   "m": 13,
-   "d": 1
+   "b": 13,
+   "m": 16,
+   "d": 7
   },
   "icon": "img/astryna-icon.webp",
   "page": true,
@@ -4054,5 +4054,61 @@
    "hh": 88,
    "places": 4
   }
+ },
+ {
+  "id": "vaukavicy-carkva",
+  "name": {
+   "ru": "Волковичи",
+   "be": "Ваўковічы",
+   "en": "Vaŭkovičy"
+  },
+  "church": {
+   "ru": "Волковичская церковь",
+   "be": "Ваўковіцкая царква",
+   "en": "Church of Vaŭkovičy"
+  },
+  "rite": "east",
+  "lat": 53.5841,
+  "lng": 25.956,
+  "coverage": 1,
+  "years": "1921–1941",
+  "stats": {
+   "b": 0,
+   "m": 13,
+   "d": 0
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Волковичи Ваўковічы Vaŭkovičy Wołkowicze Волковичская церковь Брольники Баратин Новик Вербицкий Кареличи",
+  "selective": true,
+  "vypiski": true
+ },
+ {
+  "id": "svislac-kasciol",
+  "name": {
+   "ru": "Свислочь",
+   "be": "Свіслач",
+   "en": "Svislač"
+  },
+  "church": {
+   "ru": "Свислочский костёл",
+   "be": "Свіслацкі касцёл",
+   "en": "Svislač Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.0372,
+  "lng": 24.0955,
+  "coverage": 1,
+  "years": "1877",
+  "stats": {
+   "b": 0,
+   "m": 0,
+   "d": 1
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Свислочь Свіслач Svislač Swisłocz Свислочский костёл Свіслацкі касцёл",
+  "selective": true,
+  "vypiski": true
  }
 ]
