@@ -13,9 +13,9 @@
  "rite": "east",
  "panorama": "img/michalova-carkva-panorama.webp",
  "description": {
-  "ru": "Униатская церковь в селе Михалёво (Michałewo) Бобруйского повета (Бортниковская волость; ныне Бобруйский район). В индексе — копии метрических книг 1799–1816 годов (НИАБ, ф. 136, оп. 13, д. 710): крещения, браки и погребения, записи на польском языке; 1801 года в деле нет. Индекс составлен с помощью ИИ, записи переданы в написании книги, «(?)» — неуверенное чтение.",
-  "be": "Уніяцкая царква ў сяле Міхалёва (Michałewo) Бабруйскага павета (Бортнікаўская воласць; цяпер Бабруйскі раён). У індэксе — копіі метрычных кніг 1799–1816 гадоў (НГАБ, ф. 136, воп. 13, спр. 710): хрышчэнні, шлюбы і пахаванні, запісы па-польску; 1801 года ў справе няма. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі, «(?)» — няўпэўненае чытанне.",
-  "en": "A Uniate church in the village of Michalova (Michałewo), Babrujsk district (Bortniki volost; today Babrujsk district). The index covers copies of the metric books for 1799–1816 (NIAB, f. 136, inv. 13, file 710): baptisms, marriages and burials, recorded in Polish; 1801 is missing from the file. The index was made with the help of AI; records keep the spelling of the book, “(?)” marks an uncertain reading."
+  "ru": "Униатская церковь в селе Михалёво (Michałewo) Бобруйского повета (Бортниковская волость; ныне Бобруйский район). В индексе — копии метрических книг 1799–1816 годов (НИАБ, ф. 136, оп. 13, д. 710): крещения, браки и погребения, записи на польском языке; 1801 года в деле нет. Индекс составлен ИИ (Claude Opus), у каждой записи — ссылка на кадр FamilySearch («Лист»), записи переданы в написании книги, «(?)» — неуверенное чтение.",
+  "be": "Уніяцкая царква ў сяле Міхалёва (Michałewo) Бабруйскага павета (Бортнікаўская воласць; цяпер Бабруйскі раён). У індэксе — копіі метрычных кніг 1799–1816 гадоў (НГАБ, ф. 136, воп. 13, спр. 710): хрышчэнні, шлюбы і пахаванні, запісы па-польску; 1801 года ў справе няма. Індэкс складзены ШІ (Claude Opus), у кожнага запісу — спасылка на кадр FamilySearch («Ліст»), запісы перададзены ў напісанні кнігі, «(?)» — няўпэўненае чытанне.",
+  "en": "A Uniate church in the village of Michalova (Michałewo), Babrujsk district (Bortniki volost; today Babrujsk district). The index covers copies of the metric books for 1799–1816 (NIAB, f. 136, inv. 13, file 710): baptisms, marriages and burials, recorded in Polish; 1801 is missing from the file. The index was made by AI (Claude Opus), each record links to its FamilySearch image (“Sheet”); records keep the spelling of the book, “(?)” marks an uncertain reading."
  },
  "chartNote": {
   "ru": "1801 года в деле нет",
@@ -55,7 +55,7 @@
   {
    "code": "НИАБ, ф. 136, оп. 13, д. 710",
    "years": "1799–1816",
-   "records": "крещения 705, браки 206, погребения 579",
+   "records": "крещения 705, браки 206, погребения 579 · ИИ-индекс (Claude Opus)",
    "link": ""
   }
  ],
