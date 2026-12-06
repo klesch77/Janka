@@ -6,6 +6,7 @@
    в шапке у «Почты» — число непрочитанных. */
 const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
 const S = {
+  tagCopy: L3('Скопировать тег', 'Скапіяваць тэг', 'Copy tag'), tagCopied: L3('скопировано ✓', 'скапіявана ✓', 'copied ✓'),
   att: L3('Прикрепить файл', 'Прымацаваць файл', 'Attach a file'),
   attHint: L3('Excel, Word или картинка (скриншот, фото) — до 5 файлов, до 5 МБ каждый; картинки сжимаются сами.', 'Excel, Word або карцінка (скрыншот, фота) — да 5 файлаў, да 5 МБ кожны; карцінкі сціскаюцца самі.', 'Excel, Word or an image (screenshot, photo) — up to 5 files, 5 MB each; images are compressed automatically.'),
   attUp: L3('загружается…', 'загружаецца…', 'uploading…'), attRm: L3('убрать', 'прыбраць', 'remove'),
@@ -360,15 +361,27 @@ function render() {
   if (th) bindThread(th);
   setBadge(M.threads.reduce((s, t) => s + t.unread, 0), M.u.uid);
 }
+/* @тег собеседника рядом с именем — нажать, чтобы скопировать (06.12.2026). Теги — из владельцев (loadOwners, кэш) */
+const tagBtn = (uid) => (uid ? `<button type="button" class="ml-tag" data-tag-uid="${esc(uid)}" hidden></button>` : '');
+async function fillTags(root) {
+  const bs = root.querySelectorAll('.ml-tag[data-tag-uid]'); if (!bs.length) return;
+  const o = await loadOwners().catch(() => null), P = (o && o.people) || {};
+  bs.forEach((b) => {
+    const tg = (P[b.dataset.tagUid] || {}).tag; if (!tg) return;
+    b.textContent = '@' + tg; b.title = S.tagCopy; b.hidden = false;
+    b.onclick = async () => { try { await navigator.clipboard.writeText('@' + tg); } catch (e) { const r = document.createRange(); r.selectNodeContents(b); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); return; }
+      b.textContent = S.tagCopied; b.classList.add('ok'); setTimeout(() => { b.textContent = '@' + tg; b.classList.remove('ok'); }, 1400); };
+  });
+}
 function thread(t) {
   const about = t.letters.map((l) => l.target).filter(Boolean)[0];
   return `<a href="pochta.html" class="ml-back linkbtn">${esc(S.back)}</a>
     <header class="ml-head"><h2>${esc(t.subject || S.noSubj)}</h2>
-      <p>${esc(S.with)} <b>${esc(t.otherName || '—')}</b> · ${t.letters.length} ${esc(nLet(t.letters.length))}${about ? ` · <span class="ml-about" data-tg="${esc(about)}"></span>` : ''}
+      <p>${esc(S.with)} <b>${esc(t.otherName || '—')}</b>${tagBtn(t.other)} · ${t.letters.length} ${esc(nLet(t.letters.length))}${about ? ` · <span class="ml-about" data-tg="${esc(about)}"></span>` : ''}
         ${M.filter === 'trash' ? `<button type="button" class="linkbtn ml-rest">${esc(S.restoreT)}</button> <button type="button" class="linkbtn danger ml-delt">${esc(S.foreverT)}</button>`
           : `<button type="button" class="linkbtn danger ml-delt">${esc(S.delT)}</button>`}</p></header>
     <div class="ml-msgs">${t.letters.map((l) => `<article class="ml-msg${l.in ? '' : ' mine'}${l.wasNew ? ' new' : ''}" data-id="${esc(l.id)}">
-        <p class="ml-meta"><span class="ml-av sm">${initial(l.in ? l.fromName : M.u.displayName)}</span><b>${esc(l.in ? (l.fromName || '—') : S.You)}</b> <span>→ ${esc(l.in ? S.toYou : (l.toName || '—'))}</span><time>${esc(fmt(l.createdAt))}</time>
+        <p class="ml-meta"><span class="ml-av sm">${initial(l.in ? l.fromName : M.u.displayName)}</span><b>${esc(l.in ? (l.fromName || '—') : S.You)}</b>${l.in ? tagBtn(l.fromUid) : ''} <span>→ ${esc(l.in ? S.toYou : (l.toName || '—'))}</span><time>${esc(fmt(l.createdAt))}</time>
           ${M.filter === 'trash' ? `<small class="ml-left">${esc(S.left(Math.max(1, Math.ceil((l[mine(l, 'trash')] + TRASH_MS - Date.now()) / 864e5))))}</small>
             <button type="button" class="linkbtn" data-rest>${esc(S.restore)}</button> <button type="button" class="linkbtn danger" data-del>${esc(S.forever)}</button>`
             : `<button type="button" class="linkbtn danger" data-del>${esc(S.del)}</button>`}</p>
@@ -398,7 +411,7 @@ function bindThread(t) {
     redo(T ? forget : toTrash, t.letters);
   });
   const rt = v.querySelector('.ml-rest'); if (rt) rt.addEventListener('click', () => redo(unTrash, t.letters));
-  bindFiles(v);
+  bindFiles(v); fillTags(v);
   const f = v.querySelector('.ml-reply'), AT = f ? attachBox(f, M.u) : null;
   if (f) f.addEventListener('submit', async (ev) => {
     ev.preventDefault();

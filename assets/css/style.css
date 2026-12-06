@@ -1294,3 +1294,7 @@ b.hit { font-weight: 700; color: var(--ink); }
 .ach-st img, .ach-st i { width: 20px; height: 20px; border-radius: 50%; border: 2px solid var(--paper, #fdfbf5); object-fit: cover; margin-left: -6px; font-style: normal; font-size: 12px; text-align: center; line-height: 16px; background: var(--line2); }
 .ach-st img:first-child, .ach-st i:first-child { margin-left: 0; }
 .ach-st b { margin-left: 4px; font-size: 12px; font-weight: 600; color: var(--muted); }
+/* @тег собеседника в почте — нажать, чтобы скопировать (06.12.2026) */
+.ml-tag { margin-left: 6px; padding: 0 6px; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--muted); font: inherit; font-size: 0.85em; cursor: copy; vertical-align: baseline; }
+.ml-tag:hover { color: var(--accent, #2a6f74); border-color: currentColor; }
+.ml-tag.ok { color: #3b7a3b; border-color: #3b7a3b; }
