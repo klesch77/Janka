@@ -1,0 +1,21 @@
+{
+ "key": "rymki-carkva-20261206-174711",
+ "doc": "rymki-carkva",
+ "credit": [
+  {
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2",
+   "coins": 253,
+   "why": "исповедная ведомость 1915: 4919 строк ИИ (Gemini Neon), 1 за 10, и 42 строк сверено вручную, 1 за 3; прислали вдвоём, поровну",
+   "place": "p:rymki-carkva",
+   "rows": 2481
+  },
+  {
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1",
+   "coins": 253,
+   "why": "исповедная ведомость 1915: 4919 строк ИИ (Gemini Neon), 1 за 10, и 42 строк сверено вручную, 1 за 3; прислали вдвоём, поровну",
+   "place": "p:rymki-carkva",
+   "rows": 2480
+  }
+ ],
+ "appoint": []
+}
