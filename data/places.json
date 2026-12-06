@@ -4158,5 +4158,32 @@
   "icon": null,
   "page": true,
   "alt": "Верховичи Вярховічы Vierchavičy Wierzchowicze Verkhovichi церковь царква умершие 1884 Брестский"
+ },
+ {
+  "id": "smilavicy-kasciol",
+  "name": {
+   "ru": "Смиловичи",
+   "be": "Смілавічы",
+   "en": "Smiłavičy"
+  },
+  "church": {
+   "ru": "Костёл",
+   "be": "Касцёл",
+   "en": "Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.7518,
+  "lng": 28.0095,
+  "coverage": 1,
+  "years": "1827–1858",
+  "stats": {
+   "b": 0,
+   "m": 182,
+   "d": 0
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Смиловичи Смілавічы Smiłowicze Smiłavičy Smilovichi Смиловичский костёл касцёл kościół Игуменский уезд",
+  "selective": true
  }
 ]

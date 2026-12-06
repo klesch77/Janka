@@ -1,0 +1,26 @@
+{
+ "key": "smilavicy-kasciol-20261206-160030",
+ "doc": "smilavicy-kasciol",
+ "credit": [
+  {
+   "uid": "Qq1TUy9QUBd9dQ3bhSBnqgImdw42",
+   "coins": 30,
+   "why": "метрические книги 1827–1858 (вручную): 182 уникальных строк, 1 за 3; прислали вдвоём, поровну",
+   "place": "p:smilavicy-kasciol",
+   "rows": 91
+  },
+  {
+   "uid": "JoixMuY2YmaSOXLx38cTQFMrUq63",
+   "coins": 30,
+   "why": "метрические книги 1827–1858 (вручную): 182 уникальных строк, 1 за 3; прислали вдвоём, поровну",
+   "place": "p:smilavicy-kasciol",
+   "rows": 91
+  }
+ ],
+ "appoint": [
+  {
+   "land": "p:smilavicy-kasciol",
+   "uid": "Qq1TUy9QUBd9dQ3bhSBnqgImdw42"
+  }
+ ]
+}

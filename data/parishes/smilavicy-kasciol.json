@@ -1,0 +1,62 @@
+{
+ "id": "smilavicy-kasciol",
+ "name": {
+  "ru": "Смиловичи",
+  "be": "Смілавічы",
+  "en": "Smiłavičy"
+ },
+ "church": {
+  "ru": "Смиловичский костёл · Игуменский уезд",
+  "be": "Смілавіцкі касцёл · Ігуменскі павет",
+  "en": "Catholic church, Smiłavičy · Ihumen district"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический костёл в местечке Смиловичи Игуменского уезда Минской губернии; среди мест жениха и невесты — Смиловичи, Старино, Корзуны, Дукорщина, Журавковичи, Заполье, Смоленка, Верхлес, Снежки, Убель и другие. Индекс выборочный: выписки из метрических книг о браках 1827–1858 годов. Индекс составлен вручную, записи переданы в написании источника.",
+  "be": "Рымска-каталіцкі касцёл у мястэчку Смілавічы Ігуменскага павета Мінскай губерні; сярод месцаў жаніха і нявесты — Смілавічы, Старына, Карзуны, Дукоршчына, Жураўковічы, Заполле, Смаленка, Верхлес, Снежкі, Убель і іншыя. Індэкс выбарачны: выпіскі з метрычных кніг аб шлюбах 1827–1858 гадоў. Індэкс складзены ўручную, запісы перададзены ў напісанні крыніцы.",
+  "en": "Roman Catholic church in the town of Smiłavičy, Ihumen district, Minsk province; grooms and brides came from Smiłavičy, Staryna, Karzuny, Dukorščyna, Žuraŭkovičy, Zapollie and other villages. Selective index: extracts from marriage registers, 1827–1858. Indexed manually; records are given as spelled in the source."
+ },
+ "records": {
+  "braki": "data/parishes/smilavicy-kasciol/braki.csv"
+ },
+ "downloads": [],
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 1234, оп. 1, д. 3",
+   "years": "1827–1858",
+   "records": "браки 182",
+   "link": ""
+  }
+ ],
+ "alt": "Смиловичи Смілавічы Smiłowicze Smiłavičy Smilovichi Смиловичский костёл касцёл kościół Игуменский уезд",
+ "senders": [
+  {
+   "name": "Ирина",
+   "sex": "f",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1827–1858",
+    "be": "метрычныя кнігі 1827–1858",
+    "en": "metric books, 1827–1858"
+   },
+   "uid": "Qq1TUy9QUBd9dQ3bhSBnqgImdw42"
+  },
+  {
+   "name": "Игорь",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1827–1858",
+    "be": "метрычныя кнігі 1827–1858",
+    "en": "metric books, 1827–1858"
+   },
+   "uid": "JoixMuY2YmaSOXLx38cTQFMrUq63"
+  }
+ ],
+ "chartNote": {
+  "ru": "выписки из метрик о браках 1827–1858 (выборочный индекс)",
+  "be": "выпіскі з метрык аб шлюбах 1827–1858 (выбарачны індэкс)",
+  "en": "extracts from marriage registers, 1827–1858 (selective index)"
+ }
+}
