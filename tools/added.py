@@ -204,8 +204,11 @@ print(len(out)); [print(x['date'][:16], x['title']['ru'], '|', x['code']['ru']) 
 import subprocess, sys
 for t in ('mesta_ruchnye.py', 'poisk_index.py', 'uezdy.py', 'dokumenty.py', 'revizii_svod.py', 'tablicy.py', 'mesta_vybor.py'): subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), t)])
 # указатель поиска data/poisk/idx.json — последним (нужны все запасные копии); без Chrome/playwright — пропускаем с предупреждением
+# 06.12.2026: указатель больше не хранится в репозитории (перерос 100 МБ — предел GitHub); поиск на сайте строит сервер из своей базы
+# (server/poisk/stroit.py). Собирать его здесь нужно только для проверки поиска на своём компьютере (JANKA_LOCAL): JANKA_POISK=1.
 try:
+    if os.environ.get('JANKA_POISK') != '1': raise RuntimeError('не нужен — поиск строит сервер; для локальной проверки JANKA_POISK=1')
     import playwright  # noqa: F401
     subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'poisk_build.py')], check=True)
 except Exception as e:
-    print('ВНИМАНИЕ: указатель поиска не пересобран (' + str(e) + ') — поиск возьмёт старый data/poisk/idx.json')
+    print('указатель поиска не собирается: ' + str(e))

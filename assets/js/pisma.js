@@ -365,11 +365,13 @@ function render() {
   if (th) bindThread(th);
   setBadge(M.threads.reduce((s, t) => s + t.unread, 0), M.u.uid);
 }
-/* @тег собеседника рядом с именем — нажать, чтобы скопировать (06.12.2026). Теги — из владельцев (loadOwners, кэш) */
+/* @тег собеседника рядом с именем — нажать, чтобы скопировать (06.12.2026) */
 const tagBtn = (uid) => (uid ? `<button type="button" class="ml-tag" data-tag-uid="${esc(uid)}" hidden></button>` : '');
 async function fillTags(root) {
   const bs = root.querySelectorAll('.ml-tag[data-tag-uid]'); if (!bs.length) return;
-  const o = await loadOwners().catch(() => null), P = (o && o.people) || {};
+  /* теги — из «Люди» через person (у владельцев тегов нет; 06.12.2026), по 20 человек за раз */
+  const ids = [...new Set([...bs].map((b) => b.dataset.tagUid))].slice(0, 20);
+  const r = await window.JankaApi('person', { uids: ids }).catch(() => null), P = (r && r.people) || {};
   bs.forEach((b) => {
     const tg = (P[b.dataset.tagUid] || {}).tag; if (!tg) return;
     b.textContent = '@' + tg; b.title = S.tagCopy; b.hidden = false;
