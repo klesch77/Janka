@@ -54,11 +54,11 @@
   document.title = `${title} — Янка | Janka`;
   const doc = '<svg class="vh" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z M14 3v4h4 M9 12h6 M9 16h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
   $('hero').innerHTML = `<div><h1>${esc(title)}</h1><p>${doc}${esc([kind, `${fmt(d.n)} ${plural(d.n, [L3('запись', 'запіс', 'record'), L3('записи', 'запісы', 'records'), L3('записей', 'запісаў', 'records')])}`, d.places.length ? `${d.places.length} ${plural(d.places.length, [L3('место', 'месца', 'place'), L3('места', 'месцы', 'places'), L3('мест', 'месцаў', 'places')])}` : ''].filter(Boolean).join(' · '))}</p></div>`;
-  /* «✎ Название документа» — авторам документа, держателям его мест и великому князю (сервер проверяет сам) */
+  /* ✎ названия документа — всем вошедшим; без одобрения — тем, кто прислал документ (сервер проверяет сам) */
   (async () => {
     const ctx = await window.JankaReady; const u = ctx && ctx.auth.currentUser; if (!u || !window.JankaApi) return;
-    const me = O0 && O0.people && O0.people[u.uid];
-    if (!((d.owners || []).includes(u.uid) || (me && me.rank === 'великий князь'))) return;
+    /* предложить новое название может каждый вошедший (06.12.2026, Артём): как любая правка на сайте — на рассмотрение;
+       кто прислал документ, держатель его мест и великий князь — сразу (сервер решает сам и отвечает pending) */
     /* маленький ✎ сразу после названия (06.12.2026, Артём: вместо полосы «✎ Название документа» под подзаголовком) */
     const a = document.createElement('span'); a.className = 'dk-title-ed';
     const tl = L3('Изменить название документа', 'Змяніць назву дакумента', 'Edit the document title');
