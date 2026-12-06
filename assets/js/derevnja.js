@@ -57,8 +57,10 @@
       <div class="mem-text"><p>${esc(pick(h.teaser))}</p></div>
       <p class="mem-by">${esc(h.date || '')}${h.date ? ' · ' : ''}<a href="#hist-${esc(h.id)}">${esc(L3h('Читать полностью →', 'Чытаць цалкам →', 'Read in full →'))}</a></p></article>`).join('');
     $('hist-sec').hidden = false;
-    $('hist-title').textContent = L3h('История', 'Гісторыя', 'History');
-    $('hist-list').innerHTML = (v.histSenders && v.histSenders.length ? senderLine(v.histSenders) : '') + v.history.map((h) => `<article class="hist-item" id="hist-${esc(h.id)}"><h3>${esc(pick(h.title))}</h3>
+    $('hist-title').textContent = L3h('Истории', 'Гісторыі', 'Stories');
+    /* подпись «Историей поделился» — над карточками, а не ячейкой сетки (06.12.2026: карточка уезжала вправо) */
+    if (v.histSenders && v.histSenders.length) $('hist-title').insertAdjacentHTML('afterend', senderLine(v.histSenders));
+    $('hist-list').innerHTML = v.history.map((h) => `<article class="hist-item" id="hist-${esc(h.id)}"><h3>${esc(pick(h.title))}</h3>
       <p class="hist-meta">${esc([h.date, h.source].filter(Boolean).join(' · '))}</p><div class="hist-text">${paras(pick(h.text))}</div></article>`).join('');
     if (location.hash.startsWith('#hist-')) setTimeout(() => { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }, 300);
   }

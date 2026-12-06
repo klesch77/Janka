@@ -1298,3 +1298,11 @@ b.hit { font-weight: 700; color: var(--ink); }
 .ml-tag { margin-left: 6px; padding: 0 6px; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--muted); font: inherit; font-size: 0.85em; cursor: copy; vertical-align: baseline; }
 .ml-tag:hover { color: var(--accent, #2a6f74); border-color: currentColor; }
 .ml-tag.ok { color: #3b7a3b; border-color: #3b7a3b; }
+/* почта: «важное» (06.12.2026) — флажок у письма, ветка с важным красноватая в списке */
+.ml-th.flag { background: #fbecea; box-shadow: inset 3px 0 0 #b5443a; }
+.ml-th.flag.cur { background: #f6dedb; }
+.ml-fl { color: #b5443a; }
+.ml-flag { border: 0; background: transparent; color: var(--muted); font-size: 16px; line-height: 1; padding: 0 4px; cursor: pointer; opacity: .55; }
+.ml-flag:hover { opacity: 1; color: #b5443a; }
+.ml-flag.on { color: #b5443a; opacity: 1; }
+.ml-msg.flag { box-shadow: inset 3px 0 0 #b5443a; background: #fdf3f2; }

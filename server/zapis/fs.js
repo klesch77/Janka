@@ -43,6 +43,7 @@ module.exports = function (psql, lit, verifyIdToken) {
   const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
   const affected = (o, n) => [...new Set([...Object.keys(o), ...Object.keys(n)])].filter((k) => !same(o[k], n[k]));
   const STORY_KEYS = ['target', 'targetName', 'title', 'text', 'authorUid', 'authorName', 'status', 'createdAt', 'lang'];
+  /* flagT / flagF — «важное» своей стороны (06.12.2026): ставит и снимает только сам получатель / отправитель */
   const LETTER_KEYS = ['fromUid', 'fromName', 'toUid', 'toName', 'subject', 'thread', 'text', 'target', 'createdAt', 'read', 'files'];
   /* вложения письма (06.12.2026): до 5 файлов, загруженных этим же человеком (таблица vlozhenija, server/api/vlozhenija.py) */
   const filesOk = (a, f) => {
@@ -80,8 +81,8 @@ module.exports = function (psql, lit, verifyIdToken) {
         && n.fromUid === a.uid && str(n.toUid) && n.toUid.length > 0 && n.toUid.length <= 60 && n.toUid !== a.uid && n.read === false
         && isTs(n.createdAt) && n.createdAt.__ts === now && str(n.text) && n.text.length >= 2 && n.text.length <= 3000
         && str(n.fromName) && n.fromName.length <= 80 && str(n.toName) && n.toName.length <= 80 && str(n.target) && n.target.length <= 120 && filesOk(a, n.files),
-      update: (a, id, r, n) => signedIn(a) && ((r.toUid === a.uid && hasOnly(Object.fromEntries(affected(r, n).map((k) => [k, 1])), ['read', 'trashT', 'goneT']))
-        || (r.fromUid === a.uid && hasOnly(Object.fromEntries(affected(r, n).map((k) => [k, 1])), ['trashF', 'goneF']))),
+      update: (a, id, r, n) => signedIn(a) && ((r.toUid === a.uid && hasOnly(Object.fromEntries(affected(r, n).map((k) => [k, 1])), ['read', 'trashT', 'goneT', 'flagT']))
+        || (r.fromUid === a.uid && hasOnly(Object.fromEntries(affected(r, n).map((k) => [k, 1])), ['trashF', 'goneF', 'flagF']))),
       delete: (a, id, r) => signedIn(a) && (r.fromUid === a.uid || r.toUid === a.uid),
     },
   };

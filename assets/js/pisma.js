@@ -6,6 +6,7 @@
    в шапке у «Почты» — число непрочитанных. */
 const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
 const S = {
+  flag: L3('Важное', 'Важнае', 'Important'), flagOn: L3('Пометить как важное', 'Пазначыць як важнае', 'Mark as important'), flagOff: L3('Снять пометку «важное»', 'Зняць пазнаку «важнае»', 'Unmark important'),
   tagCopy: L3('Скопировать тег', 'Скапіяваць тэг', 'Copy tag'), tagCopied: L3('скопировано ✓', 'скапіявана ✓', 'copied ✓'),
   att: L3('Прикрепить файл', 'Прымацаваць файл', 'Attach a file'),
   attHint: L3('Excel, Word или картинка (скриншот, фото) — до 5 файлов, до 5 МБ каждый; картинки сжимаются сами.', 'Excel, Word або карцінка (скрыншот, фота) — да 5 файлаў, да 5 МБ кожны; карцінкі сціскаюцца самі.', 'Excel, Word or an image (screenshot, photo) — up to 5 files, 5 MB each; images are compressed automatically.'),
@@ -289,10 +290,12 @@ function group(all) {
   });
   const threads = Object.values(T).map((t) => {
     const last = t.letters[t.letters.length - 1];
-    return { ...t, last, unread: t.letters.filter((l) => l.in && !l.read).length, root: t.letters[0].thread || t.letters[0].id };
+    return { ...t, last, unread: t.letters.filter((l) => l.in && !l.read).length, flag: t.letters.some((l) => l[mine(l, 'flag')]), root: t.letters[0].thread || t.letters[0].id };
   }).sort((x, y) => sec(y.last) - sec(x.last));
   return threads;
 }
+/* «важное» (06.12.2026): флажок у письма — своя сторона (flagT у получателя, flagF у отправителя), ветка с важным — красноватая в списке */
+const setFlag = (l, on) => F.updateDoc(F.doc(db, 'letters', l.id), { [mine(l, 'flag')]: on ? Date.now() : F.deleteField() });
 const curList = () => (M.filter === 'trash' ? M.trash : M.threads);
 async function mailPage(box, u) {
   M.box = box; M.u = u;
@@ -340,16 +343,17 @@ function render() {
     cur.unread = 0;
   }
   const unreadAll = M.threads.reduce((s, t) => s + t.unread, 0);
-  const list = M.filter === 'trash' ? M.trash : M.threads.filter((t) => M.filter === 'all' || t.unread);
+  const list = M.filter === 'trash' ? M.trash : M.threads.filter((t) => M.filter === 'all' || (M.filter === 'flag' ? t.flag : t.unread));
+  const flagN = M.threads.filter((t) => t.flag).length;
   const th = curList().find((t) => t.key === M.cur);
   M.box.innerHTML = `<div class="ml-bar">
       <button type="button" class="al-main ml-new"><img src="img/pismo.webp" alt="">${esc(S.newL)}</button>
-      <div class="ml-flt" role="group">${[['all', S.all], ['unread', S.unread + (unreadAll ? ` · ${unreadAll}` : '')], ['trash', S.trash + (M.trashN ? ` · ${M.trashN}` : '')]].map(([k, n]) => `<button type="button" data-f="${k}" aria-pressed="${M.filter === k}">${esc(n)}</button>`).join('')}</div>
+      <div class="ml-flt" role="group">${[['all', S.all], ['unread', S.unread + (unreadAll ? ` · ${unreadAll}` : '')], ['flag', '⚑ ' + S.flag + (flagN ? ` · ${flagN}` : '')], ['trash', S.trash + (M.trashN ? ` · ${M.trashN}` : '')]].map(([k, n]) => `<button type="button" data-f="${k}" aria-pressed="${M.filter === k}">${esc(n)}</button>`).join('')}</div>
     </div>
     <div class="ml-cols${th ? ' has-cur' : ''}">
-      <ul class="ml-list">${M.filter === 'trash' ? `<li class="ml-tnote">${esc(S.trashNote)}</li>` : ''}${list.length ? list.map((t) => `<li><a href="pochta.html?t=${encodeURIComponent(t.key)}" data-k="${esc(t.key)}" class="ml-th${t.key === M.cur ? ' cur' : ''}${t.unread ? ' unr' : ''}">
+      <ul class="ml-list">${M.filter === 'trash' ? `<li class="ml-tnote">${esc(S.trashNote)}</li>` : ''}${list.length ? list.map((t) => `<li><a href="pochta.html?t=${encodeURIComponent(t.key)}" data-k="${esc(t.key)}" class="ml-th${t.key === M.cur ? ' cur' : ''}${t.unread ? ' unr' : ''}${t.flag && M.filter !== 'trash' ? ' flag' : ''}">
           <span class="ml-av">${initial(t.otherName)}</span>
-          <span class="ml-th-b"><span class="ml-th-top"><b>${esc(t.otherName || '—')}</b><time>${esc(fmt(t.last.createdAt, true))}</time></span>
+          <span class="ml-th-b"><span class="ml-th-top"><b>${t.flag && M.filter !== 'trash' ? '<span class="ml-fl" aria-label="важное">⚑</span> ' : ''}${esc(t.otherName || '—')}</b><time>${esc(fmt(t.last.createdAt, true))}</time></span>
             <span class="ml-subj">${esc(t.subject || S.noSubj)}${t.letters.length > 1 ? ` <small>· ${t.letters.length}</small>` : ''}</span>
             <span class="ml-snip">${t.last.in ? '' : esc(S.you) + ': '}${esc(t.last.text.replace(/\s+/g, ' ').slice(0, 90))}</span></span>
           ${t.unread ? `<span class="ml-n">${t.unread}</span>` : ''}</a></li>`).join('') : (M.filter === 'trash' ? `<li class="ml-empty"><p>${esc(S.trashNone)}</p></li>` : `<li class="ml-empty"><p>${esc(S.none)}</p><p class="ml-hint">${esc(S.noneHint)}</p></li>`)}</ul>
@@ -380,11 +384,11 @@ function thread(t) {
       <p>${esc(S.with)} <b>${esc(t.otherName || '—')}</b>${tagBtn(t.other)} · ${t.letters.length} ${esc(nLet(t.letters.length))}${about ? ` · <span class="ml-about" data-tg="${esc(about)}"></span>` : ''}
         ${M.filter === 'trash' ? `<button type="button" class="linkbtn ml-rest">${esc(S.restoreT)}</button> <button type="button" class="linkbtn danger ml-delt">${esc(S.foreverT)}</button>`
           : `<button type="button" class="linkbtn danger ml-delt">${esc(S.delT)}</button>`}</p></header>
-    <div class="ml-msgs">${t.letters.map((l) => `<article class="ml-msg${l.in ? '' : ' mine'}${l.wasNew ? ' new' : ''}" data-id="${esc(l.id)}">
+    <div class="ml-msgs">${t.letters.map((l) => `<article class="ml-msg${l.in ? '' : ' mine'}${l.wasNew ? ' new' : ''}${l[mine(l, 'flag')] ? ' flag' : ''}" data-id="${esc(l.id)}">
         <p class="ml-meta"><span class="ml-av sm">${initial(l.in ? l.fromName : M.u.displayName)}</span><b>${esc(l.in ? (l.fromName || '—') : S.You)}</b>${l.in ? tagBtn(l.fromUid) : ''} <span>→ ${esc(l.in ? S.toYou : (l.toName || '—'))}</span><time>${esc(fmt(l.createdAt))}</time>
           ${M.filter === 'trash' ? `<small class="ml-left">${esc(S.left(Math.max(1, Math.ceil((l[mine(l, 'trash')] + TRASH_MS - Date.now()) / 864e5))))}</small>
             <button type="button" class="linkbtn" data-rest>${esc(S.restore)}</button> <button type="button" class="linkbtn danger" data-del>${esc(S.forever)}</button>`
-            : `<button type="button" class="linkbtn danger" data-del>${esc(S.del)}</button>`}</p>
+            : `<button type="button" class="ml-flag${l[mine(l, 'flag')] ? ' on' : ''}" data-flag title="${esc(l[mine(l, 'flag')] ? S.flagOff : S.flagOn)}" aria-pressed="${!!l[mine(l, 'flag')]}">⚑</button> <button type="button" class="linkbtn danger" data-del>${esc(S.del)}</button>`}</p>
         ${l.subject && l.subject !== t.subject ? `<p class="ml-s2">${esc(l.subject)}</p>` : ''}
         <div class="pis-text">${paras(l.text)}</div>${filesHtml(l)}</article>`).join('')}</div>
     ${M.filter === 'trash' ? '' : M.u.emailVerified ? `<form class="ml-reply"><textarea name="t" rows="4" maxlength="3000" required placeholder="${esc(S.replyPh)}"></textarea>
@@ -404,6 +408,11 @@ function bindThread(t) {
   v.querySelectorAll('[data-del]').forEach((b) => b.addEventListener('click', () => {
     if (T && !confirm(S.foreverQ)) return;
     redo(T ? forget : toTrash, [byId(b)]);
+  }));
+  v.querySelectorAll('[data-flag]').forEach((b) => b.addEventListener('click', async () => {
+    const l = byId(b), on = !l[mine(l, 'flag')]; b.disabled = true;
+    try { await setFlag(l, on); if (on) l[mine(l, 'flag')] = Date.now(); else delete l[mine(l, 'flag')]; t.flag = t.letters.some((x) => x[mine(x, 'flag')]); go(M.cur); }
+    catch (e) { b.disabled = false; alert(S.errTrash); }
   }));
   v.querySelectorAll('[data-rest]').forEach((b) => b.addEventListener('click', () => redo(unTrash, [byId(b)])));
   v.querySelector('.ml-delt').addEventListener('click', () => {

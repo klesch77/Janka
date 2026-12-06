@@ -59,7 +59,7 @@
       <div class="mem-text"><p>${esc(pick(h.teaser))}</p></div>
       <p class="mem-by">${esc(h.date || '')}${h.date ? ' · ' : ''}<a href="#hist-${esc(h.id)}">${esc(L3h('Читать полностью →', 'Чытаць цалкам →', 'Read in full →'))}</a></p></article>`).join('');
     $('hist-sec').hidden = false;
-    $('hist-title').textContent = L3h('История', 'Гісторыя', 'History');
+    $('hist-title').textContent = L3h('Истории', 'Гісторыі', 'Stories');
     $('hist-list').innerHTML = hist.map((h) => `<article class="hist-item" id="hist-${esc(h.id)}"><h3>${esc(pick(h.title))}</h3>
       <p class="hist-meta">${esc([h.date, h.source].filter(Boolean).join(' · '))}</p><div class="hist-text">${paras(pick(h.text))}</div></article>`).join('');
   }
