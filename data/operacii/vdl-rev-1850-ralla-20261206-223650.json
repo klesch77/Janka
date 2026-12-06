@@ -1,0 +1,16 @@
+{
+ "key": "vdl-rev-1850-ralla-20261206-223650",
+ "doc": "vdl-rev-1850",
+ "credit": [],
+ "appoint": [
+  {
+   "land": "v:rajive-vdl-rev",
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13",
+   "op": "remove"
+  },
+  {
+   "land": "v:ralla-vialikadoleckaja",
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13"
+  }
+ ]
+}

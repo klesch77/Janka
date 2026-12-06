@@ -68170,19 +68170,19 @@
   }
  },
  {
-  "id": "rajive-vdl-rev",
+  "id": "ralla-vialikadoleckaja",
   "name": {
-   "ru": "Раиве (?)",
-   "be": "Раіве (?)",
-   "en": "Rajivie (?)"
+   "ru": "Ралья",
+   "be": "Ралля",
+   "en": "Ralla"
   },
   "kind": {
    "ru": "деревня",
    "be": "вёска",
    "en": "village"
   },
-  "lat": null,
-  "lng": null,
+  "lat": 55.099,
+  "lng": 28.322017,
   "parish": null,
   "revisions": [
    {
@@ -68197,11 +68197,11 @@
    }
   ],
   "page": true,
-  "alt": "Раиве (?) Раіве (?) Rajivie (?) Раиве",
+  "alt": "Ралья Ралля Ralla Раиве Ральве застенок Ралья",
   "region": {
-   "ru": "Борисовский уезд",
-   "be": "Барысаўскі павет",
-   "en": "Barysaŭski district"
+   "ru": "Велико-Долецкая волость, Борисовский уезд",
+   "be": "Вялікадолецкая воласць, Барысаўскі павет",
+   "en": "Vialikadoleckaja volost, Barysaŭski district"
   }
  }
 ]

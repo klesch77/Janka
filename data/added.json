@@ -1,5 +1,21 @@
 [
  {
+  "key": "d:Ревизская сказка государственных крестьян Велико-Долецкого сельского общества#ralla-vialikadoleckaja",
+  "title": {
+   "ru": "Ралья — ревизская сказка государственных крестьян Велико-Долецкого сельского общества, 1850",
+   "be": "Ралля — рэвізская казка дзяржаўных сялян Вялікадолецкага сельскага таварыства, 1850",
+   "en": "Ralla — revision list of the state peasants of the Vialikija Dolcy rural community, 1850"
+  },
+  "code": {
+   "ru": "НИАБ, ф. 333, оп. 9, д. 408 · 18 записей",
+   "be": "НИАБ, ф. 333, оп. 9, д. 408 · 18 запісаў",
+   "en": "НИАБ, ф. 333, оп. 9, д. 408 · 18 entries"
+  },
+  "href": "derevnja.html?v=ralla-vialikadoleckaja",
+  "date": "2026-12-06T22:37:21+01:00",
+  "n": 18
+ },
+ {
   "key": "d:Ревизская сказка государственных крестьян Велико-Долецкого сельского общества",
   "title": {
    "ru": "Ревизская сказка государственных крестьян Велико-Долецкого сельского общества, 1850",
@@ -20,7 +36,7 @@
    "baravyja-vialikadoleckaja",
    "hlinisca-vialikadoleckaja",
    "rahazina-vialikadoleckaja",
-   "rajive-vdl-rev",
+   "ralla-vialikadoleckaja",
    "starasielle-vialikadoleckaja",
    "tukacina-vdl-rev",
    "ulieniec-vdl-rev",
