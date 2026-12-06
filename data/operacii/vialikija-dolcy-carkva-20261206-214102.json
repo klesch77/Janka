@@ -1,0 +1,19 @@
+{
+ "key": "vialikija-dolcy-carkva-20261206-214102",
+ "doc": "vialikija-dolcy-carkva",
+ "credit": [
+  {
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13",
+   "coins": 244,
+   "why": "список прихожан 1882 (ИИ: Gemini Neon): 2444 уникальных строк, 1 за 10",
+   "place": "p:vialikija-dolcy-carkva",
+   "rows": 2444
+  }
+ ],
+ "appoint": [
+  {
+   "land": "p:vialikija-dolcy-carkva",
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13"
+  }
+ ]
+}

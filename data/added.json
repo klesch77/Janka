@@ -1,5 +1,21 @@
 [
  {
+  "key": "p:vialikija-dolcy-carkva",
+  "title": {
+   "ru": "Великие Дольцы — список крестьян 1882",
+   "be": "Вялікія Дольцы — спіс сялян 1882",
+   "en": "Vialikija Dolcy — list of peasants, 1882"
+  },
+  "code": {
+   "ru": "НИАБ, ф. 584, оп. 1, д. 32 · 2 444 записи",
+   "be": "НИАБ, ф. 584, оп. 1, д. 32 · 2 444 запісы",
+   "en": "НИАБ, ф. 584, оп. 1, д. 32 · 2 444 entries"
+  },
+  "href": "prihod.html?p=vialikija-dolcy-carkva",
+  "date": "2026-12-06T21:41:52+01:00",
+  "n": 2444
+ },
+ {
   "key": "p:cviecina-carkva",
   "title": {
    "ru": "Цветино — исповедная ведомость 1916",

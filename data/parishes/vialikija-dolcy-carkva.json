@@ -1,0 +1,63 @@
+{
+ "id": "vialikija-dolcy-carkva",
+ "name": {
+  "ru": "Великие Дольцы",
+  "be": "Вялікія Дольцы",
+  "en": "Vialikija Dolcy"
+ },
+ "church": {
+  "ru": "Великодолецкая церковь · Борисовский уезд",
+  "be": "Вялікадолецкая царква · Барысаўскі павет",
+  "en": "Vialikija Dolcy church · Barysaŭ district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Православный приход Сошествия Святого Духа в селе Великие Дольцы Борисовского уезда Минской губернии (Велико-Долецкая волость; ныне деревня Великие Дольцы Ушачского района Витебской области). Индекс — «Список крестьян Велико-Долецкого прихода» за 1882 год (НИАБ, ф. 584, оп. 1, д. 32), лл. 1 об.–41 об., целиком: 2444 человека — военные (семьи солдат) и крестьяне деревень Старина, Замошье, Поровно, Аферовщина, Церковище, Поповка, Осново, Весницк, Садки, Бобрики (?), Адворица (Отворцы), Рогозино, Залядье, Староселье, Вымошницы, Боровой и застенков Великие Дольцы и Ясин. Деревня Замошье начинается в деле с двора 26 — начала её списка в деле нет; л. 22 — вклеенная подписка 1912 года. Индекс составлен ИИ (Gemini Neon); листы и сквозные номера м./ж. сверены со снимками. Записи переданы так, как прочитаны, в современной орфографии; «(?)» — неуверенное чтение. Возраст в списке часто исправлен карандашом — проверяйте по снимку. Повторы и пропуски номеров — как в списке. Пометки списка («умер», «в замужестве», «в отлучке») — во всплывающей подсказке у имени.",
+  "be": "Праваслаўная парафія Сашэсця Святога Духа ў сяле Вялікія Дольцы Барысаўскага павета Мінскай губерні (Вялікадолецкая воласць; цяпер вёска Вялікія Дольцы Ушацкага раёна Віцебскай вобласці). Індэкс — «Спіс сялян Вялікадолецкай парафіі» за 1882 год (НГАБ, ф. 584, воп. 1, спр. 32), арк. 1 адв.–41 адв., цалкам: 2444 чалавекі — вайскоўцы (сем'і салдат) і сяляне вёсак Старына, Замошша, Пораўна, Афераўшчына, Царкавішча, Папоўка, Воснава, Весніцк, Садкі, Бобрыкі (?), Адворыца (Отворцы), Рагазіна, Заляддзе, Стараселле, Вымошніцы, Боравы і засценкаў Вялікія Дольцы і Ясін. Вёска Замошша ў справе пачынаецца з двара 26 — пачатку яе спіса ў справе няма; арк. 22 — уклееная падпіска 1912 года. Індэкс складзены ШІ (Gemini Neon); аркушы і скразныя нумары м./ж. звераны са здымкамі. Запісы перададзены так, як прачытаныя, у сучаснай рускай арфаграфіі; «(?)» — няўпэўненае чытанне. Узрост у спісе часта выпраўлены алоўкам — правярайце па здымку. Паўторы і пропускі нумароў — як у спісе. Пазнакі спіса — ва ўсплывальнай падказцы ля імя.",
+  "en": "Orthodox parish of the Descent of the Holy Spirit in the village of Vialikija Dolcy, Barysaŭ district, Minsk Governorate (Vialikadoleckaja volost; now the village of Vialikija Dolcy, Ušačy district, Vitebsk Region). The index is the 1882 “List of peasants of the Vialikija Dolcy parish” (NIAB, f. 584, inv. 1, file 32), ff. 1v–41v, complete: 2444 people — soldiers' families and peasants of Staryna, Zamošša, Poraŭna, Aferaŭščyna, Carkavišča, Papoŭka, Vosnava, Viesnick, Sadki, Bobriki (?), Advoryca (Otvorcy), Rahazina, Zaliaddzie, Starasielle, Vymošnicy, Borovoj and the hamlets of Vialikija Dolcy and Jasin. Zamošša starts in the file at household 26 — the beginning of its list is missing; f. 22 is a 1912 pledge pasted in. The index was made by AI (Gemini Neon); folios and male/female numbers were checked against the scans. Records are given as read, in modern Russian spelling; “(?)” marks an uncertain reading. Ages are often corrected in pencil — check the scan. Repeated and skipped numbers are as in the list. The list's notes are shown as a tooltip by the name."
+ },
+ "chartNote": {
+  "ru": "список крестьян прихода за 1882 год",
+  "be": "спіс сялян парафіі за 1882 год",
+  "en": "list of the parish peasants, 1882"
+ },
+ "finds": [],
+ "downloads": [],
+ "alt": "Великие Дольцы Вялікія Дольцы Vialikija Dolcy Wielkie Dolce Великодолецкая Свято-Духовская церковь царква список крестьян прихожане 1882 Борисовский уезд Велико-Долецкая волость Старина Старины Застенок Великие Дольцы Замошье Поровно Аферовщина Офоровщина Церковище Церковищи Поповка Осново Основы Весницк Садки Адворица Отворцы Рогозино Рагозино Бобрики Ясин Залядье Староселье Вымошницы Боровой Боровое",
+ "sources": [
+  {
+   "code": "НИАБ, ф. 584, оп. 1, д. 32",
+   "years": "1882",
+   "records": "список крестьян 2444 чел. · ИИ-индекс (Gemini Neon)",
+   "link": "",
+   "leaves": "лл. 1 об.–41 об."
+  }
+ ],
+ "senders": [
+  {
+   "name": "Александр",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список крестьян 1882",
+    "be": "спіс сялян 1882",
+    "en": "list of peasants, 1882"
+   },
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13"
+  }
+ ],
+ "lists": [
+  {
+   "year": "1882",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/vialikija-dolcy-carkva/prihozhane-1882.csv",
+   "placesCsv": "data/parishes/vialikija-dolcy-carkva/mesta-1882.csv",
+   "label": {
+    "ru": "Список крестьян",
+    "be": "Спіс сялян",
+    "en": "List of peasants"
+   }
+  }
+ ]
+}
