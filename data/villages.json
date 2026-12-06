@@ -67748,5 +67748,460 @@
    "en": "Svislač volost, Vaŭkavysk district"
   },
   "osmId": "242982741"
+ },
+ {
+  "id": "aferauscyna-vialikadoleckaja",
+  "name": {
+   "ru": "Аферовщина",
+   "be": "Афераўшчына",
+   "en": "Afieraŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.0906,
+  "lng": 28.35898,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "vdl-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 170,
+    "households": 10,
+    "m": 103,
+    "f": 67
+   }
+  ],
+  "page": true,
+  "alt": "Аферовщина Афераўшчына Afieraŭščyna Офѣровщизна Офоровщина Оферовщизна",
+  "region": {
+   "ru": "Велико-Долецкая волость, Борисовский уезд",
+   "be": "Вялікадолецкая воласць, Барысаўскі павет",
+   "en": "Vialikadoleckaja volost, Barysaŭski district"
+  }
+ },
+ {
+  "id": "advoryca-vialikadoleckaja",
+  "name": {
+   "ru": "Адворица",
+   "be": "Адворыца",
+   "en": "Advoryca"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.078709,
+  "lng": 28.353834,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "vdl-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 79,
+    "households": 6,
+    "m": 47,
+    "f": 32
+   }
+  ],
+  "page": true,
+  "alt": "Адворица Адворыца Advoryca Дворище Отворцы",
+  "region": {
+   "ru": "Велико-Долецкая волость, Борисовский уезд",
+   "be": "Вялікадолецкая воласць, Барысаўскі павет",
+   "en": "Vialikadoleckaja volost, Barysaŭski district"
+  }
+ },
+ {
+  "id": "rahazina-vialikadoleckaja",
+  "name": {
+   "ru": "Рагозино",
+   "be": "Рагазіна",
+   "en": "Rahazina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.065517,
+  "lng": 28.348807,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "vdl-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 222,
+    "households": 21,
+    "m": 136,
+    "f": 86
+   }
+  ],
+  "page": true,
+  "alt": "Рагозино Рагазіна Rahazina",
+  "region": {
+   "ru": "Велико-Долецкая волость, Борисовский уезд",
+   "be": "Вялікадолецкая воласць, Барысаўскі павет",
+   "en": "Vialikadoleckaja volost, Barysaŭski district"
+  }
+ },
+ {
+  "id": "zaliaddzie-vialikadoleckaja",
+  "name": {
+   "ru": "Залядье",
+   "be": "Заляддзе",
+   "en": "Zaladdzie"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.071524,
+  "lng": 28.336928,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "vdl-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 52,
+    "households": 4,
+    "m": 31,
+    "f": 21
+   }
+  ],
+  "page": true,
+  "alt": "Залядье Заляддзе Zaladdzie",
+  "region": {
+   "ru": "Велико-Долецкая волость, Борисовский уезд",
+   "be": "Вялікадолецкая воласць, Барысаўскі павет",
+   "en": "Vialikadoleckaja volost, Barysaŭski district"
+  }
+ },
+ {
+  "id": "baravyja-vialikadoleckaja",
+  "name": {
+   "ru": "Боровые",
+   "be": "Баравыя",
+   "en": "Baravyja"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.912201,
+  "lng": 28.44856,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "vdl-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 27,
+    "households": 2,
+    "m": 14,
+    "f": 13
+   }
+  ],
+  "page": true,
+  "alt": "Боровые Баравыя Baravyja Боровой",
+  "region": {
+   "ru": "Велико-Долецкая волость, Борисовский уезд",
+   "be": "Вялікадолецкая воласць, Барысаўскі павет",
+   "en": "Vialikadoleckaja volost, Barysaŭski district"
+  }
+ },
+ {
+  "id": "vymosnicy-vdl-rev",
+  "name": {
+   "ru": "Вымошницы",
+   "be": "Вымошніцы",
+   "en": "Vymošnicy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "vdl-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 17,
+    "households": 1,
+    "m": 11,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Вымошницы Вымошніцы Vymošnicy Выложница",
+  "region": {
+   "ru": "Борисовский уезд",
+   "be": "Барысаўскі павет",
+   "en": "Barysaŭski district"
+  }
+ },
+ {
+  "id": "starasielle-vialikadoleckaja",
+  "name": {
+   "ru": "Староселье",
+   "be": "Стараселле",
+   "en": "Starasiełle"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.065636,
+  "lng": 28.302067,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "vdl-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 61,
+    "households": 5,
+    "m": 42,
+    "f": 19
+   }
+  ],
+  "page": true,
+  "alt": "Староселье Стараселле Starasiełle",
+  "region": {
+   "ru": "Велико-Долецкая волость, Борисовский уезд",
+   "be": "Вялікадолецкая воласць, Барысаўскі павет",
+   "en": "Vialikadoleckaja volost, Barysaŭski district"
+  }
+ },
+ {
+  "id": "hlinisca-vialikadoleckaja",
+  "name": {
+   "ru": "Глинище",
+   "be": "Глінішча",
+   "en": "Hlinišča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.085149,
+  "lng": 28.308634,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "vdl-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 49,
+    "households": 2,
+    "m": 30,
+    "f": 19
+   }
+  ],
+  "page": true,
+  "alt": "Глинище Глінішча Hlinišča",
+  "region": {
+   "ru": "Велико-Долецкая волость, Борисовский уезд",
+   "be": "Вялікадолецкая воласць, Барысаўскі павет",
+   "en": "Vialikadoleckaja volost, Barysaŭski district"
+  }
+ },
+ {
+  "id": "babovisca-vialikadoleckaja",
+  "name": {
+   "ru": "Бобовище",
+   "be": "Бабовішча",
+   "en": "Babovišča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.080394,
+  "lng": 28.322144,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "vdl-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 42,
+    "households": 4,
+    "m": 23,
+    "f": 19
+   }
+  ],
+  "page": true,
+  "alt": "Бобовище Бабовішча Babovišča",
+  "region": {
+   "ru": "Велико-Долецкая волость, Борисовский уезд",
+   "be": "Вялікадолецкая воласць, Барысаўскі павет",
+   "en": "Vialikadoleckaja volost, Barysaŭski district"
+  }
+ },
+ {
+  "id": "tukacina-vdl-rev",
+  "name": {
+   "ru": "Тукацино",
+   "be": "Тукацына",
+   "en": "Tukacyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "vdl-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 55,
+    "households": 4,
+    "m": 31,
+    "f": 24
+   }
+  ],
+  "page": true,
+  "alt": "Тукацино Тукацына Tukacyna Тукоцино",
+  "region": {
+   "ru": "Борисовский уезд",
+   "be": "Барысаўскі павет",
+   "en": "Barysaŭski district"
+  }
+ },
+ {
+  "id": "asavina-vdl-rev",
+  "name": {
+   "ru": "Осовино",
+   "be": "Асавіна",
+   "en": "Asavina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "vdl-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 32,
+    "households": 2,
+    "m": 19,
+    "f": 13
+   }
+  ],
+  "page": true,
+  "alt": "Осовино Асавіна Asavina",
+  "region": {
+   "ru": "Борисовский уезд",
+   "be": "Барысаўскі павет",
+   "en": "Barysaŭski district"
+  }
+ },
+ {
+  "id": "ulieniec-vdl-rev",
+  "name": {
+   "ru": "Уленец",
+   "be": "Уленец",
+   "en": "Uleniec"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "vdl-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 42,
+    "households": 4,
+    "m": 21,
+    "f": 21
+   }
+  ],
+  "page": true,
+  "alt": "Уленец Uleniec",
+  "region": {
+   "ru": "Борисовский уезд",
+   "be": "Барысаўскі павет",
+   "en": "Barysaŭski district"
+  }
+ },
+ {
+  "id": "rajive-vdl-rev",
+  "name": {
+   "ru": "Раиве (?)",
+   "be": "Раіве (?)",
+   "en": "Rajivie (?)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "vdl-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 18,
+    "households": 1,
+    "m": 10,
+    "f": 8
+   }
+  ],
+  "page": true,
+  "alt": "Раиве (?) Раіве (?) Rajivie (?) Раиве",
+  "region": {
+   "ru": "Борисовский уезд",
+   "be": "Барысаўскі павет",
+   "en": "Barysaŭski district"
+  }
  }
 ]

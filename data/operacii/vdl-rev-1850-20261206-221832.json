@@ -1,0 +1,67 @@
+{
+ "key": "vdl-rev-1850-20261206-221832",
+ "doc": "vdl-rev-1850",
+ "credit": [
+  {
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13",
+   "coins": 43,
+   "why": "ревизская сказка (ИИ: Gemini Neon): 866 уникальных строк, 1 за 20",
+   "place": "v:aferauscyna-vialikadoleckaja",
+   "rows": 866
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:aferauscyna-vialikadoleckaja",
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13"
+  },
+  {
+   "land": "v:advoryca-vialikadoleckaja",
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13"
+  },
+  {
+   "land": "v:rahazina-vialikadoleckaja",
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13"
+  },
+  {
+   "land": "v:zaliaddzie-vialikadoleckaja",
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13"
+  },
+  {
+   "land": "v:baravyja-vialikadoleckaja",
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13"
+  },
+  {
+   "land": "v:vymosnicy-vdl-rev",
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13"
+  },
+  {
+   "land": "v:starasielle-vialikadoleckaja",
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13"
+  },
+  {
+   "land": "v:hlinisca-vialikadoleckaja",
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13"
+  },
+  {
+   "land": "v:babovisca-vialikadoleckaja",
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13"
+  },
+  {
+   "land": "v:tukacina-vdl-rev",
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13"
+  },
+  {
+   "land": "v:asavina-vdl-rev",
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13"
+  },
+  {
+   "land": "v:ulieniec-vdl-rev",
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13"
+  },
+  {
+   "land": "v:rajive-vdl-rev",
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13"
+  }
+ ]
+}

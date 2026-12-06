@@ -1,5 +1,36 @@
 [
  {
+  "key": "d:Ревизская сказка государственных крестьян Велико-Долецкого сельского общества",
+  "title": {
+   "ru": "Ревизская сказка государственных крестьян Велико-Долецкого сельского общества, 1850",
+   "be": "Рэвізская казка дзяржаўных сялян Вялікадолецкага сельскага таварыства, 1850",
+   "en": "Revision list of the state peasants of the Vialikija Dolcy rural community, 1850"
+  },
+  "code": {
+   "ru": "НИАБ, ф. 333, оп. 9, д. 408 · 13 мест · 866 записей",
+   "be": "НИАБ, ф. 333, оп. 9, д. 408 · 13 месцаў · 866 запісаў",
+   "en": "НИАБ, ф. 333, оп. 9, д. 408 · 13 places · 866 entries"
+  },
+  "href": "derevnja.html?v=rahazina-vialikadoleckaja",
+  "places": [
+   "advoryca-vialikadoleckaja",
+   "aferauscyna-vialikadoleckaja",
+   "asavina-vdl-rev",
+   "babovisca-vialikadoleckaja",
+   "baravyja-vialikadoleckaja",
+   "hlinisca-vialikadoleckaja",
+   "rahazina-vialikadoleckaja",
+   "rajive-vdl-rev",
+   "starasielle-vialikadoleckaja",
+   "tukacina-vdl-rev",
+   "ulieniec-vdl-rev",
+   "vymosnicy-vdl-rev",
+   "zaliaddzie-vialikadoleckaja"
+  ],
+  "date": "2026-12-06T22:19:15+01:00",
+  "n": 866
+ },
+ {
   "key": "p:vialikija-dolcy-carkva",
   "title": {
    "ru": "Великие Дольцы — список крестьян 1882",
