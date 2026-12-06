@@ -12785,6 +12785,25 @@
    "alt": "Заболотье Забалацце Zabalaccie",
    "osmId": "243025712",
    "volost": "jurevickaja"
+  },
+  {
+   "id": "macevicy-pahosckaja-ihumienski",
+   "name": {
+    "ru": "Матевичи",
+    "be": "Мацевічы",
+    "en": "Macievičy"
+   },
+   "region": {
+    "ru": "Камен-Борский сельсовет, Березинский район, Борисовский округ (1926); ныне Березинский р-н",
+    "be": "Камен-Борскі сельсавет, Бярэзінскі раён, Барысаўская акруга (1926); цяпер Бярэзінскі р-н",
+    "en": "Kamen-Bor village council, Bierazino district, Barysaŭ okrug (1926); now Bierazino district"
+   },
+   "lat": 53.68692,
+   "lng": 29.237539,
+   "parish": null,
+   "alt": "Матевичи Мацевічы Мацеевичи Мацевичи Macievičy Maciewicze",
+   "osmId": "243027594",
+   "volost": "pahosckaja-ihumienski"
   }
  ]
 }

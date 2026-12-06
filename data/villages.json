@@ -67498,5 +67498,45 @@
    "be": "Высака-Гарадзецкая воласць, Сенненскі павет",
    "en": "Vysaka-Haradzieckaja volost, Siennienski district"
   }
+ },
+ {
+  "id": "macevicy-pahosckaja-ihumienski",
+  "name": {
+   "ru": "Матевичи",
+   "be": "Мацевічы",
+   "en": "Macievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.68692,
+  "lng": 29.237539,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sd1926-30-2-6187",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 167,
+    "households": 167,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Матевичи Мацевічы Мацеевичи Мацевичи Macievičy Maciewicze",
+  "manual": true,
+  "region": {
+   "ru": "Камен-Борский сельсовет, Березинский район, Борисовский округ (1926); ныне Березинский р-н",
+   "be": "Камен-Борскі сельсавет, Бярэзінскі раён, Барысаўская акруга (1926); цяпер Бярэзінскі р-н",
+   "en": "Kamen-Bor village council, Bierazino district, Barysaŭ okrug (1926); now Bierazino district"
+  },
+  "osmId": "243027594"
  }
 ]

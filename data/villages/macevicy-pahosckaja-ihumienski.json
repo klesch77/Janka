@@ -1,0 +1,118 @@
+{
+ "id": "macevicy-pahosckaja-ihumienski",
+ "name": {
+  "ru": "Матевичи",
+  "be": "Мацевічы",
+  "en": "Macievičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Матевичи Мацевічы Мацеевичи Мацевичи Macievičy Maciewicze",
+ "docs": [
+  {
+   "key": "sd1926-30-2-6187",
+   "type": "list",
+   "kind": "list",
+   "sheet": "",
+   "local": true,
+   "tab": {
+    "ru": "Домохозяева 1926",
+    "be": "Гаспадары 1926",
+    "en": "Householders 1926"
+   },
+   "tabShort": {
+    "ru": "дом.",
+    "be": "гасп.",
+    "en": "hh."
+   },
+   "title": {
+    "ru": "Списки домохозяев (перепись 1926)",
+    "be": "Спісы гаспадароў (перапіс 1926)",
+    "en": "Lists of householders (1926 census)"
+   },
+   "subtitle": {
+    "ru": "Березинский район, Борисовский округ",
+    "be": "Бярэзінскі раён, Барысаўская акруга",
+    "en": "Bierazino district, Barysaŭ okrug"
+   },
+   "year": "1926",
+   "filter": {
+    "col": "Место (id)",
+    "vals": [
+     "macevicy-pahosckaja-ihumienski"
+    ]
+   },
+   "cols": [
+    {
+     "ru": "Фамилия",
+     "be": "Прозвішча",
+     "en": "Surname"
+    },
+    {
+     "ru": "Имя и отчество",
+     "be": "Імя і імя па бацьку",
+     "en": "Name and patronymic"
+    },
+    {
+     "ru": "Народность и листки (муж., жен., всего)",
+     "be": "Народнасць і лісткі (муж., жан., усяго)",
+     "en": "Nationality and census sheets (male, female, total)"
+    },
+    {
+     "ru": "Лист",
+     "be": "Ліст",
+     "en": "Page"
+    }
+   ],
+   "description": {
+    "ru": "Всесоюзная перепись населения 1926 года, «Списки домохозяев» Березинского района Борисовского округа: домохозяин (как в бланке), народность и число личных листков на членов хозяйства — мужского, женского и обоего пола. Одна таблица на всё дело (район); на странице деревни — её хозяйства. В индексе: хозяйств — 424, человек по листкам — 2310, населённых пунктов — 4. Записи как в источнике.",
+    "be": "Усесаюзны перапіс насельніцтва 1926 года, «Спісы гаспадароў» Березинского района Борисовского округа: гаспадар (як у бланку), народнасць і колькасць асабовых лісткоў на членаў гаспадаркі — мужчынскага, жаночага і абодвух полаў. Адна табліца на ўсю справу (раён); на старонцы вёскі — яе гаспадаркі. У індэксе: гаспадарак — 424, чалавек паводле лісткоў — 2310, населеных пунктаў — 4. Запісы як у крыніцы.",
+    "en": "1926 All-Union census, “Lists of householders” of Березинского района Борисовского округа: head of household (as on the form), nationality and the number of personal census sheets for the household — male, female and total. One table for the whole file (district); a village page shows its own households. The index holds 424 households, 2310 people by the sheets, 4 settlements. Entries are as in the source."
+   },
+   "households": 167,
+   "csv": {
+    "zhiteli": "data/docs/sd1926r/30-2-6187.csv"
+   },
+   "sources": [
+    {
+     "code": "НАРБ, ф. 30, оп. 2, д. 6187",
+     "doc": "Списки домохозяев Березинского района Борисовского округа (перепись 1926)",
+     "years": "1926",
+     "leaves": "",
+     "records": "хозяйств 424 (выписки)",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "CSV (всё дело)",
+     "href": "data/docs/sd1926r/30-2-6187.csv"
+    }
+   ],
+   "senders": [
+    {
+     "name": "Kanstancin Ładućka",
+     "uid": "HJBpknzbhsStCghWZAL47TTLHTv1",
+     "sex": "m",
+     "what": {
+      "ru": "список домохозяев 1926",
+      "be": "спіс гаспадароў 1926",
+      "en": "list of householders, 1926"
+     }
+    }
+   ]
+  }
+ ],
+ "lat": 53.68692,
+ "lng": 29.237539,
+ "region": {
+  "ru": "Камен-Борский сельсовет, Березинский район, Борисовский округ (1926); ныне Березинский р-н",
+  "be": "Камен-Борскі сельсавет, Бярэзінскі раён, Барысаўская акруга (1926); цяпер Бярэзінскі р-н",
+  "en": "Kamen-Bor village council, Bierazino district, Barysaŭ okrug (1926); now Bierazino district"
+ },
+ "osmId": "243027594"
+}

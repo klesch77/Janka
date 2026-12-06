@@ -1,0 +1,19 @@
+{
+ "key": "sd1926-30-2-6187-20261206-170831",
+ "doc": "sd1926-30-2-6187",
+ "credit": [
+  {
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1",
+   "coins": 55,
+   "why": "список домохозяев 1926 (вручную): 167 уникальных строк, 1 за 3",
+   "place": "v:macevicy-pahosckaja-ihumienski",
+   "rows": 167
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:macevicy-pahosckaja-ihumienski",
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1"
+  }
+ ]
+}
