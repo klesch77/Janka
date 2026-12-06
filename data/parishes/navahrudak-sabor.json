@@ -1,0 +1,62 @@
+{
+ "id": "navahrudak-sabor",
+ "name": {
+  "ru": "Новогрудок",
+  "be": "Навагрудак",
+  "en": "Navahrudak"
+ },
+ "church": {
+  "ru": "Новогрудский собор · Новогрудский уезд",
+  "be": "Навагрудскі сабор · Навагрудскі павет",
+  "en": "Cathedral of Navahrudak · Navahrudak district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Православный собор в Новогрудке (в 1920–1930-е — Новогрудское воеводство); в записях — деревня Семково. Частичные выписки из метрических книг (НИАБ в Гродно, ф. 1845): рождение 1925 года (оп. 1, д. 4) и смерти 1928–1940 годов (оп. 1, д. 7 и 9). Выписаны отдельные записи, не вся книга. Если записи здесь нет, это не значит, что её нет в книге. Индекс набран вручную; записи как в выписке.",
+  "be": "Праваслаўны сабор у Навагрудку (у 1920–1930-я — Навагрудскае ваяводства); у запісах — вёска Сямкова. Частковыя выпіскі з метрычных кніг (НГАБ у Гродне, ф. 1845): нараджэнне 1925 года (воп. 1, спр. 4) і смерці 1928–1940 гадоў (воп. 1, спр. 7 і 9). Выпісаны асобныя запісы, не ўся кніга. Калі запісу тут няма, гэта не значыць, што яго няма ў кнізе. Індэкс набраны ўручную; запісы як у выпісцы.",
+  "en": "Orthodox cathedral in Navahrudak (Nowogródek voivodeship in the 1920s–1930s); the entries mention the village of Siamkova. Partial extracts from the registers (NHAB in Hrodna, f. 1845): a birth of 1925 (inv. 1, file 4) and deaths of 1928–1940 (inv. 1, files 7 and 9). Individual entries only, not the whole book. If an entry is not here, it may still be in the book. Indexed by hand; entries as in the extract."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/navahrudak-sabor/kreshchenija.csv",
+  "pogrebenija": "data/parishes/navahrudak-sabor/pogrebenija.csv"
+ },
+ "chartNote": {
+  "ru": "частичные выписки 1925–1940",
+  "be": "частковыя выпіскі 1925–1940",
+  "en": "partial extracts, 1925–1940"
+ },
+ "sources": [
+  {
+   "code": "НИАБ в Гродно, ф. 1845, оп. 1, д. 4",
+   "years": "1925",
+   "records": "крещения 1",
+   "link": ""
+  },
+  {
+   "code": "НИАБ в Гродно, ф. 1845, оп. 1, д. 7",
+   "years": "1928–1934",
+   "records": "погребения 9",
+   "link": ""
+  },
+  {
+   "code": "НИАБ в Гродно, ф. 1845, оп. 1, д. 9",
+   "years": "1935–1940",
+   "records": "погребения 6",
+   "link": ""
+  }
+ ],
+ "alt": "Новогрудок Навагрудак Nowogródek Navahrudak Новогрудский собор Николаевский собор Семково Сямкова Кошелевская волость Новогрудский уезд",
+ "senders": [
+  {
+   "name": "Jan Kabay",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "частичные выписки из метрических книг 1925–1940",
+    "be": "частковыя выпіскі з метрычных кніг 1925–1940",
+    "en": "partial register extracts, 1925–1940"
+   },
+   "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+  }
+ ]
+}

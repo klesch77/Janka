@@ -3958,11 +3958,11 @@
   "lat": 53.7309,
   "lng": 24.5314,
   "coverage": 1,
-  "years": "1845–1894",
+  "years": "1843–1894",
   "stats": {
-   "b": 23,
-   "m": 18,
-   "d": 11
+   "b": 44,
+   "m": 20,
+   "d": 32
   },
   "icon": "img/astryna-icon.webp",
   "page": true,
@@ -4313,5 +4313,32 @@
    "hh": 610,
    "places": 47
   }
+ },
+ {
+  "id": "navahrudak-sabor",
+  "name": {
+   "ru": "Новогрудок",
+   "be": "Навагрудак",
+   "en": "Navahrudak"
+  },
+  "church": {
+   "ru": "Новогрудский собор",
+   "be": "Навагрудскі сабор",
+   "en": "Cathedral of Navahrudak"
+  },
+  "rite": "east",
+  "lat": 53.596,
+  "lng": 25.824,
+  "coverage": 1,
+  "years": "1925–1940",
+  "stats": {
+   "b": 1,
+   "m": 0,
+   "d": 15
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Новогрудок Навагрудак Nowogródek Navahrudak Новогрудский собор Николаевский собор Семково Сямкова Кошелевская волость Новогрудский уезд",
+  "selective": true
  }
 ]
