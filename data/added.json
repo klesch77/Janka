@@ -1,5 +1,25 @@
 [
  {
+  "key": "d:Ведомости страхования крестьянских строений",
+  "title": {
+   "ru": "Ведомости страхования крестьянских строений, 1910–1912",
+   "be": "Ведамасці страхавання сялянскіх будынкаў, 1910–1912",
+   "en": "Registers of insured peasant buildings, 1910–1912"
+  },
+  "code": {
+   "ru": "НИАБ в Гродно, ф. 768, оп. 1, д. 1 · 2 места · 33 записи",
+   "be": "НИАБ в Гродно, ф. 768, оп. 1, д. 1 · 2 месцы · 33 запісы",
+   "en": "НИАБ в Гродно, ф. 768, оп. 1, д. 1 · 2 places · 33 entries"
+  },
+  "href": "derevnja.html?v=charytony-zbirohauskaja",
+  "places": [
+   "charytony-zbirohauskaja",
+   "valoski-zbirohauskaja"
+  ],
+  "date": "2026-12-06T23:26:52+01:00",
+  "n": 33
+ },
+ {
   "key": "d:Инвентарное описание имения Кошелево",
   "title": {
    "ru": "Инвентарное описание имения Кошелево, 1847",
@@ -11,7 +31,7 @@
    "be": "НИАБ в Гродно, ф. 96, оп. 1, д. 918 · 1 месца · 36 запісаў",
    "en": "НИАБ в Гродно, ф. 96, оп. 1, д. 918 · 1 place · 36 entries"
   },
-  "href": "derevnja.html?v=kasaleva-zbirohauskaja",
+  "href": "dokument.html?d=ksl-inv-1847",
   "places": [
    "kasaleva-zbirohauskaja"
   ],

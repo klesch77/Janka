@@ -1,0 +1,21 @@
+{
+ "key": "str768-1910-20261206-232643",
+ "doc": "str768-1910",
+ "credit": [
+  {
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13",
+   "coins": 1,
+   "why": "ведомости страхования строений 1910–1912, Харитоны и Волоски (ИИ: Gemini Neon, индексировал Артём за отправителя): 33 уникальных строк, 1 за 20",
+   "place": "v:charytony-zbirohauskaja",
+   "rows": 33
+  },
+  {
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2",
+   "coins": 1,
+   "why": "ведомости страхования строений 1910–1912 (ИИ: Gemini Neon): 33 уникальных строк, 1 за 20 — половина ставки ИИ в казну",
+   "place": "v:charytony-zbirohauskaja",
+   "rows": 0
+  }
+ ],
+ "appoint": []
+}
