@@ -3924,7 +3924,7 @@
   },
   "icon": "img/jacviesk-icon.webp",
   "page": true,
-  "alt": "Ятвеск Яцвеск Jacviesk Jatwiesk Ятвесь Ятвеская церковь Яцвеская царква Свислочь",
+  "alt": "Ятвеск Яцвеск Jacviesk Jatwiesk Ятвесь Ятвеская церковь Яцвеская царква Свислочь Lichosielce Калиновская Hłuszki Глушки Oszywki Ошивки Herman Герман",
   "selective": true,
   "vypiski": true,
   "lists": [
@@ -3983,9 +3983,9 @@
   "coverage": 1,
   "years": "1824",
   "stats": null,
-  "icon": null,
+  "icon": "img/svislac-carkva-icon.webp",
   "page": true,
-  "alt": "Свислочь Свіслач Svislač Swisłocz Свислочская церковь Свіслацкая царква инвентарь прихожане 1824 Волковысский уезд Рожки Раневичи Грицки Занки Огородники Гончары Праздники Юшкевичи Лашевичи Ясколды Дворчаны Ковали Михалки Рудавка Дудичи Roszki Raniewicze Hrycki Żanki Ogrodniki Hańczary Pawyjo Prazniki Juszkiewicze Łoszewicze Jaskołdy Dworczany Kowale Michałki Rudawka Dudzicze",
+  "alt": "Свислочь Свіслач Svislač Swisłocz Свислочская церковь Свіслацкая царква инвентарь прихожане 1824 Волковысский уезд Рожки Раневичи Грицки Занки Огородники Гончары Праздники Юшкевичи Лашевичи Ясколды Дворчаны Ковали Михалки Рудавка Дудичи Roszki Raniewicze Hrycki Żanki Ogrodniki Hańczary Prazniki Juszkiewicze Łoszewicze Jaskołdy Dworczany Kowale Michałki Rudawka Dudzicze Zanki Занки Рожки Лашевичи Łaszewicze Юшковичи Празники Ганчары Pacuje Пацуи Пацуі Юшкавічы Малые Михалки Малыя Міхалкі",
   "lists": [
    "1824"
   ],
@@ -4042,16 +4042,16 @@
   "coverage": 1,
   "years": "1824",
   "stats": null,
-  "icon": null,
+  "icon": "img/klepacy-carkva-icon.webp",
   "page": true,
-  "alt": "Клепачи Клепачы Klepačy Klepacze Клепачская церковь Клепацкая царква инвентарь прихожане 1824 Волковысский уезд Свислочь Грицевичи Хрыцевичи Павлюшки Девятки Hrycewicze Pawluszki Dziewiałki Dziewiątki",
+  "alt": "Клепачи Клепачы Klepačy Klepacze Клепачская церковь Клепацкая царква инвентарь прихожане 1824 Волковысский уезд Свислочь Грицевичи Хрыцевичи Павлюшки Девятки Hrycewicze Pawluszki Dziewiałki Dziewiątki Dziewiatki Грицевичи",
   "lists": [
    "1824"
   ],
   "listStats": {
    "year": "1824",
    "people": 503,
-   "hh": 89,
+   "hh": 88,
    "places": 4
   }
  }
