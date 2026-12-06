@@ -183,6 +183,11 @@
     let page = 0, recDone = !recId;
     window.JankaGoRec = (id) => { recId = id || ''; recDone = !recId; draw(); const tr = document.querySelector('#tbody tr.hl'); if (tr) setTimeout(() => tr.scrollIntoView({ block: 'center' }), 50); return !!tr; };   /* без перезагрузки (03.12.2026) */
     window.JankaRecRow = (id) => R.find((r) => String(r.ID || '') === id) || null;
+    /* ✎ у записей на странице документа (06.12.2026, решение Артёма): как на странице деревни (pravki.js), лист — как там (fxSheetOf);
+       дела о переходе и публикации Анищенко — только на страницах мест */
+    const fxOk = d.type !== 'conv' && !/^ani-/.test(d.key || '') && typeof withFix === 'function';
+    const fxSheet = d.sheetTab ? d.sheetTab : d.sheetByYear ? String((d.filter && d.filter.year) || d.year) : 'Жители';
+    const fx = (html, r) => (fxOk ? withFix(html, r, fxSheet, d.sheet || '', !!(d.local || !d.sheet)) : html);
     const draw = () => {
       const guest = isGuest(); document.querySelector('.rec-head').hidden = guest;
       if (guest) { $('thead').innerHTML = ''; $('tbody').innerHTML = ''; $('count').textContent = ''; $('more').innerHTML = guestNote(null, true); return; }
@@ -193,7 +198,7 @@
       if (!recDone) { const i = list.findIndex((r) => String(r.ID || '') === recId); if (i >= 0) page = Math.floor(i / per); }
       page = Math.min(page, pages - 1);
       $('thead').innerHTML = `<tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
-      $('tbody').innerHTML = list.slice(page * per, page * per + per).map((r) => `<tr${recId && String(r.ID || '') === recId ? ' class="hl"' : ''}>${cols.map((c) => `<td>${esc(r[c] || '')}</td>`).join('')}</tr>`).join('') || `<tr><td class="empty" colspan="${cols.length}">${esc(L3('Ничего не найдено', 'Нічога не знойдзена', 'Nothing found'))}</td></tr>`;
+      $('tbody').innerHTML = list.slice(page * per, page * per + per).map((r) => fx(`<tr${recId && String(r.ID || '') === recId ? ' class="hl"' : ''}>${cols.map((c) => `<td>${esc(r[c] || '')}</td>`).join('')}</tr>`, r)).join('') || `<tr><td class="empty" colspan="${cols.length}">${esc(L3('Ничего не найдено', 'Нічога не знойдзена', 'Nothing found'))}</td></tr>`;
       $('more').innerHTML = pages > 1 ? `<button type="button" class="linkbtn" data-p="-1"${page ? '' : ' disabled'}>← ${esc(L3('Назад', 'Назад', 'Back'))}</button><span>${esc(L3('стр.', 'с.', 'p.'))} ${page + 1} ${esc(L3('из', 'з', 'of'))} ${pages}</span><button type="button" class="linkbtn" data-p="1"${page < pages - 1 ? '' : ' disabled'}>${esc(L3('Вперёд', 'Наперад', 'Next'))} →</button>` : '';
       $('more').querySelectorAll('[data-p]').forEach((b) => b.addEventListener('click', () => { page += +b.dataset.p; draw(); }));
       if (!recDone) { recDone = true; const tr = document.querySelector('#tbody tr.hl'); if (tr) setTimeout(() => tr.scrollIntoView({ block: 'center' }), 50); }
