@@ -63,7 +63,10 @@
     const a = document.createElement('span'); a.className = 'dk-title-ed';
     const tl = L3('Изменить название документа', 'Змяніць назву дакумента', 'Edit the document title');
     a.innerHTML = `<button type="button" class="linkbtn" title="${esc(tl)}" aria-label="${esc(tl)}">✎</button>`;
-    $('hero').querySelector('h1').appendChild(a);
+    /* последнее слово названия и ✎ — неразрывно: карандаш не уезжает один на новую строку */
+    const h1 = $('hero').querySelector('h1'), tt = h1.textContent, cut = tt.lastIndexOf(' ') + 1;
+    h1.innerHTML = `${esc(tt.slice(0, cut))}<span class="dk-title-end">${esc(tt.slice(cut))}</span>`;
+    h1.querySelector('.dk-title-end').appendChild(a);
     a.querySelector('button').onclick = () => {
       const dl = document.createElement('dialog'); dl.className = 'acct-dlg';
       const cur = Object.assign({}, origTitle, ...['ru', 'be', 'en'].filter((k) => TE[k]).map((k) => ({ [k]: TE[k] })));
