@@ -1,0 +1,19 @@
+{
+ "key": "vierchavicy-carkva-20261206-155912",
+ "doc": "vierchavicy-carkva",
+ "credit": [
+  {
+   "uid": "gkWuzVmKqGUYsnp3KeWV0FIUuYo1",
+   "coins": 31,
+   "why": "метрические книги 1884 (вручную): 94 уникальных строк, 1 за 3",
+   "place": "p:vierchavicy-carkva",
+   "rows": 94
+  }
+ ],
+ "appoint": [
+  {
+   "land": "p:vierchavicy-carkva",
+   "uid": "gkWuzVmKqGUYsnp3KeWV0FIUuYo1"
+  }
+ ]
+}

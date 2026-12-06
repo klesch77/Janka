@@ -1,0 +1,45 @@
+{
+ "id": "vierchavicy-carkva",
+ "name": {
+  "ru": "Верховичи",
+  "be": "Вярховічы",
+  "en": "Vierchavičy"
+ },
+ "church": {
+  "ru": "Верховичская церковь · Брестский уезд",
+  "be": "Вярховіцкая царква · Брэсцкі павет",
+  "en": "Church of Vierchavičy · Brest district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Православная церковь в селе Верховичи Брестского уезда Гродненской губернии (ныне Каменецкий район). Индекс — метрическая книга об умерших за 1884 год (LVIA, ф. 605, оп. 20, д. 660): 94 записи (№ 1–94, январь–декабрь), деревни Радевичи, Каленковичи, Бушмичи, Подбурье, Ювсичи и другие. Индекс составлен вручную, записи переданы как в книге.",
+  "be": "Праваслаўная царква ў сяле Вярховічы Брэсцкага павета Гродзенскай губерні (цяпер Камянецкі раён). Індэкс — метрычная кніга пра памерлых за 1884 год (LVIA, ф. 605, воп. 20, спр. 660): 94 запісы (№ 1–94, студзень–снежань), вёскі Радзевічы, Каленкавічы, Бушмічы, Падбур'е, Юўсічы і іншыя. Індэкс складзены ўручную, запісы перададзены як у кнізе.",
+  "en": "The Orthodox church in the village of Vierchavičy, Brest district, Grodno governorate (now Kamianiec raion). The index covers the register of deaths for 1884 (LVIA, f. 605, inv. 20, file 660): 94 entries (nos. 1–94, January–December) from Radzievičy, Kalenkavičy, Bušmičy, Padburje, Juŭsičy and other villages. The index was made by hand; entries keep the wording of the book."
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "LVIA, ф. 605, оп. 20, д. 660",
+   "years": "1884",
+   "records": "погребения 94",
+   "link": ""
+  }
+ ],
+ "alt": "Верховичи Вярховічы Vierchavičy Wierzchowicze Verkhovichi церковь царква умершие 1884 Брестский",
+ "records": {
+  "pogrebenija": "data/parishes/vierchavicy-carkva/pogrebenija.csv"
+ },
+ "senders": [
+  {
+   "name": "Макарий",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1884",
+    "be": "метрычныя кнігі 1884",
+    "en": "metric books, 1884"
+   },
+   "uid": "gkWuzVmKqGUYsnp3KeWV0FIUuYo1"
+  }
+ ]
+}
