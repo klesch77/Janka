@@ -1916,8 +1916,13 @@
   "lat": 52.936797,
   "lng": 24.367161,
   "coverage": 1,
-  "years": "1894",
-  "stats": null,
+  "years": "1892–1947",
+  "stats": {
+   "b": 0,
+   "m": 23,
+   "d": 178,
+   "o": 3
+  },
   "icon": "img/porazava-kasciol-icon.webp",
   "page": true,
   "alt": "Порозово Поразава Porazava Porozów Porozowo костёл касцёл kościół прихожане Порозовский костёл",
@@ -4249,6 +4254,33 @@
   "icon": "img/dolnaja-ruta-carkva-icon.webp",
   "page": true,
   "alt": "Дольная Рута Дольно-Рутская церковь Рута Горная Рута Doĺnaja Ruta Ruta Dolna Шавашово Городечанская волость Новогрудский уезд",
+  "selective": true
+ },
+ {
+  "id": "vavierka-kasciol",
+  "name": {
+   "ru": "Ваверка",
+   "be": "Ваверка",
+   "en": "Vavierka"
+  },
+  "church": {
+   "ru": "Ваверский костёл",
+   "be": "Ваверскі касцёл",
+   "en": "Church of Vavierka"
+  },
+  "rite": "latin",
+  "lat": 53.8352,
+  "lng": 24.966,
+  "coverage": 1,
+  "years": "1922–1930",
+  "stats": {
+   "b": 29,
+   "m": 0,
+   "d": 0
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Ваверка Вавёрка Ваверка костёл Wawiórka Wawiorka Vavierka Зеневичи Zieniewicze Микуты Mikuty Драгуцы Draguci Мытлянская волость Лидский уезд",
   "selective": true
  }
 ]

@@ -1,0 +1,49 @@
+{
+ "id": "vavierka-kasciol",
+ "name": {
+  "ru": "Ваверка",
+  "be": "Ваверка",
+  "en": "Vavierka"
+ },
+ "church": {
+  "ru": "Ваверский костёл · Лидский уезд",
+  "be": "Ваверскі касцёл · Лідскі павет",
+  "en": "Church of Vavierka · Lida district"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический приход в Ваверке Лидского уезда (Мытлянская волость; в 1920–1930-е — Лидский повят). Частичная выписка из метрической книги о рождении 1922–1930 годов (НИАБ в Гродно, ф. 918, оп. 4, д. 15): выписаны отдельные записи, не вся книга; в записях — Зеневичи, Микуты, Драгуцы. Если записи здесь нет, это не значит, что её нет в книге. Индекс набран вручную; записи как в выписке, по-польски.",
+  "be": "Рыма-каталіцкая парафія ў Ваверцы Лідскага павета (Мытлянская воласць; у 1920–1930-я — Лідскі павет Польшчы). Частковая выпіска з метрычнай кнігі нараджэнняў 1922–1930 гадоў (НГАБ у Гродне, ф. 918, воп. 4, спр. 15): выпісаны асобныя запісы, не ўся кніга; у запісах — Зянявічы, Мікуты, Драгуці. Калі запісу тут няма, гэта не значыць, што яго няма ў кнізе. Індэкс набраны ўручную; запісы як у выпісцы, па-польску.",
+  "en": "Roman Catholic parish in Vavierka, Lida district (Mytla volost; Lida county in the 1920s–1930s). A partial extract from the register of births for 1922–1930 (NHAB in Hrodna, f. 918, inv. 4, file 15): individual entries only, not the whole book; the entries mention Zianievičy, Mikuty, Drahuci. If an entry is not here, it may still be in the book. Indexed by hand; entries as in the extract, in Polish."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/vavierka-kasciol/kreshchenija.csv"
+ },
+ "chartNote": {
+  "ru": "частичная выписка, рождения",
+  "be": "частковая выпіска, нараджэнні",
+  "en": "partial extract, births"
+ },
+ "sources": [
+  {
+   "code": "НИАБ в Гродно, ф. 918, оп. 4, д. 15",
+   "years": "1922–1930",
+   "records": "крещения 29",
+   "link": ""
+  }
+ ],
+ "alt": "Ваверка Вавёрка Ваверка костёл Wawiórka Wawiorka Vavierka Зеневичи Zieniewicze Микуты Mikuty Драгуцы Draguci Мытлянская волость Лидский уезд",
+ "senders": [
+  {
+   "name": "Jan Kabay",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1922–1930",
+    "be": "метрычныя кнігі 1922–1930",
+    "en": "metric books, 1922–1930"
+   },
+   "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+  }
+ ]
+}
