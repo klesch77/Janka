@@ -1,0 +1,24 @@
+{
+ "id": "hluski-svislackaja",
+ "name": {
+  "ru": "Глушки",
+  "be": "Глушкі",
+  "en": "Hluški"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "jacviesk",
+ "alt": "Глушки Глушок Глушкі Hluški Hłuszki",
+ "docs": [],
+ "lat": 52.984914,
+ "lng": 24.071737,
+ "region": {
+  "ru": "Свислочская волость, Волковысский уезд",
+  "be": "Свіслацкая воласць, Ваўкавыскі павет",
+  "en": "Svislač volost, Vaŭkavysk district"
+ },
+ "osmId": "242982741"
+}

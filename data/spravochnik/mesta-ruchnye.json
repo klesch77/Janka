@@ -12804,6 +12804,131 @@
    "alt": "Матевичи Мацевічы Мацеевичи Мацевичи Macievičy Maciewicze",
    "osmId": "243027594",
    "volost": "pahosckaja-ihumienski"
+  },
+  {
+   "id": "hrycki-svislackaja",
+   "name": {
+    "ru": "Грицки",
+    "be": "Грыцкі",
+    "en": "Hrycki"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Свислочская волость, Волковысский уезд",
+    "be": "Свіслацкая воласць, Ваўкавыскі павет",
+    "en": "Svislač volost, Vaŭkavysk district"
+   },
+   "lat": 53.021505,
+   "lng": 24.103158,
+   "parish": null,
+   "alt": "Грицки Грыцкі Hrycki Hryćki",
+   "osmId": "242982327",
+   "volost": "svislackaja"
+  },
+  {
+   "id": "juskavicy-bajarskaja",
+   "name": {
+    "ru": "Юшковичи",
+    "be": "Юшкавічы",
+    "en": "Juškavičy"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Боярская волость, Волковысский уезд",
+    "be": "Баярская воласць, Ваўкавыскі павет",
+    "en": "Bajary volost, Vaŭkavysk district"
+   },
+   "lat": 52.973095,
+   "lng": 24.170588,
+   "parish": "jacviesk",
+   "alt": "Юшковичи Юшкевичи Юшкавічы Juškavičy Juszkiewicze",
+   "osmId": "242982711",
+   "volost": "bajarskaja"
+  },
+  {
+   "id": "biazvodniki-svislackaja",
+   "name": {
+    "ru": "Безводники",
+    "be": "Бязводнікі",
+    "en": "Biazvodniki"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Свислочская волость, Волковысский уезд",
+    "be": "Свіслацкая воласць, Ваўкавыскі павет",
+    "en": "Svislač volost, Vaŭkavysk district"
+   },
+   "lat": 52.992552,
+   "lng": 24.063662,
+   "parish": "jacviesk",
+   "alt": "Безводники Бязводнікі Biazvodniki Bezwodniki",
+   "osmId": "242982737",
+   "volost": "svislackaja"
+  },
+  {
+   "id": "lichasielcy-svislackaja",
+   "name": {
+    "ru": "Лихосельцы",
+    "be": "Ліхасельцы",
+    "en": "Lichasieĺcy"
+   },
+   "nameNow": {
+    "ru": "Калиновская",
+    "be": "Каліноўская",
+    "en": "Kalinoŭskaja"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Свислочская волость, Волковысский уезд",
+    "be": "Свіслацкая воласць, Ваўкавыскі павет",
+    "en": "Svislač volost, Vaŭkavysk district"
+   },
+   "lat": 52.979056,
+   "lng": 24.033919,
+   "parish": "jacviesk",
+   "alt": "Лихосельцы Ліхасельцы Лихосельцево Калиновская Каліноўская Lichasieĺcy Kalinoŭskaja",
+   "osmId": "242981221",
+   "volost": "svislackaja"
+  },
+  {
+   "id": "hluski-svislackaja",
+   "name": {
+    "ru": "Глушки",
+    "be": "Глушкі",
+    "en": "Hluški"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Свислочская волость, Волковысский уезд",
+    "be": "Свіслацкая воласць, Ваўкавыскі павет",
+    "en": "Svislač volost, Vaŭkavysk district"
+   },
+   "lat": 52.984914,
+   "lng": 24.071737,
+   "parish": "jacviesk",
+   "alt": "Глушки Глушок Глушкі Hluški Hłuszki",
+   "osmId": "242982741",
+   "volost": "svislackaja"
   }
  ]
 }

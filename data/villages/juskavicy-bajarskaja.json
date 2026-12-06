@@ -1,0 +1,175 @@
+{
+ "id": "juskavicy-bajarskaja",
+ "name": {
+  "ru": "Юшковичи",
+  "be": "Юшкавічы",
+  "en": "Juškavičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "jacviesk",
+ "alt": "Юшковичи Юшкевичи Юшкавічы Juškavičy Juszkiewicze",
+ "docs": [
+  {
+   "key": "kas-151-1-45",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Лицевые счета ссуд волостной ссудо-сберегательной кассы",
+    "be": "Асабовыя рахункі пазык валаснай пазыкова-ашчаднай касы",
+    "en": "Loan accounts of the volost savings-and-loan fund"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "1909–1913 · волостная ссудо-сберегательная касса",
+    "be": "1909–1913 · валасная пазыкова-ашчадная каса",
+    "en": "1909–1913 · volost savings-and-loan fund"
+   },
+   "description": {
+    "ru": "Дело НИАБ в Гродно (ф. 151, оп. 1, д. 45) — лицевые счета ссуд волостной ссудо-сберегательной кассы за 1913 год (в выписанных счетах — ссуды 1909–1913 годов): номер счёта, заёмщик, деревня, дата и сумма ссуды, иногда поручители. Частичная выписка: выписаны отдельные счета, не всё дело. Если счёта здесь нет, это не значит, что его нет в деле. Индекс набран вручную; записи как в выписке.",
+    "be": "Справа НГАБ у Гродне (ф. 151, воп. 1, спр. 45) — асабовыя рахункі пазык валаснай пазыкова-ашчаднай касы за 1913 год (у выпісаных рахунках — пазыкі 1909–1913 гадоў): нумар рахунку, пазычальнік, вёска, дата і сума пазыкі, часам паручыцелі. Частковая выпіска: выпісаны асобныя рахункі, не ўся справа. Калі рахунку тут няма, гэта не значыць, што яго няма ў справе. Індэкс набраны ўручную; запісы як у выпісцы.",
+    "en": "NHAB in Hrodna file (f. 151, inv. 1, file 45): personal loan accounts of the volost savings-and-loan fund for 1913 (the accounts extracted record loans of 1909–1913): account number, borrower, village, date and amount of the loan, sometimes guarantors. A partial extract: individual accounts only, not the whole file. If an account is not here, it may still be in the file. Indexed by hand; entries as in the extract."
+   },
+   "csv": {
+    "zhiteli": "data/docs/kas-151-1-45/zhiteli.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ в Гродно, ф. 151, оп. 1, д. 45",
+     "doc": "Лицевые счета ссуд волостной ссудо-сберегательной кассы за 1913 г., 340 л.",
+     "years": "1909–1913",
+     "leaves": "",
+     "records": "счета 5"
+    }
+   ],
+   "senders": [
+    {
+     "name": "Jan Kabay",
+     "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3",
+     "sex": "m",
+     "what": {
+      "ru": "частичная выписка: ссуды кассы 1909–1913",
+      "be": "частковая выпіска: пазыкі касы 1909–1913",
+      "en": "partial extract: loan fund 1909–1913"
+     }
+    }
+   ],
+   "downloads": [],
+   "kindWord": {
+    "ru": "лицевые счета",
+    "be": "асабовыя рахункі",
+    "en": "loan accounts"
+   },
+   "tab": {
+    "ru": "Ссуды кассы",
+    "be": "Пазыкі касы",
+    "en": "Loan fund"
+   },
+   "tabShort": {
+    "ru": "ссуды",
+    "be": "пазыкі",
+    "en": "loans"
+   },
+   "year": "1909–1913",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Юшковичи"
+    ],
+    "main": [
+     "Юшковичи"
+    ],
+    "year": "1909–1913"
+   },
+   "findKeys": null,
+   "siblings": [
+    "hrycki-svislackaja",
+    "juskavicy-bajarskaja",
+    "biazvodniki-svislackaja",
+    "lichasielcy-svislackaja"
+   ],
+   "srcYear": "1909–1913",
+   "leavesWord": "л.",
+   "catCol": null,
+   "placeInfo": null,
+   "tcols": [
+    {
+     "h": {
+      "ru": "Счёт №",
+      "be": "Рахунак №",
+      "en": "Account no."
+     },
+     "f": "Счёт №"
+    },
+    {
+     "h": {
+      "ru": "Фамилия",
+      "be": "Прозвішча",
+      "en": "Surname"
+     },
+     "f": "Фамилия"
+    },
+    {
+     "h": {
+      "ru": "Имя и отчество",
+      "be": "Імя і імя па бацьку",
+      "en": "Name and patronymic"
+     },
+     "f": "Имя и отчество"
+    },
+    {
+     "h": {
+      "ru": "Деревня (как в деле)",
+      "be": "Вёска (як у справе)",
+      "en": "Village (as written)"
+     },
+     "f": "Как в деле"
+    },
+    {
+     "h": {
+      "ru": "Получил ссуду",
+      "be": "Атрымаў пазыку",
+      "en": "Loan received"
+     },
+     "f": "Получил ссуду"
+    },
+    {
+     "h": {
+      "ru": "Сумма",
+      "be": "Сума",
+      "en": "Amount"
+     },
+     "f": "Сумма"
+    },
+    {
+     "h": {
+      "ru": "Поручители",
+      "be": "Паручыцелі",
+      "en": "Guarantors"
+     },
+     "f": "Поручители"
+    },
+    {
+     "h": {
+      "ru": "Лист",
+      "be": "Аркуш",
+      "en": "Folio"
+     },
+     "f": "Лист"
+    }
+   ]
+  }
+ ],
+ "lat": 52.973095,
+ "lng": 24.170588,
+ "region": {
+  "ru": "Боярская волость, Волковысский уезд",
+  "be": "Баярская воласць, Ваўкавыскі павет",
+  "en": "Bajary volost, Vaŭkavysk district"
+ },
+ "osmId": "242982711"
+}
