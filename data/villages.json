@@ -68219,15 +68219,100 @@
   "lat": 52.14867,
   "lng": 23.86231,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "zbr-ljus-1859",
+    "year": 1859,
+    "kind": "list",
+    "state": "indexed",
+    "n": 8,
+    "households": 7,
+    "m": 8,
+    "f": 0,
+    "label": {
+     "ru": "сведения 1859",
+     "be": "звесткі 1859",
+     "en": "records 1859"
+    }
+   },
+   {
+    "key": "zbr-ljus-1868",
+    "year": 1868,
+    "kind": "list",
+    "state": "indexed",
+    "n": 79,
+    "households": 7,
+    "m": 36,
+    "f": 43,
+    "label": {
+     "ru": "список ок. 1868",
+     "be": "спіс каля 1868",
+     "en": "list c. 1868"
+    }
+   }
+  ],
   "page": true,
   "alt": "Харитоны Харытоны Charytony Грицук Hryciuk",
-  "manual": true,
   "region": {
    "ru": "Збироговская волость, Кобринский уезд",
    "be": "Збірогаўская воласць, Кобрынскі павет",
    "en": "Zbirohaŭ volost, Kobryn district"
   },
   "osmId": "242980205"
+ },
+ {
+  "id": "valoski-zbirohauskaja",
+  "name": {
+   "ru": "Волоски",
+   "be": "Валоскі",
+   "en": "Vałoski"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.159797,
+  "lng": 23.849372,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "zbr-ljus-1859",
+    "year": 1859,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 2,
+    "m": 4,
+    "f": 0,
+    "label": {
+     "ru": "сведения 1859",
+     "be": "звесткі 1859",
+     "en": "records 1859"
+    }
+   },
+   {
+    "key": "zbr-ljus-1868",
+    "year": 1868,
+    "kind": "list",
+    "state": "indexed",
+    "n": 49,
+    "households": 4,
+    "m": 25,
+    "f": 24,
+    "label": {
+     "ru": "список ок. 1868",
+     "be": "спіс каля 1868",
+     "en": "list c. 1868"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Волоски Валоскі Vałoski Воловки",
+  "region": {
+   "ru": "Збироговская волость, Кобринский уезд",
+   "be": "Збірогаўская воласць, Кобрынскі павет",
+   "en": "Zbirohaŭskaja volost, Kobrynski district"
+  }
  }
 ]

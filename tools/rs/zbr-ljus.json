@@ -1,0 +1,56 @@
+{
+ "_": "Дело о люстрации казённого имения Збироги (НИАБ в Гродно 31-2-2529), л. 35–38: именной список домохозяев казённого селения (возраст «наличных» = X ревизия + 10 → ок. 1868); выкупной акт л. 19 — в «Хозяйстве» глав дворов. Прислал @aleksandr26, ИИ Gemini Neon, 06.12.2026.",
+ "key": "zbr-ljus",
+ "prefix": "ZBR",
+ "year": 1868,
+ "volost": "zbirohauskaja",
+ "places": [
+  {
+   "id": "charytony-zbirohauskaja",
+   "ru": "Харитоны",
+   "be": "Харытоны",
+   "osm": "242980205",
+   "as": [
+    "Харитоны"
+   ]
+  },
+  {
+   "id": "valoski-zbirohauskaja",
+   "ru": "Волоски",
+   "be": "Валоскі",
+   "osm": "2798117697",
+   "as": [
+    "Волоски"
+   ],
+   "alt": [
+    "Воловки"
+   ]
+  }
+ ],
+ "doc": {
+  "title": {
+   "ru": "Именной список домохозяев казённого имения Збироги",
+   "be": "Іменны спіс гаспадароў казённага маёнтка Збірагі",
+   "en": "Name list of householders of the Zbirahi crown estate"
+  },
+  "subtitle": {
+   "ru": "около 1868 · Кобринский уезд",
+   "be": "каля 1868 · Кобрынскі павет",
+   "en": "c. 1868 · Kobryń district"
+  },
+  "description": {
+   "ru": "Именной список домохозяев казённого селения из дела о люстрации казённого имения Збироги Кобринского уезда. По каждой семье — № по поверочному списку и № сказок, все члены семьи с родством, возраст по X ревизии (1858) и «наличных» — на 10 лет больше, то есть список составлен около 1868 года (последние отметки — о рекрутах 1866 и 1868 годов). В графе перемен после ревизии — кто умер, вышла замуж, сдан в рекруты, перешёл в другую деревню, родился или прибыл после ревизии (эти пометки — при наведении на имя). Итоги всех семей сходятся с документом. Сканы частичные: в индекс вошли деревни Харитоны (семьи № 6–12, л. 35–37) и Волоски (№ 13–16 и семья огородника-солдата, л. 37–38); листы до 35-го и 39–40 не присланы. У глав дворов в подсказке у номера двора — их наделы и выкупные платежи по выкупному акту того же дела (л. 19): число душ, десятины усадебной, пахотной и сенокосной земли, годовой выкуп; кроме того, у всех домохозяев и огородника — общее пастбище 9 дес.; всего удобной земли 120,90 дес., выкупа 111 р. 52 к. в год. Индекс составлен ИИ (Gemini Neon) и сверен со снимками.",
+   "be": "Іменны спіс гаспадароў казённага паселішча са справы пра люстрацыю казённага маёнтка Збірагі Кобрынскага павета. Па кожнай сям'і — № па праверачным спісе і № казак, усе члены сям'і са сваяцтвам, узрост па X рэвізіі (1858) і «наяўных» — на 10 гадоў большы, гэта значыць спіс складзены каля 1868 года (апошнія адзнакі — пра рэкрутаў 1866 і 1868 гадоў). У графе змен пасля рэвізіі — хто памёр, выйшла замуж, аддадзены ў рэкруты, перайшоў у іншую вёску, нарадзіўся або прыбыў пасля рэвізіі (гэтыя адзнакі — пры навядзенні на імя). Вынікі ўсіх сем'яў супадаюць з дакументам. Сканы няпоўныя: у індэкс увайшлі вёскі Харытоны (сем'і № 6–12, арк. 35–37) і Валоскі (№ 13–16 і сям'я агародніка-салдата, арк. 37–38); аркушы да 35-га і 39–40 не дасланы. У галоў двароў у падказцы ля нумара двара — іх надзелы і выкупныя плацяжы паводле выкупнога акта той жа справы (арк. 19): колькасць душ, дзесяціны сядзібнай, ворнай і сенакоснай зямлі, гадавы выкуп; акрамя таго, у ўсіх гаспадароў і агародніка — агульная паша 9 дзес.; усяго выгоднай зямлі 120,90 дзес., выкупу 111 р. 52 к. за год. Індэкс складзены ШІ (Gemini Neon) і звераны са здымкамі.",
+   "en": "Name list of householders of a crown settlement from the file on the lustration of the Zbirahi crown estate, Kobryń district. For each family: the number in the verification list and in the revision tales, every family member with their relation, age at the 10th revision (1858) and “present” age — ten years more, so the list dates from about 1868 (the latest notes are of recruits taken in 1866 and 1868). The column of changes since the revision shows who died, married away, was taken as a recruit, moved to another village, was born or arrived after the revision (these notes appear on hovering over the name). The totals of every family agree with the document. The scans are partial: the index covers Charytony (families 6–12, ff. 35–37) and Valoski (nos. 13–16 and a soldier-cottager family, ff. 37–38); folios before 35 and 39–40 were not sent. For household heads the hint at the household number gives their allotments and redemption payments from the redemption act in the same file (f. 19): number of souls, desyatinas of homestead, arable and hay land, annual redemption payment; in addition all householders and the cottager share a pasture of 9 des.; in all 120.90 des. of usable land and 111 rub. 52 kop. of redemption a year. The index was made by AI (Gemini Neon) and checked against the images."
+  },
+  "code": "НИАБ в Гродно, ф. 31, оп. 2, д. 2529",
+  "srcDoc": "Дело о люстрации казённого имения Збироги: именной список домохозяев казённого селения (д. Харитоны, Волоски), ок. 1868; выкупной акт",
+  "leaves": "л. 19, 35–38",
+  "what": {
+   "ru": "именной список домохозяев ок. 1868",
+   "be": "іменны спіс гаспадароў каля 1868",
+   "en": "name list of householders c. 1868"
+  }
+ },
+ "prevYear": 1858
+}
