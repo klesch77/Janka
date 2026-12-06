@@ -431,7 +431,7 @@
   await Promise.all(PT.map(async (tp) => {
     const rows = await loadRecords(data, tp);
     raw[tp] = rows;
-    recs[tp] = rows.map((r) => { const s = shapeRow(tp, r); s.words = words([s.a, s.b, s.c, s.e].join(' ')); return s; });
+    recs[tp] = rows.map((r) => { const s = shapeRow(tp, r); s.words = words([s.a, s.b, s.c, s.e, s.x].join(' ')); return s; });
   }));
 
   /* график по годам */
@@ -512,7 +512,7 @@
     if (page >= pages) page = pages - 1;
     const from = page * size;
     const SHEET = SHEET_TABS[tab];
-    $('tbody').innerHTML = list.slice(from, from + size).map((r) => `<tr${r.id ? ` data-id="${esc(r.id)}"` : ''}${r.id && r.id === recId ? ' class="hl"' : ''}><td class="nowrap">${esc(fmtDate(r.date))}</td><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${esc(r.c)}</td><td>${esc(r.e)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${leafHtml(r.s)}${fixBtn(r.row, SHEET, data.sheet, !data.sheet)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
+    $('tbody').innerHTML = list.slice(from, from + size).map((r) => `<tr${r.id ? ` data-id="${esc(r.id)}"` : ''}${r.id && r.id === recId ? ' class="hl"' : ''}><td class="nowrap">${esc(fmtDate(r.date))}</td><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${esc(r.c)}</td><td>${esc(r.e)}${r.x ? `<div style="font-size:12px;color:var(--muted);margin-top:2px">${esc(r.x)}</div>` : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${leafHtml(r.s)}${fixBtn(r.row, SHEET, data.sheet, !data.sheet)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
     $('more').innerHTML = `<div class="pager">
       <label>${esc(t('perPage'))} <select id="per">${[25, 50, 100, 200, 0].map((n) => `<option value="${n}"${n === per ? ' selected' : ''}>${n || esc(t('all'))}</option>`).join('')}</select></label>
       ${pages > 1 ? `<span class="pages"><button type="button" id="pg-prev"${page === 0 ? ' disabled' : ''}>${esc(t('prev'))}</button><span>${esc(t('pageOf').replace('%', page + 1).replace('#', pages))}</span><button type="button" id="pg-next"${page >= pages - 1 ? ' disabled' : ''}>${esc(t('next'))}</button></span>` : ''}</div>`;

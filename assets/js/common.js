@@ -512,7 +512,10 @@ const ptypes = (data) => TYPES.filter((tp) => data.records && data.records[tp]);
 function shape(type, r) {
   const dt = r['Дата'] || r['Год'];
   if (type === 'kreshchenija') return { date: dt, year: r['Год'], a: [r['Имя ребёнка'], r['Имя при миропомазании'] && !/^—/.test(r['Имя при миропомазании'].trim()) ? 'мир. ' + r['Имя при миропомазании'] : ''].filter(Boolean).join(', '), b: [[r['Отец'], r['Мать']].filter((x) => x && x !== '—').join(' и '), r['Фамилия (как в книге)']].filter(Boolean).join(' · '), c: r['Деревня / откуда кумовья'] || r['Место'] || '', e: [r['Восприемник'], r['Восприемница']].filter((x) => x && x !== '—').join(', '), s: r['Лист'] || (r['Кадр'] ? (LANG === 'en' ? 'image ' : 'кадр ') + r['Кадр'] : '') };
-  if (type === 'braki') return { date: dt, year: r['Год'], a: r['Жених'] + (r['Жених: М/В'] === 'В' ? ', вдовец' : ''), b: r['Невеста'] + (r['Невеста: Д/В'] === 'В' ? ', вдова' : ''), c: [r['Жених откуда'], r['Невеста откуда']].filter((x, i, arr) => x && x !== '—' && arr.indexOf(x) === i).join(' / '), e: [r['Свидетели'], r['Где венчались'] ? (LANG === 'be' ? 'вянчаліся: ' : LANG === 'en' ? 'married at: ' : 'венчались: ') + r['Где венчались'] : ''].filter(Boolean).join('; '), s: r['Лист'] };
+  /* родители жениха и невесты — показывать всегда, где они есть в записи (решение Артёма 06.12.2026, Смиловичи) */
+  const brAge = (v) => (v ? `, ${v}${/^\d+$/.test(v) ? (LANG === 'en' ? '' : ' л.') : ''}` : '');
+  const brPar = (f, m) => { const x = [f, m].filter((y) => y && y !== '—').join(LANG === 'en' ? ' and ' : ' и '); return x ? ` · ${LANG === 'be' ? 'бацькі' : LANG === 'en' ? 'parents' : 'родители'}: ${x}` : ''; };
+  if (type === 'braki') return { date: dt, year: r['Год'], a: (r['Жених'] || '') + brAge(r['Жених: возраст']) + (r['Жених: М/В'] === 'В' ? ', вдовец' : '') + brPar(r['Отец жениха'], r['Мать жениха']), b: (r['Невеста'] || '') + brAge(r['Невеста: возраст']) + (r['Невеста: Д/В'] === 'В' ? ', вдова' : '') + brPar(r['Отец невесты'], r['Мать невесты']), c: [r['Жених откуда'], r['Невеста откуда']].filter((x, i, arr) => x && x !== '—' && arr.indexOf(x) === i).join(' / '), e: [r['Свидетели'], r['Где венчались'] ? (LANG === 'be' ? 'вянчаліся: ' : LANG === 'en' ? 'married at: ' : 'венчались: ') + r['Где венчались'] : ''].filter(Boolean).join('; '), s: r['Лист'] };
   if (type === 'obyski') {
     const age = (v) => (v ? `, ${v}${/^\d+$/.test(v) ? (LANG === 'en' ? '' : ' л.') : ''}` : '');
     return { date: dt, year: r['Год'], a: (r['Жених'] || '') + age(r['Жених: возраст']), b: (r['Невеста'] || '') + age(r['Невеста: возраст']), c: [r['Жених откуда'], r['Невеста откуда']].filter((x) => x && x !== '—').join(' / '), e: r['Поручители'] || '', s: r['Лист'] };
@@ -520,7 +523,13 @@ function shape(type, r) {
   if (type === 'prisoedinenija') return { date: dt, year: r['Год'], a: r['Присоединившийся'] || '', b: r['Возраст'] || '', c: r['Звание и прежнее вероисповедание'] || '', e: r['Свидетели'] || '', s: r['Лист'] };
   return { date: dt, year: r['Год'], a: r['Умерший'], b: r['Возраст'], c: r['Деревня'], e: r['Причина смерти'] || '', s: r['Лист'] };
 }
-function shapeRow(type, r) { const s = shape(type, r); s.id = r.ID || ''; s.ok = isChecked(r); s.row = r; return s;
+/* генеалогические данные не теряются (решение Артёма 06.12.2026): колонки записи, которых вид таблицы не показывает, — строкой «колонка: значение» под деталями; служебные и примечания — нет */
+const SHAPE_SERVICE = new Set(['ID', '№', 'Лист', 'Проверено', 'Кадр', 'Дело', 'Примечание', 'Искомые фамилии', 'Пометки', 'Текст записи (книга)']);
+function shapeRow(type, r) {
+  const seen = new Set(); const pr = new Proxy(r, { get: (o, k) => { seen.add(k); return o[k]; } });
+  const s = shape(type, pr); s.id = r.ID || ''; s.ok = isChecked(r); s.row = r;
+  s.x = Object.keys(r).filter((k) => !seen.has(k) && !SHAPE_SERVICE.has(k) && r[k] && String(r[k]).trim() && r[k] !== '—').map((k) => `${k}: ${String(r[k]).trim()}`).join(' · ');
+  return s;
 }
 const COLS = {
   kreshchenija: { ru: ['Дата', 'Ребёнок', 'Родители и фамилия', 'Деревня', 'Восприемники', 'Источник'], be: ['Дата', 'Дзіця', 'Бацькі і прозвішча', 'Вёска', 'Хросныя', 'Крыніца'], en: ['Date', 'Child', 'Parents, surname', 'Village', 'Godparents', 'Source'] },
