@@ -109,7 +109,7 @@
   }
 
   /* дела о переходе в православие / католичество, где упомянут этот храм */
-  var CONV_P = data.conv && data.conv.length ? drawConv() : null, LIST_SET = null, METR_YRS = '';
+  var CONV_P = data.conv && data.conv.length ? drawConv() : null, LIST_SET = null, LIST_GO = null, METR_YRS = '';
   /* выписки из дел о шляхте (data/docs/vyp, 04.12.2026): новое дело по нескольким храмам — свои строки у каждого храма */
   var VYP_P = data.vyp && data.vyp.length ? drawVyp() : null;
   drawSostav();
@@ -285,6 +285,14 @@
 
   /* списки прихожан / исповедные ведомости (если есть) */
   if (data.lists && data.lists.length) await drawLists();
+  /* запись списка по ?rec=ID: вкладка «lists-год», строка подсвечена (06.12.2026) */
+  function goList(id) {
+    const y = id && LIST_GO ? LIST_GO(id) : null; if (!y) return false;
+    recId = id;
+    history.replaceState(null, '', location.pathname + location.search + '#doc=lists-' + y);
+    const b = document.querySelector(`#dtabs button[data-k="lists-${CSS.escape(y)}"]`); if (b) b.click();
+    LIST_GO(id); return true;
+  }
   if (!data.records) {
     $('no-index').hidden = false; $('no-index').textContent = data.lists && data.lists.length ? t('noMetrics') : data.sostav && data.sostav.kind === 'rev' ? t('noMetricsRev') : t('noIndex');
     /* другие документы прихода (визитации и т. п.): ссылка на документ и его места */
@@ -297,6 +305,8 @@
     }
     if ((data.history || []).length && !(data.docs || []).length) $('no-index').hidden = true;   /* храм только с историями — без пометки «индекс готовится» */
     await docBar();
+    window.JankaGoRec = (id) => goList(id || '');   /* без метрик — переход к записи списка */
+    if (recId) goList(recId);
     return;
   }
 
@@ -355,6 +365,17 @@
       $('ltabs').innerHTML = years.map((y) => `<button type="button" role="tab" data-y="${esc(y)}" aria-selected="${y === yr}">${esc(y)}</button>`).join('');
       $('ltabs').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; yr = b.dataset.y; $('ltabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x === b))); setYear(); });
     }
+    /* переход к записи списка (?rec=ID из разбора правок и поиска, 06.12.2026): год, сброс фильтров, страница, подсветка */
+    LIST_GO = (id) => {
+      const y = id && years.find((yy) => sets[yy].rows.some((r) => String(r.row.ID || '') === id)); if (!y) return null;
+      if (y !== yr) { yr = y; $('ltabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x.dataset.y === y))); setYear(); }
+      $('lq').value = ''; $('lplace').value = '';
+      let per = 50; try { per = +(localStorage.getItem('janka-per') || 50); } catch (e) {}
+      const i = sets[y].rows.findIndex((r) => String(r.row.ID || '') === id); lpage = per > 0 ? Math.floor(i / per) : 0;
+      drawList();
+      const tr = document.querySelector(`#ltbody tr[data-id="${CSS.escape(id)}"]`); if (tr) setTimeout(() => tr.scrollIntoView({ block: 'center' }), 50);
+      return y;
+    };
     LIST_SET = (y) => { if (y === yr || !sets[y]) return; yr = y; $('ltabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x.dataset.y === y))); setYear(); };
     $('lq').placeholder = t('searchPh'); $('lq-label').textContent = t('searchPh'); $('lplace-label').textContent = t('placeCol');
     function setYear() {
@@ -408,7 +429,8 @@
       $('ltbody').innerHTML = list.slice(from, from + size).map((r) => {
         const key = r.place + '|' + r.hh, first = key !== prevHH; prevHH = key;
         const sex = r.sex === 'М' ? (LANG === 'en' ? 'm' : 'м') : r.sex === 'Ж' ? (LANG === 'en' ? 'f' : 'ж') : '';
-        return `<tr${first ? ' class="head1"' : ''}><td>${first ? `${esc(r.hh)}<span class="hhn">${esc(r.place)}</span>` : ''}</td><td class="raw">${esc(r.raw)}</td><td>${r.note ? `<span title="${esc(r.note)}" style="border-bottom:1px dotted currentColor;cursor:help">${esc(r.pl)}</span>` : esc(r.pl)}${r.famNote ? ` <span class="fam-n">${esc(r.famNote)}</span>` : ''}${r.est ? `<span class="hhn">${esc(r.est)}</span>` : ''}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sex ? ' ' + sex : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${leafHtml(r.s)}${fixBtn(r.row, (data.lists.find((L) => L.year === yr) || {}).sheet, data.sheet)}</td></tr>`;
+        const rid = String(r.row.ID || ''), hl = rid && rid === recId;
+        return `<tr${rid ? ` data-id="${esc(rid)}"` : ''}${first || hl ? ` class="${[first ? 'head1' : '', hl ? 'hl' : ''].join(' ').trim()}"` : ''}><td>${first ? `${esc(r.hh)}<span class="hhn">${esc(r.place)}</span>` : ''}</td><td class="raw">${esc(r.raw)}</td><td>${r.note ? `<span title="${esc(r.note)}" style="border-bottom:1px dotted currentColor;cursor:help">${esc(r.pl)}</span>` : esc(r.pl)}${r.famNote ? ` <span class="fam-n">${esc(r.famNote)}</span>` : ''}${r.est ? `<span class="hhn">${esc(r.est)}</span>` : ''}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sex ? ' ' + sex : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${leafHtml(r.s)}${fixBtn(r.row, (data.lists.find((L) => L.year === yr) || {}).sheet, data.sheet)}</td></tr>`;
       }).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
       $('lmore').innerHTML = `<div class="pager">
         <label>${esc(t('perPage'))} <select id="lper">${[25, 50, 100, 200, 0].map((n) => `<option value="${n}"${n === per ? ' selected' : ''}>${n || esc(t('all'))}</option>`).join('')}</select></label>
@@ -536,6 +558,8 @@
     }
     drawTable();
     if (recId) { const tr = document.querySelector(`#tbody tr[data-id="${CSS.escape(recId)}"]`); if (tr) setTimeout(() => tr.scrollIntoView({ block: 'center' }), 50); }
+    /* записи списков прихожан (не метрики): открыть вкладку документа «lists-год» и строку (06.12.2026 — раньше ссылка из разбора правок вела в начало страницы) */
+    if (!tp && recId && goList(recId)) return true;
     return !!tp;
   };
   goRec(recId);
