@@ -68314,5 +68314,45 @@
    "be": "Збірогаўская воласць, Кобрынскі павет",
    "en": "Zbirohaŭskaja volost, Kobrynski district"
   }
+ },
+ {
+  "id": "kasaleva-zbirohauskaja",
+  "name": {
+   "ru": "Кошелево",
+   "be": "Кошалева",
+   "en": "Košaleva"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.138346,
+  "lng": 23.849958,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ksl-inv-1847",
+    "year": 1847,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 36,
+    "households": 9,
+    "m": 19,
+    "f": 17,
+    "label": {
+     "ru": "инв. 1847",
+     "be": "інв. 1847",
+     "en": "inv. 1847"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Кошелево Кошалева Košaleva Кошилово Кошиловка Koszelewo",
+  "region": {
+   "ru": "Збироговская волость, Кобринский уезд",
+   "be": "Збірогаўская воласць, Кобрынскі павет",
+   "en": "Zbirohaŭskaja volost, Kobrynski district"
+  }
  }
 ]

@@ -1,0 +1,185 @@
+{
+ "id": "kasaleva-zbirohauskaja",
+ "name": {
+  "ru": "Кошелево",
+  "be": "Кошалева",
+  "en": "Košaleva"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Кошелево Кошалева Košaleva Кошилово Кошиловка Koszelewo",
+ "region": {
+  "ru": "Збироговская волость, Кобринский уезд",
+  "be": "Збірогаўская воласць, Кобрынскі павет",
+  "en": "Zbirohaŭskaja volost, Kobrynski district"
+ },
+ "docs": [
+  {
+   "key": "ksl-inv-1847",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Инвентарное описание имения Кошелево",
+    "be": "Інвентарнае апісанне маёнтка Кошалева",
+    "en": "Inventory description of the Kašaleva estate"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "1847–1848 · Кобринский уезд · частичная выписка",
+    "be": "1847–1848 · Кобрынскі павет · частковая выпіска",
+    "en": "1847–1848 · Kobryn district · partial extract"
+   },
+   "description": {
+    "ru": "Дело об утверждении инвентарного описания имения Кошелево Кобринского уезда помещицы Каролины Станиславской, 1847–1848. Частичная выписка: сохранился скан одного листа (л. 40 об.) — дворы крестьян тяглых № 11–15 деревни Кошелево и четверо дворовых людей. Дворов 1–10 и правой половины таблицы (остальных граф) нет. Если записи здесь нет, это не значит, что её нет в деле. По итогам листа в деревне было 62 души мужского и 41 женского пола по ревизии; во всём имении наличных рабочих — 31 мужчина и 31 женщина, не рабочих мужчин — 27. Записи — как в документе, в современной орфографии; «(?)» — неуверенное чтение. Индекс составлен ИИ (Gemini Neon) и сверен со сканом.",
+    "be": "Справа аб зацвярджэнні інвентарнага апісання маёнтка Кошалева Кобрынскага павета памешчыцы Караліны Станіслаўскай, 1847–1848. Частковая выпіска: захаваўся скан аднаго аркуша (л. 40 адв.) — двары цяглых сялян № 11–15 вёскі Кошалева і чацвёра дваровых людзей. Двароў 1–10 і правай паловы табліцы (астатніх граф) няма. Калі запісу тут няма, гэта не значыць, што яго няма ў справе. Паводле вынікаў аркуша ў вёсцы было 62 душы мужчынскага і 41 жаночага полу па рэвізіі; ва ўсім маёнтку наяўных рабочых — 31 мужчына і 31 жанчына, нерабочых мужчын — 27. Запісы — як у дакуменце, у сучаснай арфаграфіі; «(?)» — няпэўнае чытанне. Індэкс складзены ШІ (Gemini Neon) і звераны са сканам.",
+    "en": "File on the approval of the inventory description of the Kašaleva estate, Kobryn district, owned by Karolina Stanisławska, 1847–1848. Partial extract: only one leaf survives in the scans (f. 40v) — taxed peasant households nos. 11–15 of Kašaleva village and four household servants. Households 1–10 and the right half of the table (the remaining columns) are missing. If an entry is not here, it does not mean it is not in the file. By the leaf’s totals the village had 62 male and 41 female revision souls; the whole estate had 31 working men, 31 working women and 27 non-working men present. Entries follow the document in modern spelling; “(?)” marks an uncertain reading. The index was made by AI (Gemini Neon) and checked against the scan."
+   },
+   "csv": {
+    "zhiteli": "data/docs/ksl-inv/zhiteli.csv",
+    "itogi": "data/docs/ksl-inv/itogi.csv",
+    "familii": "data/docs/ksl-inv/familii.csv"
+   },
+   "finds": [
+    {
+     "kind": "record",
+     "date": "1847–1848",
+     "source": "НИАБ в Гродно, ф. 96, оп. 1, д. 918, л. 40 об.",
+     "tag": {
+      "ru": "Уцелел один лист",
+      "be": "Ацалеў адзін аркуш",
+      "en": "A single surviving leaf"
+     },
+     "text": {
+      "ru": "От описи деревни Кошелево сохранился скан только конца списка — дворы № 11–15. По итогу на листе в деревне числилось 62 души мужского и 41 женского пола по ревизии, так что большинство жителей в эту выписку не попало.",
+      "be": "Ад вопісу вёскі Кошалева захаваўся скан толькі канца спіса — двары № 11–15. Паводле выніку на аркушы ў вёсцы лічылася 62 душы мужчынскага і 41 жаночага полу па рэвізіі, так што большасць жыхароў у гэтую выпіску не трапіла.",
+      "en": "Only the end of the Kašaleva list survives in the scans — households nos. 11–15. The leaf’s total gives 62 male and 41 female revision souls for the village, so most villagers are not in this extract."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1847–1848",
+     "source": "НИАБ в Гродно, ф. 96, оп. 1, д. 918, л. 40 об.",
+     "tag": {
+      "ru": "Два Степана Логицких",
+      "be": "Два Сцяпаны Лагіцкія",
+      "en": "Two Stepans Łohicki"
+     },
+     "text": {
+      "ru": "Двор № 12 возглавляет вдовец Степан Лукьянов Логицкий (?) 60 лет, соседний № 13 — Степан Корнилов Логицкий (?) 40 лет. Отчества разные, так что это не отец и сын; в каком они родстве, лист не говорит.",
+      "be": "Двор № 12 узначальвае ўдавец Сцяпан Лук’янаў Лагіцкі (?) 60 гадоў, суседні № 13 — Сцяпан Карнілаў Лагіцкі (?) 40 гадоў. Імёны па бацьку розныя, так што гэта не бацька і сын; у якім яны сваяцтве, аркуш не кажа.",
+      "en": "Household no. 12 is headed by the widower Stepan Łukjanaŭ Łohicki (?), 60, and the next one, no. 13, by Stepan Karniłaŭ Łohicki (?), 40. Their patronymics differ, so they are not father and son; the leaf does not say how they were related."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1847–1848",
+     "source": "НИАБ в Гродно, ф. 96, оп. 1, д. 918, л. 40 об.",
+     "tag": {
+      "ru": "Дворовые люди имения",
+      "be": "Дваровыя людзі маёнтка",
+      "en": "The estate’s household servants"
+     },
+     "text": {
+      "ru": "Кроме тяглых крестьян, в имении записаны четверо дворовых людей — одни мужчины: Павлюк и Роман Демьяновы, Матвей Тимощук и Ничипор Лабко (?). Двое из них отмечены рабочими, двое — нерабочими.",
+      "be": "Акрамя цяглых сялян, у маёнтку запісаныя чацвёра дваровых людзей — адны мужчыны: Паўлюк і Раман Дзем’янавы, Мацвей Цімашчук і Нічыпар Лабко (?). Двое з іх адзначаныя рабочымі, двое — нерабочымі.",
+      "en": "Besides the taxed peasants, the estate lists four household servants, all men: Paŭluk and Raman Dziemjanaŭ, Macviej Cimaščuk and Ničypar Łabko (?). Two are marked as working and two as non-working."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "НИАБ в Гродно, ф. 96, оп. 1, д. 918",
+     "doc": "Дело об утверждении инвентарного описания имения Кошелево Кобринского уезда помещицы Каролины Станиславской (частичная выписка) · ИИ-индекс (Gemini Neon)",
+     "years": "1847–1848",
+     "leaves": "л. 40 об.",
+     "records": "жители 36",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Александр (@aleksandr26)",
+     "sex": "m",
+     "what": {
+      "ru": "инвентарь 1847–1848 (частичная выписка)",
+      "be": "інвентар 1847–1848 (частковая выпіска)",
+      "en": "inventory, 1847–1848 (partial extract)"
+     },
+     "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/ksl-inv-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/ksl-inv/zhiteli.csv"
+    }
+   ],
+   "kindWord": {
+    "ru": "инвентарь",
+    "be": "інвентар",
+    "en": "inventory"
+   },
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "tabShort": {
+    "ru": "инв.",
+    "be": "інв.",
+    "en": "inv."
+   },
+   "year": "1847",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Кошелево"
+    ],
+    "main": [
+     "Кошелево"
+    ],
+    "year": "1847"
+   },
+   "findKeys": null,
+   "siblings": [
+    "kasaleva-zbirohauskaja"
+   ],
+   "srcYear": "1847",
+   "leavesWord": {
+    "ru": "л.",
+    "be": "л.",
+    "en": "f."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  }
+ ]
+}
