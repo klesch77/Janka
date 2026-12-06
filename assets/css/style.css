@@ -1340,5 +1340,5 @@ b.hit { font-weight: 700; color: var(--ink); }
 .va-tbl td { padding: 6px 8px; vertical-align: top; }
 .fix-del.off { color: var(--muted); opacity: .55; cursor: help; text-decoration: none; }   /* удалить можно только пустую запись (06.12.2026) */
 /* ✎ названия документа — сразу после заголовка (06.12.2026) */
-.dk-title-ed { margin-left: .35em; vertical-align: .35em; }
-.dk-title-ed .linkbtn { font-size: 18px; line-height: 1; padding: 2px 4px; color: var(--teal); text-decoration: none; }
+.dk-title-ed { margin-left: .12em; vertical-align: baseline; }
+.dk-title-ed .linkbtn { font-size: 15px; line-height: 1; padding: 0 2px; color: var(--teal); text-decoration: none; vertical-align: baseline; }
