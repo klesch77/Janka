@@ -59,9 +59,11 @@
     const ctx = await window.JankaReady; const u = ctx && ctx.auth.currentUser; if (!u || !window.JankaApi) return;
     const me = O0 && O0.people && O0.people[u.uid];
     if (!((d.owners || []).includes(u.uid) || (me && me.rank === 'великий князь'))) return;
-    const a = document.createElement('p'); a.className = 'mem-add-top';
-    a.innerHTML = `<button type="button" class="linkbtn">✎ ${esc(L3('Название документа', 'Назва дакумента', 'Document title'))}</button>`;
-    $('hero').firstElementChild.appendChild(a);
+    /* маленький ✎ сразу после названия (06.12.2026, Артём: вместо полосы «✎ Название документа» под подзаголовком) */
+    const a = document.createElement('span'); a.className = 'dk-title-ed';
+    const tl = L3('Изменить название документа', 'Змяніць назву дакумента', 'Edit the document title');
+    a.innerHTML = `<button type="button" class="linkbtn" title="${esc(tl)}" aria-label="${esc(tl)}">✎</button>`;
+    $('hero').querySelector('h1').appendChild(a);
     a.querySelector('button').onclick = () => {
       const dl = document.createElement('dialog'); dl.className = 'acct-dlg';
       const cur = Object.assign({}, origTitle, ...['ru', 'be', 'en'].filter((k) => TE[k]).map((k) => ({ [k]: TE[k] })));
