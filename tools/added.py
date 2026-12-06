@@ -152,10 +152,16 @@ for g, e in G.items():
             items.append({'key': vk, 'title': {l: f"{vn.get(l, vn.get('ru', ''))} — {low(short(t[l]))}, {yr}" for l in t},
                           'code': {l: ' · '.join(x for x in [short(e['vcode'].get(vid) or e['code']), vc[l]] if x) for l in t},
                           'href': 'derevnja.html?v=' + vid, 'path': ['data/docs/' + x for x in sorted(e['folders'])]})
+OT = {x['title']['ru']: x for x in old.values()}
+CUR = {it['title']['ru'] for it in items}
 out = []
 for it in items:
     paths = it.pop('path'); paths = paths if isinstance(paths, list) else [paths]
-    o = old.get(it['key']); n = 0 if it.get('kind') == 'story' else int(re.sub(r'\D', '', it['code']['ru'].split(' · ')[-1]) or 0)
+    n = 0 if it.get('kind') == 'story' else int(re.sub(r'\D', '', it['code']['ru'].split(' · ')[-1]) or 0)
+    # прежняя весть — сначала по тому же названию, потом по ключу, если её название не забрал другой документ
+    # (06.12.2026, Порозово: у храма со списком прихожан появились метрики — ключ «p:<храм>» перешёл к метрикам, список ушёл в
+    # «p:<храм>#list-1894» и всплыл новой вестью, а новая вкладка — нет. Теперь новая вкладка храма — новая весть, старая — со старой датой)
+    o = OT.get(it['title']['ru']) or (old.get(it['key']) if (old.get(it['key']) or {}).get('title', {}).get('ru') not in CUR else None)
     if o: date = o['date']
     elif old: date = now   # новое в уже собранном списке — сегодня (а не дата первого коммита старого файла)
     else: date = min([d for d in (first_date(p) for p in paths) if d] or [now])
