@@ -4023,5 +4023,36 @@
   "alt": "Лида Ліда Lida Lida костёл касцёл kościół фарный фарны Лидский костёл",
   "selective": true,
   "vypiski": true
+ },
+ {
+  "id": "klepacy-carkva",
+  "name": {
+   "ru": "Клепачи",
+   "be": "Клепачы",
+   "en": "Klepačy"
+  },
+  "church": {
+   "ru": "Клепачская церковь",
+   "be": "Клепацкая царква",
+   "en": "Klepačy church"
+  },
+  "rite": "east",
+  "lat": 53.0978,
+  "lng": 23.9989,
+  "coverage": 1,
+  "years": "1824",
+  "stats": null,
+  "icon": null,
+  "page": true,
+  "alt": "Клепачи Клепачы Klepačy Klepacze Клепачская церковь Клепацкая царква инвентарь прихожане 1824 Волковысский уезд Свислочь Грицевичи Хрыцевичи Павлюшки Девятки Hrycewicze Pawluszki Dziewiałki Dziewiątki",
+  "lists": [
+   "1824"
+  ],
+  "listStats": {
+   "year": "1824",
+   "people": 503,
+   "hh": 89,
+   "places": 4
+  }
  }
 ]

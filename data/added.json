@@ -1,5 +1,21 @@
 [
  {
+  "key": "p:klepacy-carkva",
+  "title": {
+   "ru": "Клепачи — инвентарь прихожан 1824",
+   "be": "Клепачы — інвентар парафіян 1824",
+   "en": "Klepačy — inventory of parishioners, 1824"
+  },
+  "code": {
+   "ru": "LVIA, ф. 634, оп. 1, д. 19 · 503 записи",
+   "be": "LVIA, ф. 634, оп. 1, д. 19 · 503 запісы",
+   "en": "LVIA, ф. 634, оп. 1, д. 19 · 503 entries"
+  },
+  "href": "prihod.html?p=klepacy-carkva",
+  "date": "2026-12-06T15:01:43+01:00",
+  "n": 503
+ },
+ {
   "key": "p:lida-kasciol",
   "title": {
    "ru": "Лида — метрические книги 1912–1913",

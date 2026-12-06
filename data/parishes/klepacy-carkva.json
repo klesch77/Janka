@@ -1,0 +1,68 @@
+{
+ "id": "klepacy-carkva",
+ "name": {
+  "ru": "Клепачи",
+  "be": "Клепачы",
+  "en": "Klepačy"
+ },
+ "church": {
+  "ru": "Клепачская церковь · Волковысский уезд",
+  "be": "Клепацкая царква · Ваўкавыскі павет",
+  "en": "Klepačy church · Vaŭkavysk district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Униатская (греко-католическая) церковь в деревне Клепачи Волковысского уезда Гродненской губернии (под Свислочью). Инвентарь населения прихода 1824 года (LVIA, ф. 634, оп. 1, д. 19, лл. 768–773, по-польски): деревни Клепачи, Грицевичи (Hrycewicze), Павлюшки и Девятки (Dziewiałki (?)), все — владение генерала Тадеуша Тышкевича; по домам, с возрастом (графы причащающихся и детей); итог книги на л. 773. Индекс составлен ИИ (Claude) без сверки со снимками; «(?)» — неуверенное чтение.",
+  "be": "Уніяцкая (грэка-каталіцкая) царква ў вёсцы Клепачы Ваўкавыскага павета Гродзенскай губерні (каля Свіслачы). Інвентар насельніцтва парафіі 1824 года (LVIA, ф. 634, воп. 1, спр. 19, арк. 768–773, па-польску): вёскі Клепачы, Грыцэвічы (Hrycewicze), Паўлюшкі і Дзявяткі (Dziewiałki (?)), усе — уладанне генерала Тадэвуша Тышкевіча; па дамах, з узростам. Індэкс складзены ШІ (Claude) без звяркі са здымкамі; «(?)» — няпэўнае прачытанне.",
+  "en": "Uniate (Greek Catholic) church in the village of Klepačy, Vaŭkavysk district, Hrodna governorate (near Svislač). Inventory of the parish population of 1824 (LVIA, f. 634, inv. 1, file 19, ff. 768–773, in Polish): the villages of Klepačy, Hrycevičy (Hrycewicze), Paŭliuški and Dziaviatki (Dziewiałki (?)), all owned by General Tadeusz Tyszkiewicz; by household, with ages. Index made by AI (Claude) without checking against the scans; “(?)” marks an uncertain reading."
+ },
+ "chartNote": {
+  "ru": "инвентарь прихожан 1824 года",
+  "be": "інвентар парафіян 1824 года",
+  "en": "inventory of parishioners, 1824"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "CSV · 1824",
+   "href": "data/parishes/klepacy-carkva/prihozhane-1824.csv",
+   "primary": true
+  }
+ ],
+ "sources": [
+  {
+   "code": "LVIA, ф. 634, оп. 1, д. 19",
+   "years": "1824",
+   "records": "прихожане 503 · ИИ-индекс (Claude)",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9G3-1241?i=221&cat=1118466&lang=ru"
+  }
+ ],
+ "alt": "Клепачи Клепачы Klepačy Klepacze Клепачская церковь Клепацкая царква инвентарь прихожане 1824 Волковысский уезд Свислочь Грицевичи Хрыцевичи Павлюшки Девятки Hrycewicze Pawluszki Dziewiałki Dziewiątki",
+ "lists": [
+  {
+   "year": "1824",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/klepacy-carkva/prihozhane-1824.csv",
+   "placesCsv": "data/parishes/klepacy-carkva/mesta-1824.csv",
+   "label": {
+    "ru": "Инвентарь прихожан",
+    "be": "Інвентар парафіян",
+    "en": "Inventory of parishioners"
+   }
+  }
+ ],
+ "senders": [
+  {
+   "name": "Jan Kabay",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1824",
+    "be": "спіс парафіян 1824",
+    "en": "list of parishioners, 1824"
+   },
+   "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+  }
+ ]
+}
