@@ -1,5 +1,21 @@
 [
  {
+  "key": "p:kabylnik-kasciol",
+  "title": {
+   "ru": "Кобыльник — метрические книги 1758–1796",
+   "be": "Кабыльнік — метрычныя кнігі 1758–1796",
+   "en": "Kabylnik — parish registers, 1758–1796"
+  },
+  "code": {
+   "ru": "LVIA, ф. 604, оп. 13, д. 28 · 5 013 записей",
+   "be": "LVIA, ф. 604, оп. 13, д. 28 · 5 013 запісаў",
+   "en": "LVIA, ф. 604, оп. 13, д. 28 · 5 013 entries"
+  },
+  "href": "prihod.html?p=kabylnik-kasciol",
+  "date": "2026-12-06T19:49:33+01:00",
+  "n": 5013
+ },
+ {
   "key": "v:hrycki-svislackaja#hist-hrycki-1885-1",
   "kind": "story",
   "title": {

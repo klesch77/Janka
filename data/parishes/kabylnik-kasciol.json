@@ -1,0 +1,678 @@
+{
+ "id": "kabylnik-kasciol",
+ "name": {
+  "ru": "Кобыльник",
+  "be": "Кабыльнік",
+  "en": "Kabylnik"
+ },
+ "church": {
+  "ru": "Кобыльникский костёл · Свенцянский уезд",
+  "be": "Кабыльніцкі касцёл · Свянцянскі павет",
+  "en": "Kabylnik church · Švenčionys district"
+ },
+ "rite": "latin",
+ "panorama": "img/kabylnik-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход в местечке Кобыльник Свирского деканата (позже Свенцянский уезд Виленской губернии; ныне агрогородок Нарочь Мядельского района). Индекс — метрические книги костёла 1758–1796 годов (LVIA, ф. 604, оп. 13, д. 28, лл. 1–219): крещения 1764–1796, погребения 1768–1796, браки 1758–1796. Книги — заверенная копия 1796–1797 годов (куратор Онуфрий Букаты). Листы с погребениями до 1768 года порваны во время Барской конфедерации, браков за 1764 год нет. Индекс составлен ИИ (Claude Opus), записи переданы в написании книги (по-латыни); «(?)» — неуверенное прочтение.",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Кабыльнік Свірскага дэканата (пазней Свянцянскі павет Віленскай губерні; цяпер аграгарадок Нарач Мядзельскага раёна). Індэкс — метрычныя кнігі касцёла 1758–1796 гадоў (LVIA, ф. 604, воп. 13, спр. 28, лл. 1–219): хрышчэнні 1764–1796, пахаванні 1768–1796, шлюбы 1758–1796. Кнігі — завераная копія 1796–1797 гадоў (куратар Ануфрый Букаты). Лісты з пахаваннямі да 1768 года падраныя ў час Барскай канфедэрацыі, шлюбаў за 1764 год няма. Індэкс складзены ШІ (Claude Opus), запісы перададзеныя ў напісанні кнігі (па-лацінску); «(?)» — няпэўнае прачытанне.",
+  "en": "Roman Catholic parish in the town of Kabylnik, Svir deanery (later Švenčionys district, Vilna governorate; today the village of Narač, Miadziel district). The index covers the church's registers of 1758–1796 (LVIA, f. 604, inv. 13, file 28, ff. 1–219): baptisms 1764–1796, burials 1768–1796, marriages 1758–1796. The books are a certified copy of 1796–1797 (curate Onufry Bukaty). Burial pages before 1768 were torn during the Bar Confederation, and there are no marriages for 1764. Indexed by AI (Claude Opus); entries are given as spelled in the book (in Latin); “(?)” marks an uncertain reading."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/kabylnik-kasciol/kreshchenija.csv",
+  "braki": "data/parishes/kabylnik-kasciol/braki.csv",
+  "pogrebenija": "data/parishes/kabylnik-kasciol/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/kabylnik-kasciol/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/kabylnik-kasciol/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/kabylnik-kasciol/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "метрические книги 1758–1796; крещения с 1764, погребения с 1768",
+  "be": "метрычныя кнігі 1758–1796; хрышчэнні з 1764, пахаванні з 1768",
+  "en": "registers 1758–1796; baptisms from 1764, burials from 1768"
+ },
+ "finds": [
+  {
+   "id": "KBL-F-01",
+   "kind": "fact",
+   "date": "23.06.1794",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 176",
+   "tag": {
+    "ru": "Погибшие на войне 1794 года",
+    "be": "Загінулыя на вайне 1794 года",
+    "en": "Killed in the war of 1794"
+   },
+   "text": {
+    "ru": "Под заголовком «In Bello perierunt Kobylnicenses» записаны кобыльничане, погибшие в восстании Костюшко: шляхтичи M.D. Antonius Sadowski, Ignatius Orzestocki (?), Franciscus Piotraszko (?) и пятеро из Гуменников, Церлук, Кусевщины и Кобыльника; «и многие другие» — без имён (погребения № 1213–1220).",
+    "be": "Пад загалоўкам «In Bello perierunt Kobylnicenses» запісаныя кабыльнічане, якія загінулі ў паўстанні Касцюшкі: шляхціцы M.D. Antonius Sadowski, Ignatius Orzestocki (?), Franciscus Piotraszko (?) і пяцёра з Гуменнікаў, Цярлук, Кусеўшчыны і Кабыльніка; «і многія іншыя» — без імёнаў (пахаванні № 1213–1220).",
+    "en": "Under the heading “In Bello perierunt Kobylnicenses” the book lists Kobylnik parishioners killed in the Kościuszko Uprising: the noblemen M.D. Antonius Sadowski, Ignatius Orzestocki (?), Franciscus Piotraszko (?) and five men from Humienniki, Cierluki, Kusiewszczyzna and Kobylnik itself; “and many others” are left unnamed (burials nos. 1213–1220)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-02",
+   "kind": "fact",
+   "date": "1768",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 139",
+   "tag": {
+    "ru": "Листы порваны в конфедерацию",
+    "be": "Лісты падраныя ў канфедэрацыю",
+    "en": "Pages torn during the Confederation"
+   },
+   "text": {
+    "ru": "Визитационная запись: книга умерших ведётся с 24 мая 1768 года, потому что первые листы порваны «tempore revolutionis» — во время Барской конфедерации.",
+    "be": "Візітацыйны запіс: кніга памерлых вядзецца з 24 мая 1768 года, бо першыя лісты падраныя «tempore revolutionis» — у час Барскай канфедэрацыі.",
+    "en": "A visitation note says the book of deaths begins on 24 May 1768 because the first pages were torn “tempore revolutionis”, during the Bar Confederation."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-03",
+   "kind": "fact",
+   "date": "1764–1765",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 188",
+   "tag": {
+    "ru": "Два года утеряны",
+    "be": "Два гады згубленыя",
+    "en": "Two years lost"
+   },
+   "text": {
+    "ru": "Парох записал, что записи двух лет утрачены «per negligentiam antecessorum meorum» — по небрежности его предшественников; браков за 1764 год в книге нет.",
+    "be": "Пробашч запісаў, што запісы двух гадоў страчаныя «per negligentiam antecessorum meorum» — праз нядбайнасць яго папярэднікаў; шлюбаў за 1764 год у кнізе няма.",
+    "en": "The parish priest noted that two years of entries were lost “per negligentiam antecessorum meorum” — through his predecessors' negligence; there are no marriages for 1764."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-04",
+   "kind": "fact",
+   "date": "1795",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 178",
+   "tag": {
+    "ru": "Хоронили без ведома пароха",
+    "be": "Хавалі без ведама пробашча",
+    "en": "Buried without the priest's knowledge"
+   },
+   "text": {
+    "ru": "Пометка под «Pomosze»: многих умерших хоронили без ведома пароха — у часовни в Помошье и на чужом кладбище; упомянуты кармелиты, жители обещали исправиться.",
+    "be": "Пазнака пад «Pomosze»: многіх памерлых хавалі без ведама пробашча — каля капліцы ў Памошшы і на чужых могілках; згаданыя кармеліты, жыхары абяцалі выправіцца.",
+    "en": "A note under “Pomosze”: many of the dead were buried without the priest's knowledge — by the chapel at Pomosze and in another parish's cemetery; the Carmelites are mentioned, and the villagers promised to mend their ways."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-05",
+   "kind": "record",
+   "date": "21.06.1768",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 139",
+   "tag": {
+    "ru": "Убит молнией",
+    "be": "Забіты маланкай",
+    "en": "Killed by lightning"
+   },
+   "text": {
+    "ru": "Gregorius Karwacki (?) убит молнией (погребения № 7).",
+    "be": "Gregorius Karwacki (?) забіты маланкай (пахаванні № 7).",
+    "en": "Gregorius Karwacki (?) was killed by lightning (burial no. 7)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-06",
+   "kind": "record",
+   "date": "03.02.1770",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 140об",
+   "tag": {
+    "ru": "112 лет",
+    "be": "112 гадоў",
+    "en": "Aged 112"
+   },
+   "text": {
+    "ru": "Magdalena Krzysztofowiczowa из Кобыльника умерла в 112 лет — «longaeva aetate» (погребения № 69).",
+    "be": "Magdalena Krzysztofowiczowa з Кабыльніка памерла ў 112 гадоў — «longaeva aetate» (пахаванні № 69).",
+    "en": "Magdalena Krzysztofowiczowa of Kobylnik died aged 112, “longaeva aetate” (burial no. 69)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-07",
+   "kind": "record",
+   "date": "15.04.1769",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 139об",
+   "tag": {
+    "ru": "Смерть пароха",
+    "be": "Смерць пробашча",
+    "en": "Death of the parish priest"
+   },
+   "text": {
+    "ru": "Умер парох Stephanus Chodakiewski (?), погребён в костёле (погребения № 26).",
+    "be": "Памёр пробашч Stephanus Chodakiewski (?), пахаваны ў касцёле (пахаванні № 26).",
+    "en": "The parish priest Stephanus Chodakiewski (?) died and was buried in the church (burial no. 26)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-08",
+   "kind": "record",
+   "date": "04.03.1771",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 142",
+   "tag": {
+    "ru": "Шляхтич убит",
+    "be": "Шляхціц забіты",
+    "en": "A nobleman killed"
+   },
+   "text": {
+    "ru": "Generosus Josephus Szyszło из околицы Шишлы убит (погребения № 121).",
+    "be": "Generosus Josephus Szyszło з ваколіцы Шышлы забіты (пахаванні № 121).",
+    "en": "Generosus Josephus Szyszło of the gentry village of Szyszły was killed (burial no. 121)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-09",
+   "kind": "record",
+   "date": "22.10.1775",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 149об",
+   "tag": {
+    "ru": "Утонул в речке",
+    "be": "Утапіўся ў рэчцы",
+    "en": "Drowned in a stream"
+   },
+   "text": {
+    "ru": "Nobilis Thomas Szyszło утонул «casu fortuito in parvo flumine» — случайно, в маленькой речке, без таинств (погребения № 325).",
+    "be": "Nobilis Thomas Szyszło утапіўся «casu fortuito in parvo flumine» — выпадкова, у маленькай рэчцы, без сакрамэнтаў (пахаванні № 325).",
+    "en": "Nobilis Thomas Szyszło drowned “casu fortuito in parvo flumine”, by accident in a small stream, without the sacraments (burial no. 325)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-10",
+   "kind": "record",
+   "date": "13.06.1770",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 141",
+   "tag": {
+    "ru": "Утопленник без фамилии",
+    "be": "Тапелец без прозвішча",
+    "en": "A drowned man without a surname"
+   },
+   "text": {
+    "ru": "Утопленник «Mathias ignoto cognomine» — фамилия неизвестна (погребения № 91).",
+    "be": "Тапелец «Mathias ignoto cognomine» — прозвішча невядомае (пахаванні № 91).",
+    "en": "A drowned man recorded as “Mathias ignoto cognomine”, surname unknown (burial no. 91)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-11",
+   "kind": "record",
+   "date": "17.11.1772",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 145",
+   "tag": {
+    "ru": "Повесился",
+    "be": "Павесіўся",
+    "en": "Hanged himself"
+   },
+   "text": {
+    "ru": "Mathias Wojciechiewicz (?) из Хвалевичей повесился — «suspensus fune» (погребения № 203).",
+    "be": "Mathias Wojciechiewicz (?) з Хвалевічаў павесіўся — «suspensus fune» (пахаванні № 203).",
+    "en": "Mathias Wojciechiewicz (?) of Chwalewicze hanged himself, “suspensus fune” (burial no. 203)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-12",
+   "kind": "record",
+   "date": "27.02.1774",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 147",
+   "tag": {
+    "ru": "Старостина мядельская",
+    "be": "Старасціха мядзельская",
+    "en": "The starost's wife of Miadziel"
+   },
+   "text": {
+    "ru": "Per Illustris Magnifica Domina Anna de domo Hlumiecka (?) Oskierczyna, Praefecta Medelensis (старостина мядельская), погребена у бернардинцев в Будславе (погребения № 255).",
+    "be": "Per Illustris Magnifica Domina Anna de domo Hlumiecka (?) Oskierczyna, Praefecta Medelensis (старасціха мядзельская), пахаваная ў бернардзінцаў у Будславе (пахаванні № 255).",
+    "en": "Per Illustris Magnifica Domina Anna de domo Hlumiecka (?) Oskierczyna, Praefecta Medelensis (wife of the starost of Miadziel), was buried with the Bernardines at Budslaŭ (burial no. 255)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-13",
+   "kind": "record",
+   "date": "09.08.1770",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 141об",
+   "tag": {
+    "ru": "Похоронен в лесу",
+    "be": "Пахаваны ў лесе",
+    "en": "Buried in the forest"
+   },
+   "text": {
+    "ru": "Georgius Bryla погребён «ex pertinacia in silvis seu in tumbis» — по упрямству, в лесу, в курганах, вне кладбища (погребения № 98).",
+    "be": "Georgius Bryla пахаваны «ex pertinacia in silvis seu in tumbis» — праз упартасць, у лесе, у курганах, па-за могілкамі (пахаванні № 98).",
+    "en": "Georgius Bryla was buried “ex pertinacia in silvis seu in tumbis” — out of obstinacy, in the forest among the mounds, outside the cemetery (burial no. 98)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-14",
+   "kind": "record",
+   "date": "05.05.1793",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 173об",
+   "tag": {
+    "ru": "В курганах у деревни",
+    "be": "У курганах каля вёскі",
+    "en": "In the mounds by the village"
+   },
+   "text": {
+    "ru": "Сёстры Theresa и Rosalia Matulewiczówny из Свирян погребены «prope villam in tumulis» — в курганах у деревни (погребения № 1134–1135).",
+    "be": "Сёстры Theresa і Rosalia Matulewiczówny са Свіранаў пахаваныя «prope villam in tumulis» — у курганах каля вёскі (пахаванні № 1134–1135).",
+    "en": "The sisters Theresa and Rosalia Matulewiczówny of Swirany were buried “prope villam in tumulis”, in the mounds by the village (burials nos. 1134–1135)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-15",
+   "kind": "record",
+   "date": "24.02.1776",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 150",
+   "tag": {
+    "ru": "Мальчик-бродяга",
+    "be": "Хлопчык-валацуга",
+    "en": "A vagrant boy"
+   },
+   "text": {
+    "ru": "Antonius, 10 лет, «vagus» — бродяга без фамилии (погребения № 345).",
+    "be": "Antonius, 10 гадоў, «vagus» — валацуга без прозвішча (пахаванні № 345).",
+    "en": "Antonius, aged 10, “vagus” — a vagrant with no surname (burial no. 345)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-16",
+   "kind": "record",
+   "date": "20.07.1789",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 167об",
+   "tag": {
+    "ru": "Куратор Кобыльника",
+    "be": "Куратар Кабыльніка",
+    "en": "The curate of Kobylnik"
+   },
+   "text": {
+    "ru": "Умер куратор Кобыльника Thaddaeus Broniewski; 21 июля погребён деканом в костёле (погребения № 938).",
+    "be": "Памёр куратар Кабыльніка Thaddaeus Broniewski; 21 ліпеня пахаваны дэканам у касцёле (пахаванні № 938).",
+    "en": "Thaddaeus Broniewski, curate of Kobylnik, died; on 21 July the dean buried him in the church (burial no. 938)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-17",
+   "kind": "record",
+   "date": "22.08.1796",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 180об",
+   "tag": {
+    "ru": "Смерть декана Свирского",
+    "be": "Смерць дэкана Свірскага",
+    "en": "Death of the dean of Svir"
+   },
+   "text": {
+    "ru": "В доме плебана умер парох и декан Свирский Ignatius Wysocki; 23 августа погребён в костёле (погребения № 1371).",
+    "be": "У доме плябана памёр пробашч і дэкан Свірскі Ignatius Wysocki; 23 жніўня пахаваны ў касцёле (пахаванні № 1371).",
+    "en": "Ignatius Wysocki, parish priest and dean of Svir, died in the presbytery; he was buried in the church on 23 August (burial no. 1371)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-18",
+   "kind": "record",
+   "date": "01.10.1758",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 182",
+   "tag": {
+    "ru": "Подчаший житомирский",
+    "be": "Падчашы жытомірскі",
+    "en": "The cup-bearer of Zhytomyr"
+   },
+   "text": {
+    "ru": "Первая запись книги браков: M.D. Joannes Błaganowski, Pincerna Zitomiriensis (подчаший житомирский), и Anna Frankowska (браки № 1).",
+    "be": "Першы запіс кнігі шлюбаў: M.D. Joannes Błaganowski, Pincerna Zitomiriensis (падчашы жытомірскі), і Anna Frankowska (шлюбы № 1).",
+    "en": "The first entry in the marriage book: M.D. Joannes Błaganowski, Pincerna Zitomiriensis (cup-bearer of Zhytomyr), and Anna Frankowska (marriage no. 1)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-19",
+   "kind": "record",
+   "date": "10.05.1761",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 186об",
+   "tag": {
+    "ru": "Вдова подчашего",
+    "be": "Удава падчашага",
+    "en": "The cup-bearer's widow"
+   },
+   "text": {
+    "ru": "G.D. Anna Błaganowska, уже вдова, выходит за Ludovicus Natwiński (?) — вероятно, вдова подчашего из первой записи книги (браки № 81).",
+    "be": "G.D. Anna Błaganowska, ужо ўдава, выходзіць за Ludovicus Natwiński (?) — верагодна, удава падчашага з першага запісу кнігі (шлюбы № 81).",
+    "en": "G.D. Anna Błaganowska, already a widow, marries Ludovicus Natwiński (?) — probably the cup-bearer's widow from the book's first entry (marriage no. 81)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-20",
+   "kind": "record",
+   "date": "03.02.1760",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 185",
+   "tag": {
+    "ru": "Жених греческого обряда",
+    "be": "Жаніх грэцкага абраду",
+    "en": "A Greek-rite groom"
+   },
+   "text": {
+    "ru": "Жених греческого обряда (ritus Graeci) — Afanas Łozowski (?) венчается с Agatha Bataszowna (браки № 50).",
+    "be": "Жаніх грэцкага абраду (ritus Graeci) — Afanas Łozowski (?) бярэ шлюб з Agatha Bataszowna (шлюбы № 50).",
+    "en": "A groom of the Greek rite (ritus Graeci), Afanas Łozowski (?), marries Agatha Bataszowna (marriage no. 50)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-21",
+   "kind": "record",
+   "date": "12.09.1768",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 190об",
+   "tag": {
+    "ru": "Князь Гедройц",
+    "be": "Князь Гедройц",
+    "en": "Prince Giedroyc"
+   },
+   "text": {
+    "ru": "Ignatius Giedroyc, Capitaneus, венчается с Francisca Iwaszkowska (?) по разрешению «omissis duobus bannis» — без двух оглашений (браки № 168).",
+    "be": "Ignatius Giedroyc, Capitaneus, бярэ шлюб з Francisca Iwaszkowska (?) з дазволу «omissis duobus bannis» — без двух абвяшчэнняў (шлюбы № 168).",
+    "en": "Ignatius Giedroyc, Capitaneus, marries Francisca Iwaszkowska (?) by dispensation “omissis duobus bannis”, with two banns omitted (marriage no. 168)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-22",
+   "kind": "record",
+   "date": "14.02.1774",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 195",
+   "tag": {
+    "ru": "Ещё один Гедройц",
+    "be": "Яшчэ адзін Гедройц",
+    "en": "Another Giedroyc"
+   },
+   "text": {
+    "ru": "Josaphat Giedroyc венчается с вдовой Anna Bukowska (браки № 265).",
+    "be": "Josaphat Giedroyc бярэ шлюб з удавой Anna Bukowska (шлюбы № 265).",
+    "en": "Josaphat Giedroyc marries the widow Anna Bukowska (marriage no. 265)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-23",
+   "kind": "record",
+   "date": "26.06.1769",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 191об",
+   "tag": {
+    "ru": "Брак по индульту",
+    "be": "Шлюб па індульце",
+    "en": "A marriage by indult"
+   },
+   "text": {
+    "ru": "Шляхетский брак Joannes Klimanski (?) и Rosalia Jurewna (?) заключён «favore Indulti» — по особому разрешению (браки № 187).",
+    "be": "Шляхецкі шлюб Joannes Klimanski (?) і Rosalia Jurewna (?) заключаны «favore Indulti» — па асобным дазволе (шлюбы № 187).",
+    "en": "The noble marriage of Joannes Klimanski (?) and Rosalia Jurewna (?) took place “favore Indulti”, by special indult (marriage no. 187)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-24",
+   "kind": "record",
+   "date": "12.02.1792",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 213об",
+   "tag": {
+    "ru": "Пара из Вильны",
+    "be": "Пара з Вільні",
+    "en": "A couple from Vilna"
+   },
+   "text": {
+    "ru": "Пара «De Civitate Vilna» — из города Вильны: Dominicus Bersiekirski (?) и Rosalia Sienkiewiczowna (браки № 655).",
+    "be": "Пара «De Civitate Vilna» — з горада Вільні: Dominicus Bersiekirski (?) і Rosalia Sienkiewiczowna (шлюбы № 655).",
+    "en": "A couple “De Civitate Vilna”, from the city of Vilna: Dominicus Bersiekirski (?) and Rosalia Sienkiewiczowna (marriage no. 655)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-25",
+   "kind": "record",
+   "date": "19.03.1789",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, л. 86об",
+   "tag": {
+    "ru": "Две пары близнецов",
+    "be": "Дзве пары блізнят",
+    "en": "Two pairs of twins"
+   },
+   "text": {
+    "ru": "В один день крещены две пары близнецов: Josephus и Domicella Kozakiewicz (Ворсы), Gabriel и Josephus Krzysztofowicz (Мельники) (крещения № 1933–1936).",
+    "be": "У адзін дзень ахрышчаныя дзве пары блізнят: Josephus і Domicella Kozakiewicz (Ворсы), Gabriel і Josephus Krzysztofowicz (Мельнікі) (хрышчэнні № 1933–1936).",
+    "en": "Two pairs of twins were baptised on the same day: Josephus and Domicella Kozakiewicz (Worsy), and Gabriel and Josephus Krzysztofowicz (Mielniki) (baptisms nos. 1933–1936)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-26",
+   "kind": "fact",
+   "date": "1788–1793",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, лл. 81, 105об, 121об",
+   "tag": {
+    "ru": "Крещены только водой",
+    "be": "Хрышчоныя толькі вадой",
+    "en": "Baptised with water only"
+   },
+   "text": {
+    "ru": "Трое детей шляхтичей Antonius и Brigida Swiątecki; сыновья крещены «ex aqua tantum» — только водой, обряды дополнены позже (крещения № 1842, 2268, 2553).",
+    "be": "Трое дзяцей шляхціцаў Antonius і Brigida Swiątecki; сыны ахрышчаныя «ex aqua tantum» — толькі вадой, абрады дапоўненыя пазней (хрышчэнні № 1842, 2268, 2553).",
+    "en": "Three children of the noble couple Antonius and Brigida Swiątecki; the sons were baptised “ex aqua tantum”, with water only, and the rites were completed later (baptisms nos. 1842, 2268, 2553)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-27",
+   "kind": "fact",
+   "date": "1790–1795",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, лл. 95об, 109об, 133",
+   "tag": {
+    "ru": "Дети ротмистра браславского",
+    "be": "Дзеці ротмістра браслаўскага",
+    "en": "Children of the rotmistrz of Braslaŭ"
+   },
+   "text": {
+    "ru": "Дети ротмистра браславского Rodziewicz из двора Ясев крещены «de sola aqua» — только водой (крещения № 2092, 2339, 2767).",
+    "be": "Дзеці ротмістра браслаўскага Rodziewicz з двара Ясеў ахрышчаныя «de sola aqua» — толькі вадой (хрышчэнні № 2092, 2339, 2767).",
+    "en": "The children of Rodziewicz, rotmistrz of Braslaŭ, from the manor of Jasiew were baptised “de sola aqua”, with water only (baptisms nos. 2092, 2339, 2767)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-28",
+   "kind": "fact",
+   "date": "1787–1788",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, лл. 79об–82",
+   "tag": {
+    "ru": "Крестил кармелит",
+    "be": "Хрысціў кармеліт",
+    "en": "Baptisms by a Carmelite"
+   },
+   "text": {
+    "ru": "Почти все крещения 1788 года совершил кармелит Fr. Gabriel Joachimowicz (крещения с № 1821).",
+    "be": "Амаль усе хрышчэнні 1788 года зрабіў кармеліт Fr. Gabriel Joachimowicz (хрышчэнні з № 1821).",
+    "en": "Almost all baptisms of 1788 were performed by the Carmelite Fr. Gabriel Joachimowicz (baptisms from no. 1821)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KBL-F-29",
+   "kind": "fact",
+   "date": "1796–1797",
+   "source": "LVIA, ф. 604, оп. 13, д. 28, лл. 137об, 181об, 219об",
+   "tag": {
+    "ru": "Заверенная копия",
+    "be": "Завераная копія",
+    "en": "A certified copy"
+   },
+   "text": {
+    "ru": "Все три книги — заверенная копия: «Testor concordari cum Authentico. Onuphrius Bukaty Curatus Kobylnicensis», с русской скрепой 1797 года.",
+    "be": "Усе тры кнігі — завераная копія: «Testor concordari cum Authentico. Onuphrius Bukaty Curatus Kobylnicensis», з рускай скрэпай 1797 года.",
+    "en": "All three books are a certified copy: “Testor concordari cum Authentico. Onuphrius Bukaty Curatus Kobylnicensis”, with a Russian countersignature of 1797."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "LVIA, ф. 604, оп. 13, д. 28",
+   "years": "1758–1796",
+   "records": "крещения 2851, браки 772, погребения 1390 · ИИ-индекс (Claude Opus)",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9S-J3J3-Z?i=549&cat=835270",
+   "leaves": "1–219"
+  }
+ ],
+ "alt": "Кобыльник Кабыльнік Kobylnik Kabylnik Нарочь Нарач Narocz костёл касцёл kościół Святой Троицы Свенцянский уезд Мядельский район Свирский деканат",
+ "senders": [
+  {
+   "name": "Jan Kabay",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1758–1796",
+    "be": "метрычныя кнігі 1758–1796",
+    "en": "metric books, 1758–1796"
+   },
+   "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+  }
+ ]
+}
