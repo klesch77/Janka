@@ -1,0 +1,49 @@
+{
+ "id": "ruzany-kasciol",
+ "name": {
+  "ru": "Ружаны",
+  "be": "Ружаны",
+  "en": "Ružany"
+ },
+ "church": {
+  "ru": "Ружанский костёл · Слонимский уезд",
+  "be": "Ружанскі касцёл · Слонімскі павет",
+  "en": "Church of Ružany · Słonim district"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический приход в местечке Ружаны Слонимского уезда Гродненской губернии. Индекс выборочный: частичная выписка из метрической книги умерших 1915–1934 годов (НИАБ в Гродно, ф. 478, оп. 1, д. 16), не вся книга, — 45 записей о смерти 1915–1933 годов по Ружанам и деревням Мизгери и Боровщизна. Индекс набран вручную; записи как в выписке.",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Ружаны Слонімскага павета Гродзенскай губерні. Індэкс выбарачны: частковая выпіска з метрычнай кнігі памерлых 1915–1934 гадоў (НГАБ у Гродне, ф. 478, воп. 1, спр. 16), не ўся кніга, — 45 запісаў пра смерць 1915–1933 гадоў па Ружанах і вёсках Мізгіры і Баравічызна. Індэкс набраны ўручную; запісы як у выпісцы.",
+  "en": "Roman Catholic parish in the small town of Ružany, Słonim district, Hrodna governorate. Selective index: a partial extract from the register of deaths for 1915–1934 (NHAB in Hrodna, f. 478, inv. 1, file 16), not the whole book — 45 death entries of 1915–1933 for Ružany and the villages of Mizhiry and Baraŭščyzna. Indexed by hand; entries as in the extract."
+ },
+ "records": {
+  "pogrebenija": "data/parishes/ruzany-kasciol/pogrebenija.csv"
+ },
+ "chartNote": {
+  "ru": "частичная выписка, умершие 1915–1933",
+  "be": "частковая выпіска, памерлыя 1915–1933",
+  "en": "partial extract, deaths 1915–1933"
+ },
+ "sources": [
+  {
+   "code": "НИАБ в Гродно, ф. 478, оп. 1, д. 16",
+   "years": "1915–1933",
+   "records": "погребения 45",
+   "link": ""
+  }
+ ],
+ "alt": "Ружаны Różana Ružany Ружанский костёл Ружанскі касцёл Мизгери Мизгири Мізгіры Боровщизна Боровшчизна Боровчизна Слонимский уезд",
+ "senders": [
+  {
+   "name": "Jan Kabay",
+   "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "частичная выписка: умершие 1915–1933",
+    "be": "частковая выпіска: памерлыя 1915–1933",
+    "en": "partial extract: deaths 1915–1933"
+   }
+  }
+ ]
+}
