@@ -1,0 +1,57 @@
+{
+ "id": "astryna",
+ "name": {
+  "ru": "Острино",
+  "be": "Астрына",
+  "en": "Astryna"
+ },
+ "church": {
+  "ru": "Остринская церковь · Лидский уезд",
+  "be": "Астрынская царква · Лідскі павет",
+  "en": "Church of Astryna · Lida district"
+ },
+ "rite": "east",
+ "panorama": "img/astryna-panorama.webp",
+ "description": {
+  "ru": "Православная церковь в местечке Острино Лидского уезда Виленской губернии; в записях — Острино, Пелевцы, Кривцы и другие деревни. Браки 1875–1894 годов из книги Остринской церкви о браке (ф. 916, оп. 3, д. 3). Частичные выписки: выписаны отдельные записи, не вся книга, свидетели не записывались. Если записи здесь нет, это не значит, что её нет в книге.",
+  "be": "Праваслаўная царква ў мястэчку Астрына Лідскага павета Віленскай губерні; у запісах — Астрына, Пелеўцы, Крыўцы і іншыя вёскі. Шлюбы 1875–1894 гадоў з кнігі Астрынскай царквы пра шлюб (ф. 916, воп. 3, спр. 3). Частковыя выпіскі: выпісаныя асобныя запісы, не ўся кніга, сведкі не запісваліся. Калі запісу тут няма, гэта не значыць, што яго няма ў кнізе.",
+  "en": "Orthodox church in the town of Astryna, Lida district, Vilna governorate; the entries mention Astryna, Pieleŭcy, Kryŭcy and other villages. Marriages of 1875–1894 from the marriage register of the Astryna church (f. 916, inv. 3, file 3). Partial extracts: individual entries, not the whole book; witnesses were not copied. If an entry is not here, it may still be in the book."
+ },
+ "records": {
+  "braki": "data/parishes/astryna/braki.csv"
+ },
+ "downloads": [
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/astryna/braki.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "частичные выписки, только браки",
+  "be": "частковыя выпіскі, толькі шлюбы",
+  "en": "partial extracts, marriages only"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ в Гродно, ф. 916, оп. 3, д. 3",
+   "years": "1875–1894",
+   "records": "браки 13",
+   "link": ""
+  }
+ ],
+ "alt": "Острино Астрына Astryna Ostryna Остринская церковь Астрынская царква",
+ "senders": [
+  {
+   "name": "Jan Kabay",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1875–1894",
+    "be": "метрычныя кнігі 1875–1894",
+    "en": "metric books, 1875–1894"
+   },
+   "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+  }
+ ]
+}

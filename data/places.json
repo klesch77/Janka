@@ -3899,5 +3899,61 @@
    "hh": 339,
    "places": 17
   }
+ },
+ {
+  "id": "jacviesk",
+  "name": {
+   "ru": "Ятвеск",
+   "be": "Яцвеск",
+   "en": "Jacviesk"
+  },
+  "church": {
+   "ru": "Ятвеская церковь",
+   "be": "Яцвеская царква",
+   "en": "Church of Jacviesk"
+  },
+  "rite": "east",
+  "lat": 52.9833,
+  "lng": 24.054,
+  "coverage": 1,
+  "years": "1879–1912",
+  "stats": {
+   "b": 0,
+   "m": 28,
+   "d": 0
+  },
+  "icon": "img/jacviesk-icon.webp",
+  "page": true,
+  "alt": "Ятвеск Яцвеск Jacviesk Jatwiesk Ятвесь Ятвеская церковь Яцвеская царква Свислочь",
+  "selective": true,
+  "vypiski": true
+ },
+ {
+  "id": "astryna",
+  "name": {
+   "ru": "Острино",
+   "be": "Астрына",
+   "en": "Astryna"
+  },
+  "church": {
+   "ru": "Остринская церковь",
+   "be": "Астрынская царква",
+   "en": "Church of Astryna"
+  },
+  "rite": "east",
+  "lat": 53.7309,
+  "lng": 24.5314,
+  "coverage": 1,
+  "years": "1875–1894",
+  "stats": {
+   "b": 0,
+   "m": 13,
+   "d": 0
+  },
+  "icon": "img/astryna-icon.webp",
+  "page": true,
+  "alt": "Острино Астрына Astryna Ostryna Остринская церковь Астрынская царква",
+  "selective": true,
+  "vypiski": true
  }
 ]

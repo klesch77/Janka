@@ -301,7 +301,7 @@
     const card = document.getElementById('card');
     const pct = Math.round((p.coverage || 0) * 100);
     /* долю индексации показывает кольцо значка — в строке без процента, но с годами */
-    const status = p.docStats && !p.stats ? pick(p.docStats.label) : p.revStats && !p.stats ? t('revOnly') : p.lists && !p.stats ? t('listsOnly') : p.selective ? t('selective') : p.coverage ? t('indexed') : t('notPreserved');
+    const status = p.docStats && !p.stats ? pick(p.docStats.label) : p.revStats && !p.stats ? t('revOnly') : p.lists && !p.stats ? t('listsOnly') : p.selective ? t(p.vypiski ? 'vypiski' : 'selective') : p.coverage ? t('indexed') : t('notPreserved');
     const finds = (data.finds || []);
     const f = finds.length ? finds[factIndex % finds.length] : null;
     const stats = `<dl class="stats">${(p.stats && p.stats.o ? ['b', 'm', 'd', 'o'].filter((k) => p.stats[k]) : ['b', 'm', 'd']).map((k) => `<div><dt>${esc(t(riteKey(p, k)))}</dt><dd${p.stats ? '' : ' class="nil"'}>${p.stats && p.stats[k] != null ? p.stats[k].toLocaleString('ru-RU') : '—'}</dd></div>`).join('')}</dl>`;
