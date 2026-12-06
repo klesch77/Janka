@@ -4136,30 +4136,6 @@
   "alt": "Чернавчицы Чарнаўчыцы Čarnaŭčycy Czarnawczyce Chernavchitsy костёл касцёл kościół Святой Троицы Тройцы Trójcy Świętej церковь Святителя Николая Свято-Николаевская православная умершие 1882 Брестский"
  },
  {
-  "id": "vierchavicy-carkva",
-  "name": {
-   "ru": "Верховичи",
-   "be": "Вярховічы",
-   "en": "Vierchavičy"
-  },
-  "church": {
-   "ru": "Верховичская церковь",
-   "be": "Вярховіцкая царква",
-   "en": "Church of Vierchavičy"
-  },
-  "rite": "east",
-  "lat": 52.4711,
-  "lng": 23.511,
-  "coverage": 1,
-  "years": "1884",
-  "stats": {
-   "d": 94
-  },
-  "icon": null,
-  "page": true,
-  "alt": "Верховичи Вярховічы Vierchavičy Wierzchowicze Verkhovichi церковь царква умершие 1884 Брестский"
- },
- {
   "id": "smilavicy-kasciol",
   "name": {
    "ru": "Смиловичи",
