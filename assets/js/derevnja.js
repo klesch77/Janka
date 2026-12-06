@@ -60,8 +60,10 @@
     $('hist-title').textContent = L3h('Истории', 'Гісторыі', 'Stories');
     /* подпись «Историей поделился» — над карточками, а не ячейкой сетки (06.12.2026: карточка уезжала вправо) */
     if (v.histSenders && v.histSenders.length) $('hist-title').insertAdjacentHTML('afterend', senderLine(v.histSenders));
+    /* ссылка на документ сайта в тексте истории: [текст](dokument.html?d=<ключ>) — только свои страницы (06.12.2026, Харитоны) */
+    const hlinks = (x) => paras(x).replace(/\[([^\]<]+)\]\(((?:dokument|derevnja|prihod)\.html\?[a-z]=[A-Za-z0-9_-]+(?:#[A-Za-z0-9_-]+)?)\)/g, (m, t, u) => `<a href="${u}">${t}</a>`);
     $('hist-list').innerHTML = v.history.map((h) => `<article class="hist-item" id="hist-${esc(h.id)}"><h3>${esc(pick(h.title))}</h3>
-      <p class="hist-meta">${esc([h.date, h.source].filter(Boolean).join(' · '))}</p><div class="hist-text">${paras(pick(h.text))}</div></article>`).join('');
+      <p class="hist-meta">${esc([h.date, h.source].filter(Boolean).join(' · '))}</p><div class="hist-text">${hlinks(pick(h.text))}</div></article>`).join('');
     if (location.hash.startsWith('#hist-')) setTimeout(() => { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }, 300);
   }
   const joined = [];

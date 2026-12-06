@@ -1,5 +1,22 @@
 [
  {
+  "key": "v:charytony-zbirohauskaja#hist-charytony-1869-akt",
+  "kind": "story",
+  "title": {
+   "ru": "Харитоны — «Люстрационный акт: земля и выкуп Харитон»",
+   "be": "Харытоны — «Люстрацыйны акт: зямля і выкуп Харытон»",
+   "en": "Charytony — «The lustration act: Charytony’s land and redemption»"
+  },
+  "code": {
+   "ru": "НИАБ в Гродно, ф. 870, оп. 1, д. 1528, лл. 1–2об, 3об–4 · 1869–1870",
+   "be": "НИАБ в Гродно, ф. 870, оп. 1, д. 1528, лл. 1–2об, 3об–4 · 1869–1870",
+   "en": "НИАБ в Гродно, ф. 870, оп. 1, д. 1528, лл. 1–2об, 3об–4 · 1869–1870"
+  },
+  "href": "derevnja.html?v=charytony-zbirohauskaja#hist-charytony-1869-akt",
+  "date": "2026-12-06T23:35:17+01:00",
+  "n": 0
+ },
+ {
   "key": "d:Люстрационный акт селения Харитоны",
   "title": {
    "ru": "Люстрационный акт селения Харитоны, 1869",
@@ -11,7 +28,7 @@
    "be": "НИАБ в Гродно, ф. 870, оп. 1, д. 1528 · 1 месца · 6 запісаў",
    "en": "НИАБ в Гродно, ф. 870, оп. 1, д. 1528 · 1 place · 6 entries"
   },
-  "href": "derevnja.html?v=charytony-zbirohauskaja",
+  "href": "dokument.html?d=lja870-1869",
   "places": [
    "charytony-zbirohauskaja"
   ],
