@@ -61,7 +61,14 @@ const fmt = (ts, short) => {
   if (short) return new Date().toDateString() === d.toDateString() ? d.toLocaleTimeString(loc, { hour: '2-digit', minute: '2-digit' }) : d.toLocaleDateString(loc, { day: 'numeric', month: 'short' });
   return d.toLocaleDateString(loc, { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' });
 };
-const paras = (t) => esc(t).split(/\n{2,}/).map((p) => `<p>${p.replace(/\n/g, '<br>')}</p>`).join('');
+/* ссылки в письмах кликабельные (06.12.2026): http(s)://… и www.… — по уже экранированному тексту; хвостовая пунктуация — не часть ссылки */
+const linkify = (h) => h.replace(/\b(https?:\/\/|www\.)[^\s<]+/gi, (m) => {
+  const tail = (m.match(/(?:[.,;:!?»"')\]]|&quot;|&#39;)+$/) || [''])[0], u = m.slice(0, m.length - tail.length);
+  if (!u || /^(https?:\/\/|www\.)$/i.test(u)) return m;
+  const href = /^www\./i.test(u) ? 'https://' + u : u, own = /^https?:\/\/(www\.)?jankaby\.com(\/|$)/i.test(href);
+  return `<a href="${href}"${own ? '' : ' target="_blank" rel="noopener nofollow ugc"'}>${u}</a>${tail}`;
+});
+const paras = (t) => esc(t).split(/\n{2,}/).map((p) => `<p>${linkify(p).replace(/\n/g, '<br>')}</p>`).join('');
 const sec = (l) => (l.createdAt && l.createdAt.seconds) || 1e12;   /* только что отправленное (время ещё не пришло) — последним */
 const nLet = (n) => { const a = n % 10, b = n % 100, f = a === 1 && b !== 11 ? 0 : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 1 : 2;
   return LANG === 'en' ? (n === 1 ? 'letter' : 'letters') : (LANG === 'be' ? ['ліст', 'лісты', 'лістоў'] : ['письмо', 'письма', 'писем'])[f]; };

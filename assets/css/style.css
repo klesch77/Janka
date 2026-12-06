@@ -1331,3 +1331,4 @@ b.hit { font-weight: 700; color: var(--ink); }
   .ml-flt { display: flex; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
   .ml-flt button { white-space: nowrap; flex: none; padding: 5px 10px; }
 }
+.pis-text a { color: var(--teal); overflow-wrap: anywhere; }   /* ссылки в письмах (06.12.2026): длинные адреса переносятся */
