@@ -1,0 +1,21 @@
+{
+ "key": "janka-vdl-1882-1850-20261206-221935",
+ "doc": "vialikija-dolcy-carkva",
+ "credit": [
+  {
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2",
+   "coins": 122,
+   "why": "список крестьян 1882, Велико-Долецкая церковь (ИИ: Gemini Neon, индексировал Янка за Александра): 2444 уникальных строк, 1 за 20",
+   "place": "p:vialikija-dolcy-carkva",
+   "rows": 2444
+  },
+  {
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2",
+   "coins": 43,
+   "why": "ревизская сказка 1850, Велико-Долецкое общество (ИИ: Gemini Neon, индексировал Янка за Александра): 866 уникальных строк, 1 за 20",
+   "place": "v:aferauscyna-vialikadoleckaja",
+   "rows": 866
+  }
+ ],
+ "appoint": []
+}
