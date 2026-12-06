@@ -3955,9 +3955,9 @@
   "coverage": 1,
   "years": "1845–1894",
   "stats": {
-   "b": 13,
-   "m": 16,
-   "d": 7
+   "b": 20,
+   "m": 17,
+   "d": 11
   },
   "icon": "img/astryna-icon.webp",
   "page": true,
@@ -4071,9 +4071,9 @@
   "lat": 53.5841,
   "lng": 25.956,
   "coverage": 1,
-  "years": "1921–1941",
+  "years": "1910–1941",
   "stats": {
-   "b": 0,
+   "b": 3,
    "m": 13,
    "d": 0
   },
