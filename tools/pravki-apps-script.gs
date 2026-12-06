@@ -32,6 +32,7 @@ function doPost(e) {
     if (d.action === 'okrecs') return out(okRecs());                        // записи с внесёнными правками — галочка на сайте, открыто                          // «Возный оглашает»: кто чем пожалован — открыто, без входа                       // карточка человека по UID (подпись «Индекс прислал») — открыто, без входа                       // кто дедич какой деревни или храма — открыто, без входа
     if (d.action === 'rating') return out(rating());   // «Статут»: первые по правкам, строкам и богатству — без чисел, открыто (01.12.2026)
     if (d.action === 'sverka') return out(sverka(d));
+    if (d.action === 'verifyAsk') return out(verifyAsk(d));   // «Не приходит письмо?» — просьба подтвердить почту вручную (06.12.2026), открыто
     if (d.action === 'byTag') return out(byTag(d));     // письмо по @тегу: по тегу — UID и имя, больше ничего (открыто)   // сверка со своим сервером (03.12.2026): только робот janka-server, только чтение
     const u = checkUser(d.token);
     if (!u) return out({ ok: false, err: 'auth' });
@@ -100,10 +101,12 @@ function doPost(e) {
       try { CacheService.getScriptCache().remove('vesti'); } catch (e) {}
       return out({ ok: true });
     }
-    if (act === 'admin' || act === 'setRank' || act === 'credit' || act === 'setLands' || act === 'claimReview' || act === 'verifyEmail' || act === 'dedichy') {          // «Управление» — только князь
+    if (act === 'admin' || act === 'setRank' || act === 'credit' || act === 'setLands' || act === 'claimReview' || act === 'verifyEmail' || act === 'verifyAsks' || act === 'verifyAskHide' || act === 'dedichy') {          // «Управление» — только князь
       if (rank(u.localId) !== GK) return out({ ok: false, err: 'forbidden' });
       if (act === 'dedichy') return out(dedichySync());
-      if (act === 'verifyEmail') return out(verifyEmail(d));
+      if (act === 'verifyEmail') { const r = verifyEmail(d); if (r.ok) verifyAskMark(d.email, 'подтверждено'); return out(r); }
+      if (act === 'verifyAsks') return out({ ok: true, list: verifyAskList() });
+      if (act === 'verifyAskHide') { verifyAskMark(d.email, 'скрыто'); return out({ ok: true, list: verifyAskList() }); }
       if (act === 'claimReview') return out(claimReview(d, u));
       if (act === 'setRank') return out(setRank(d));
       if (act === 'credit') return out(credit(d, u));
@@ -1260,6 +1263,39 @@ function verifyEmail(d) {
   const r2 = call('update', { localId: u.localId, emailVerified: true });
   if (r2.getResponseCode() !== 200) return { ok: false, err: 'api', msg: r2.getContentText().slice(0, 300) };
   return { ok: true, uid: u.localId, via, disabled: !!u.disabled };
+}
+/* ---------- «Не приходит письмо?» (06.12.2026, решение автора) ----------
+   Человек оставляет почту (без входа) — строка в листе «Подтверждение почты» и письмо великому князю; в «Управлении» —
+   список просьб с кнопкой «Подтвердить» (verifyEmail). Подтверждает только князь и только существующий аккаунт. */
+const VAH = ['Дата', 'Почта', 'Пояснение', 'Статус', 'Когда'];
+function vaSheet() { let sh = ss().getSheetByName('Подтверждение почты'); if (!sh) { sh = ss().insertSheet('Подтверждение почты'); sh.setFrozenRows(1); sh.getRange(1, 1, 1, VAH.length).setValues([VAH]); } return sh; }
+function verifyAsk(d) {
+  const email = s(d.email, 200).trim().toLowerCase(), note = s(d.note, 300).trim();
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return { ok: false, err: 'data' };
+  const c = CacheService.getScriptCache(), all = +(c.get('va_all') || 0);
+  if (c.get('va_' + email) || all >= 30) return { ok: true, again: true };   /* та же почта — раз в час; всего — 30 в час */
+  c.put('va_' + email, '1', 3600); c.put('va_all', String(all + 1), 3600);
+  const sh = vaSheet();
+  if (rows('Подтверждение почты').some((r) => String(r[1]).toLowerCase() === email && !String(r[3] || ''))) return { ok: true, again: true };
+  sh.appendRow(safe([new Date(), email, note, '', '']));
+  MEMO = {};
+  try {
+    const gk = rows('Люди').find((r) => normRank(r[5]) === GK && r[2]);
+    if (gk) MailApp.sendEmail({ to: String(gk[2]), name: 'Янка | Janka', subject: 'Просьба подтвердить почту: ' + email,
+      body: 'На сайте «Янка | Janka» просят подтвердить почту вручную: ' + email + (note ? '\nПояснение: ' + note : '') + '\n\nПодтвердить: «Управление» → «Подтвердить почту вручную» (https://jankaby.com/admin.html#adm-verify).' });
+  } catch (e) { console.warn('verifyAsk mail', e); }
+  return { ok: true };
+}
+function verifyAskList() {
+  return rows('Подтверждение почты').filter((r) => r[1] && !String(r[3] || ''))
+    .map((r) => ({ email: String(r[1]), note: String(r[2] || ''), date: r[0] instanceof Date ? Utilities.formatDate(r[0], SITE_TZ, 'yyyy-MM-dd HH:mm') : String(r[0] || '') })).reverse();
+}
+function verifyAskMark(email, st) {
+  const e = s(email, 200).trim().toLowerCase(); if (!e) return;
+  const sh = ss().getSheetByName('Подтверждение почты'); if (!sh) return;
+  const v = sh.getDataRange().getValues();
+  v.forEach((r, i) => { if (i && String(r[1]).toLowerCase() === e && !String(r[3] || '')) sh.getRange(i + 1, 4, 1, 2).setValues([[st, new Date()]]); });
+  MEMO = {};
 }
 function podtverditPochtu() { Logger.log(JSON.stringify(verifyEmail({ email: 'anatol.anisko@mail.ru' }))); }
 

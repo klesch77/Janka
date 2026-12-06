@@ -246,6 +246,7 @@ function draw(d) {
   <section class="acct-card mem-acc adm-sec" id="adm-verify">
     <h2>Подтвердить почту вручную</h2>
     <p class="mem-none">Если человеку не приходит письмо с подтверждением почты (часто mail.ru), введите его почту: аккаунт станет подтверждённым, и он сможет войти, писать письма и отправлять правки. Аккаунт должен быть уже создан — человек хотя бы раз ввёл почту и пароль на сайте.</p>
+    <div id="vf-asks"></div>
     <form class="adm-find" id="vf-form"><input type="email" id="vf-email" placeholder="почта, напр. name@mail.ru" required autocomplete="off"><button type="submit" class="btn-line">Подтвердить</button><span class="mem-none" id="vf-msg" role="status"></span></form>
   </section>
 
@@ -256,6 +257,22 @@ function draw(d) {
   ${lazySec('adm-edits', 'edits', 'Правки', ST.map((s) => `${s}: ${d.edits[s] || 0}`).join(' · '))}`;
 
   clView();
+  /* просьбы «Не приходит письмо?» (06.12.2026): подтвердить — verifyEmail, скрыть — verifyAskHide. Осторожно: подтверждайте,
+     только если человек вам знаком или написал с этой почты — иначе можно подтвердить чужой адрес. */
+  const vaDraw = (list) => { const el = box.querySelector('#vf-asks'); if (!el) return;
+    el.innerHTML = list && list.length ? `<p class="mem-none"><b>Просят подтвердить (${list.length}):</b> подтверждайте, только если человек вам знаком или написал с этой почты.</p>
+      <table class="adm-tbl va-tbl"><tbody>${list.map((x) => `<tr data-email="${esc(x.email)}"><td>${esc(x.date)}</td><td><b>${esc(x.email)}</b>${x.note ? `<br><small>${esc(x.note)}</small>` : ''}</td>
+      <td><button type="button" class="btn-line" data-va="ok">Подтвердить</button> <button type="button" class="linkbtn" data-va="hide">Скрыть</button> <span class="mem-none va-m"></span></td></tr>`).join('')}</tbody></table>` : '';
+    el.querySelectorAll('[data-va]').forEach((b) => b.addEventListener('click', async () => {
+      const tr = b.closest('tr'), em = tr.dataset.email, m = tr.querySelector('.va-m'); tr.querySelectorAll('button').forEach((x) => { x.disabled = true; });
+      try {
+        if (b.dataset.va === 'hide') { const r = await api('verifyAskHide', { email: em }); vaDraw(r.list); return; }
+        const r = await api('verifyEmail', { email: em });
+        if (r.ok) { const l = await api('verifyAsks', {}); vaDraw(l.list); }
+        else { m.textContent = r.err === 'nouser' ? 'аккаунта с такой почтой нет' : (r.err || 'ошибка'); tr.querySelectorAll('button').forEach((x) => { x.disabled = false; }); }
+      } catch (er) { m.textContent = 'нет связи'; tr.querySelectorAll('button').forEach((x) => { x.disabled = false; }); }
+    })); };
+  api('verifyAsks', {}).then((r) => vaDraw(r && r.list)).catch(() => {});
   const vf = box.querySelector('#vf-form');
   if (vf) vf.addEventListener('submit', async (e) => {
     e.preventDefault(); const m = box.querySelector('#vf-msg'), btn = vf.querySelector('button'); btn.disabled = true; m.textContent = 'проверяю…';

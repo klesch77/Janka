@@ -3,6 +3,19 @@
 const FB_VER = '13.4.0';
 const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
 const S = {
+  hlpQ: L3('Не приходит письмо?', 'Не прыходзіць ліст?', 'Not getting the email?'),
+  hlpWhy: L3('Письмо для подтверждения почты или сброса пароля обычно приходит за минуту. Если его нет:', 'Ліст для пацверджання пошты або скіду пароля звычайна прыходзіць за хвіліну. Калі яго няма:', 'The confirmation or password-reset email usually arrives within a minute. If it hasn’t:'),
+  hlpList: [
+    L3('Загляните в «Спам» / «Нежелательную почту», а в Gmail — ещё во вкладки «Промоакции» и «Оповещения». Письмо приходит с адреса noreply@janka-9fc86.firebaseapp.com — если нашли, нажмите «Не спам».', 'Зазірніце ў «Спам» / «Непажаданую пошту», а ў Gmail — яшчэ ва ўкладкі «Прамаакцыі» і «Абвесткі». Ліст прыходзіць з адраса noreply@janka-9fc86.firebaseapp.com — калі знайшлі, націсніце «Не спам».', 'Check Spam / Junk, and in Gmail also the Promotions and Updates tabs. The email comes from noreply@janka-9fc86.firebaseapp.com — if you find it, mark it “Not spam”.'),
+    L3('Подождите 10–15 минут: mail.ru, Яндекс и рабочая почта иногда задерживают такие письма или режут их совсем.', 'Пачакайце 10–15 хвілін: mail.ru, Яндэкс і працоўная пошта часам затрымліваюць такія лісты або не прапускаюць зусім.', 'Wait 10–15 minutes: some providers and work mailboxes delay or block such emails.'),
+    L3('Проверьте, что адрес написан без ошибки, и отправьте письмо ещё раз (не чаще раза в минуту).', 'Праверце, што адрас напісаны без памылкі, і адпраўце ліст яшчэ раз (не часцей за раз на хвіліну).', 'Make sure the address has no typo and send the email again (at most once a minute).'),
+    L3('Проще всего — войти через Google: там подтверждать почту не нужно.', 'Прасцей за ўсё — увайсці праз Google: там пацвярджаць пошту не трэба.', 'Easiest of all — sign in with Google: no confirmation needed there.'),
+  ],
+  hlpAsk: L3('Не помогло? Оставьте почту, с которой регистрировались, — великий князь подтвердит её вручную.', 'Не дапамагло? Пакіньце пошту, з якой рэгістраваліся, — вялікі князь пацвердзіць яе ўручную.', 'Still nothing? Leave the email you signed up with and the Grand Duke will confirm it by hand.'),
+  hlpNote: L3('Пояснение (необязательно)', 'Тлумачэнне (неабавязкова)', 'Note (optional)'),
+  hlpBtn: L3('Попросить подтвердить', 'Папрасіць пацвердзіць', 'Ask to confirm'),
+  hlpOk: L3('Готово: просьба отправлена. Когда почту подтвердят, выйдите и войдите снова.', 'Гатова: просьба адпраўлена. Калі пошту пацвердзяць, выйдзіце і ўвайдзіце зноў.', 'Done: your request has been sent. Once it is confirmed, sign out and sign in again.'),
+  hlpBad: L3('Проверьте адрес почты.', 'Праверце адрас пошты.', 'Please check the email address.'),
   login: L3('Войти', 'Увайсці', 'Sign in'),
   title: L3('Вход', 'Уваход', 'Sign in'),
   titleReg: L3('Регистрация', 'Рэгістрацыя', 'Create an account'),
@@ -179,6 +192,26 @@ function drawHead(u) {
 }
 
 /* ---------- форма входа (окно или прямо на странице аккаунта) ---------- */
+/* «Не приходит письмо?» (06.12.2026): причины и просьба подтвердить почту вручную — в окне входа и в аккаунте (если не подтверждена) */
+const helpHtml = (email, open) => `<details class="al-help"${open ? ' open' : ''}><summary>${esc(S.hlpQ)}</summary>
+  <p>${esc(S.hlpWhy)}</p><ul>${S.hlpList.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+  <p>${esc(S.hlpAsk)}</p>
+  <form class="al-help-f"><input type="email" name="email" value="${esc(email || '')}" placeholder="name@mail.ru" required autocomplete="email">
+    <input name="note" maxlength="300" placeholder="${esc(S.hlpNote)}"><button type="submit" class="btn-line">${esc(S.hlpBtn)}</button></form>
+  <p class="al-msg" role="status"></p></details>`;
+function bindHelp(root) {
+  const f = root.querySelector('.al-help-f'); if (!f) return;
+  const m = f.nextElementSibling;
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault(); const em = f.email.value.trim();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { m.textContent = S.hlpBad; return; }
+    const b = f.querySelector('button'); b.disabled = true;
+    try { const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'verifyAsk', email: em, note: f.note.value.trim() }) })).json();
+      m.textContent = r && r.ok ? S.hlpOk : S.hlpBad; m.classList.toggle('ok', !!(r && r.ok)); if (r && r.ok) f.hidden = true; }
+    catch (er) { m.textContent = errText(er); }
+    b.disabled = false;
+  });
+}
 function formHtml(reg) {
   return `<h2>${esc(reg ? S.titleReg : S.title)}</h2>
     <p class="al-lead">${esc(S.lead)}</p>
@@ -191,10 +224,12 @@ function formHtml(reg) {
       <p class="al-msg" role="status"></p>
       <button type="submit" class="al-main">${esc(reg ? S.doReg : S.doLogin)}</button>
     </form>
-    <div class="al-links"><button type="button" class="linkbtn" data-sw>${esc(reg ? S.toLogin : S.toReg)}</button>${reg ? '' : `<button type="button" class="linkbtn" data-fg>${esc(S.forgot)}</button>`}</div>`;
+    <div class="al-links"><button type="button" class="linkbtn" data-sw>${esc(reg ? S.toLogin : S.toReg)}</button>${reg ? '' : `<button type="button" class="linkbtn" data-fg>${esc(S.forgot)}</button>`}</div>
+    ${helpHtml('')}`;
 }
 function bindForm(root, reg, done) {
   root.innerHTML = formHtml(reg);
+  bindHelp(root);
   const msg = root.querySelector('.al-msg'), f = root.querySelector('form');
   const say = (txt, ok) => { msg.textContent = txt; msg.classList.toggle('ok', !!ok); };
   root.querySelector('[data-g]').addEventListener('click', async () => {
@@ -263,6 +298,7 @@ function drawPage(u) {
         <dt>${esc(S.via)}</dt><dd>${esc(google ? S.viaGoogle : S.viaMail)}</dd>
         ${created ? `<dt>${esc(S.since)}</dt><dd>${esc(created)}</dd>` : ''}
       </dl>
+      ${!google && !u.emailVerified ? helpHtml(u.email, false) : ''}
       <p class="al-msg" data-m></p>
       <div class="acct-act"><button type="button" class="btn-line" data-out>${esc(S.logout)}</button><button type="button" class="linkbtn danger" data-del>${esc(S.del)}</button></div>
       <div class="acct-confirm" hidden><p>${esc(S.delSure)}</p>${hasPass ? `<label class="acct-pass">${esc(S.delPass)}<input type="password" data-pw autocomplete="current-password"></label>` : `<p class="desc">${esc(S.delGoogle)}</p>`}<button type="button" class="btn-line danger" data-yes>${esc(S.delYes)}</button><button type="button" class="linkbtn" data-no>${esc(S.cancel)}</button></div>
@@ -287,6 +323,7 @@ function drawPage(u) {
   const pk = page.querySelector('.ava-pick');
   page.querySelector('[data-ava]').addEventListener('click', () => { pk.hidden = !pk.hidden; });
   drawPick(u); drawSex(u);
+  bindHelp(page);
   const rs = page.querySelector('[data-resend]');
   if (rs) rs.addEventListener('click', async () => { try { await A.sendEmailVerification(u); say(S.verifySent.replace('%', u.email), true); } catch (e) { say(errText(e)); } });
   page.querySelector('[data-out]').addEventListener('click', () => A.signOut(auth));

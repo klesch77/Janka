@@ -1332,3 +1332,9 @@ b.hit { font-weight: 700; color: var(--ink); }
   .ml-flt button { white-space: nowrap; flex: none; padding: 5px 10px; }
 }
 .pis-text a { color: var(--teal); overflow-wrap: anywhere; }   /* ссылки в письмах (06.12.2026): длинные адреса переносятся */
+/* «Не приходит письмо?» (06.12.2026) */
+.al-help { margin-top: 14px; font-size: 13.5px; color: var(--ink2); }
+.al-help summary { cursor: pointer; color: var(--teal); }
+.al-help ul { margin: 6px 0 8px; padding-left: 18px; } .al-help li { margin: 3px 0; }
+.al-help-f { display: flex; flex-wrap: wrap; gap: 6px; } .al-help-f input { flex: 1 1 180px; min-width: 0; }
+.va-tbl td { padding: 6px 8px; vertical-align: top; }
