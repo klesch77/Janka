@@ -1,0 +1,49 @@
+{
+ "id": "dolnaja-ruta-carkva",
+ "name": {
+  "ru": "Дольная Рута",
+  "be": "Дольная Рута",
+  "en": "Doĺnaja Ruta"
+ },
+ "church": {
+  "ru": "Дольно-Рутская церковь · Новогрудский уезд",
+  "be": "Дольна-Руцкая царква · Навагрудскі павет",
+  "en": "Church of Doĺnaja Ruta · Navahrudak district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Православная церковь в Дольной Руте Новогрудского уезда (Городечанская волость). Частичная выписка из метрической книги об умерших 1919–1943 годов (НИАБ в Гродно, ф. 1854, оп. 1, д. 9): выписаны отдельные записи, не вся книга. Если записи здесь нет, это не значит, что её нет в книге. Индекс набран вручную; записи как в выписке.",
+  "be": "Праваслаўная царква ў Дольнай Руце Навагрудскага павета (Гарадзечанская воласць). Частковая выпіска з метрычнай кнігі памерлых 1919–1943 гадоў (НГАБ у Гродне, ф. 1854, воп. 1, спр. 9): выпісаны асобныя запісы, не ўся кніга. Калі запісу тут няма, гэта не значыць, што яго няма ў кнізе. Індэкс набраны ўручную; запісы як у выпісцы.",
+  "en": "Orthodox church in Doĺnaja Ruta, Navahrudak district (Haradziečna volost). A partial extract from the register of deaths for 1919–1943 (NHAB in Hrodna, f. 1854, inv. 1, file 9): individual entries only, not the whole book. If an entry is not here, it may still be in the book. Indexed by hand; entries as in the extract."
+ },
+ "records": {
+  "pogrebenija": "data/parishes/dolnaja-ruta-carkva/pogrebenija.csv"
+ },
+ "chartNote": {
+  "ru": "частичная выписка, умершие",
+  "be": "частковая выпіска, памерлыя",
+  "en": "partial extract, deaths"
+ },
+ "sources": [
+  {
+   "code": "НИАБ в Гродно, ф. 1854, оп. 1, д. 9",
+   "years": "1919",
+   "records": "погребения 1",
+   "link": ""
+  }
+ ],
+ "alt": "Дольная Рута Дольно-Рутская церковь Рута Горная Рута Doĺnaja Ruta Ruta Dolna Шавашово Городечанская волость Новогрудский уезд",
+ "senders": [
+  {
+   "name": "Jan Kabay",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1919",
+    "be": "метрычныя кнігі 1919",
+    "en": "metric books, 1919"
+   },
+   "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+  }
+ ]
+}

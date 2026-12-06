@@ -3955,8 +3955,8 @@
   "coverage": 1,
   "years": "1845–1894",
   "stats": {
-   "b": 20,
-   "m": 17,
+   "b": 23,
+   "m": 18,
    "d": 11
   },
   "icon": "img/astryna-icon.webp",
@@ -4071,11 +4071,11 @@
   "lat": 53.5841,
   "lng": 25.956,
   "coverage": 1,
-  "years": "1910–1941",
+  "years": "1910–1944",
   "stats": {
-   "b": 5,
+   "b": 29,
    "m": 13,
-   "d": 0
+   "d": 24
   },
   "icon": "img/vaukavicy-carkva-icon.webp",
   "page": true,
@@ -4222,6 +4222,33 @@
   "icon": "img/ruzany-kasciol-icon.webp",
   "page": true,
   "alt": "Ружаны Różana Ružany Ружанский костёл Ружанскі касцёл Мизгери Мизгири Мізгіры Боровщизна Боровшчизна Боровчизна Слонимский уезд Rożana Rożanie Mizgiery Borowszczyzna Owsiczów",
+  "selective": true
+ },
+ {
+  "id": "dolnaja-ruta-carkva",
+  "name": {
+   "ru": "Дольная Рута",
+   "be": "Дольная Рута",
+   "en": "Doĺnaja Ruta"
+  },
+  "church": {
+   "ru": "Дольно-Рутская церковь",
+   "be": "Дольна-Руцкая царква",
+   "en": "Church of Doĺnaja Ruta"
+  },
+  "rite": "east",
+  "lat": 53.5811,
+  "lng": 26.0369,
+  "coverage": 1,
+  "years": "1919",
+  "stats": {
+   "b": 0,
+   "m": 0,
+   "d": 1
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Дольная Рута Дольно-Рутская церковь Рута Горная Рута Doĺnaja Ruta Ruta Dolna Шавашово Городечанская волость Новогрудский уезд",
   "selective": true
  }
 ]
