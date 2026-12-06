@@ -1338,3 +1338,4 @@ b.hit { font-weight: 700; color: var(--ink); }
 .al-help ul { margin: 6px 0 8px; padding-left: 18px; } .al-help li { margin: 3px 0; }
 .al-help-f { display: flex; flex-wrap: wrap; gap: 6px; } .al-help-f input { flex: 1 1 180px; min-width: 0; }
 .va-tbl td { padding: 6px 8px; vertical-align: top; }
+.fix-del.off { color: var(--muted); opacity: .55; cursor: help; text-decoration: none; }   /* удалить можно только пустую запись (06.12.2026) */

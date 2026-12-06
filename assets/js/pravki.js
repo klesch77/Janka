@@ -43,6 +43,10 @@ const S = {
   add: L3('Добавить', 'Дадаць', 'Add'), addSend: L3('Отправить на рассмотрение', 'Адправіць на разгляд', 'Submit for review'),
   sending: L3('отправляется…', 'адпраўляецца…', 'sending…'), sent: L3('отправлена', 'адпраўлена', 'sent'), retry: L3('повторить', 'паўтарыць', 'retry'),
   lastOnPage: L3('Это последняя запись на этой странице таблицы.', 'Гэта апошні запіс на гэтай старонцы табліцы.', 'This is the last record on this page of the table.'),
+  delBtn: L3('✕ Удалить пустую запись', '✕ Выдаліць пусты запіс', '✕ Delete empty record'),
+  delTip: L3('В записи нет ничего, кроме служебных полей (лист, год, дата). Держатели удаляют сразу, остальным — на рассмотрение.', 'У запісе няма нічога, акрамя службовых палёў (аркуш, год, дата). Трымальнікі выдаляюць адразу, астатнім — на разгляд.', 'The record has nothing but service fields (folio, year, date). Holders delete at once; others go to review.'),
+  delNo: L3('Удалить можно только пустую запись — сначала очистите в ней все поля', 'Выдаліць можна толькі пусты запіс — спачатку ачысціце ў ім усе палі', 'Only an empty record can be deleted — clear all its fields first'),
+  delSure: L3('Удалить эту пустую запись? Её можно будет вернуть только через великого князя.', 'Выдаліць гэты пусты запіс? Вярнуць яго можна будзе толькі праз вялікага князя.', 'Delete this empty record? Only the Grand Duke can restore it.'),
   okBtn: L3('✓ Проверено по скану — правок нет', '✓ Праверана па скане — правак няма', '✓ Checked against the scan — no corrections'),
   okTip: L3('Запись сверена со сканом и верна. В поле «На чём основана правка» можно написать, где проверяли (лист, кадр).', 'Запіс звераны са сканам і правільны. У полі «На чым грунтуецца праўка» можна напісаць, дзе правяралі (аркуш, кадр).', 'The record matches the scan. You may note where you checked (folio, frame) in the reason field.'),
   okChg: L3('Вы изменили поля — тогда это правка: нажмите «Отправить».', 'Вы змянілі палі — тады гэта праўка: націсніце «Адправіць».', 'You have changed fields, so this is a correction: press Submit.'),
@@ -51,6 +55,9 @@ const S = {
   err: L3('Не получилось отправить. Попробуйте ещё раз.', 'Не атрымалася адправіць. Паспрабуйце яшчэ раз.', 'Could not submit. Please try again.'),
 };
 const HIDE = /^(ID|ID документа|Проверено|Место \(id\)|Приход из \(id\)|Приход в \(id\)|Год|Ревизия|Примечание|Искомые фамилии)$/;   /* + рабочие колонки автора не показываются */   /* служебные колонки не правятся */
+/* пустая запись (06.12.2026): заполнены только служебные поля — её можно удалить (сервер проверяет то же, DEL_META) */
+const DEL_META = /^(ID|№|лист|листы|кадр|кадры|страниц|год|дата|пол|проверено|источник|документ|ссылка|примечание)/i;
+const isEmptyRec = (row) => !Object.keys(row).some((c) => c && !DEL_META.test(c.trim()) && String(row[c] || '').trim());
 const PRIVATE = /примечан|искомые|пометк|коммент|статус сверки|сопоставлен|сходится/i;   /* рабочие колонки автора не показываются посетителю */
 let ctx;
 
@@ -158,7 +165,9 @@ function openDialog(i) {
       <label class="chk"><input type="checkbox" name="anon"${lastAnon ? ' checked' : ''}> ${esc(S.anon)}${u.displayName ? ` <small>(${esc(u.displayName)})</small>` : ''}</label>
       <p class="al-msg" role="status"></p>
       <div class="mem-btns"><button type="submit" class="al-main">${esc(role ? (next === null ? S.apply : S.applyNext) : (next === null ? S.send : S.sendNext))}</button><span class="fix-key">Ctrl+Enter</span>
-        ${/^ИСТ-/.test(row.ID) ? '' : `<button type="button" class="linkbtn fix-ok" data-ok title="${esc(S.okTip)}">${esc(S.okBtn)}</button>`}</div>
+        ${/^ИСТ-/.test(row.ID) ? '' : `<button type="button" class="linkbtn fix-ok" data-ok title="${esc(S.okTip)}">${esc(S.okBtn)}</button>`}
+        ${/^ИСТ-/.test(row.ID) ? '' : isEmptyRec(row) ? `<button type="button" class="linkbtn danger fix-del" data-del title="${esc(S.delTip)}">${esc(S.delBtn)}</button>`
+          : `<button type="button" class="linkbtn fix-del off" aria-disabled="true" title="${esc(S.delNo)}">${esc(S.delBtn)}</button>`}</div>
     </form>` : `<p class="al-msg">${esc(S.verify)}</p>`}`;
   body.querySelector('.al-x').addEventListener('click', () => d.close());
   body.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => { if (b.dataset.go !== '') openDialog(+b.dataset.go); }));
@@ -170,17 +179,18 @@ function openDialog(i) {
   f.querySelectorAll('[data-col]').forEach((x) => x.addEventListener('input', () => x.classList.toggle('chg', x.value.trim() !== String(row[x.dataset.col] || '').trim())));
   f.addEventListener('keydown', (e) => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); f.requestSubmit(); } });
   const first = f.querySelector('[data-col]'); if (first) first.focus({ preventScroll: true });
-  const go = (check) => {
+  const go = (check, del) => {
     const changes = [...f.querySelectorAll('[data-col]')].map((x) => ({ col: x.dataset.col, old: String(row[x.dataset.col] || ''), new: x.value.trim() }))
       .filter((c) => c.new !== c.old.trim()).slice(0, 30);
     const why = f.why.value.trim();
-    if (check && changes.length) { msg.textContent = S.okChg; return; }   /* отметка — только без изменений полей */
-    if (!check && !changes.length && why.length < 10) { msg.textContent = S.none; return; }
-    if (!check && !role && why.length < 5) { msg.textContent = S.whyShort; f.why.focus(); return; }
+    if (check && changes.length) { msg.textContent = S.okChg; return; }
+    if (del && !confirm(S.delSure)) return;   /* отметка — только без изменений полей */
+    if (!check && !del && !changes.length && why.length < 10) { msg.textContent = S.none; return; }
+    if (!check && !del && !role && why.length < 5) { msg.textContent = S.whyShort; f.why.focus(); return; }
     lastWhy = why; lastAnon = f.anon.checked;
     send({ target: targetId(), doc: window.JankaDoc || '', over: rec.over ? 1 : 0, page: location.href.slice(0, 300), title: title.slice(0, 150), recId: String(row.ID), sheet: rec.sheet || '', sheetId: rec.sheetId ? `https://docs.google.com/spreadsheets/d/${rec.sheetId}/edit` : '',
-      changes: check ? [] : changes, check: check ? 1 : 0, comment: why, anon: f.anon.checked, name: u.displayName || '', lang: LANG, src: /^ИСТ-/.test(row.ID) ? '' : srcText(srcOf(row)).slice(0, 300) }, String(row.ID), log,
-      () => changes.forEach((c) => { row[c.col] = c.new; }),
+      changes: check || del ? [] : changes, check: check ? 1 : 0, del: del ? 1 : 0, comment: why, anon: f.anon.checked, name: u.displayName || '', lang: LANG, src: /^ИСТ-/.test(row.ID) ? '' : srcText(srcOf(row)).slice(0, 300) }, String(row.ID), log,
+      () => { if (del) { const tr = document.querySelector(`[data-fix="${i}"]`); const t = tr && tr.closest('tr'); if (t) t.remove(); return; } changes.forEach((c) => { row[c.col] = c.new; }); },
       next === null ? (a) => { const p = body.querySelector('.fix-end'); if (!p) return;
         if (!a) p.textContent = S.err; else if (check) p.textContent = a.applied ? S.okDone : S.okSent;
         else if (a.applied && !a.queued) p.textContent = S.done; else if (a.applied) p.textContent = S.partly(a.applied, a.queued); else p.textContent = role ? S.doneQ : S.thanks; } : null);
@@ -190,6 +200,7 @@ function openDialog(i) {
   };
   f.addEventListener('submit', (ev) => { ev.preventDefault(); go(false); });
   const okB = f.querySelector('[data-ok]'); if (okB) okB.addEventListener('click', () => go(true));
+  const dlB = f.querySelector('[data-del]'); if (dlB) dlB.addEventListener('click', () => go(false, true));
 }
 
 /* ---------- новая запись / новый источник в имеющейся таблице (решение автора 02.12.2026) ----------

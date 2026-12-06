@@ -136,11 +136,12 @@ function addEdit(d, u) {
   const trusted = canApply(u.localId, target) || (!!doc && docTrusted(u.localId, doc));
   if (!trusted && n >= PER_HOUR) return { ok: false, err: 'limit' };
   cache.put(k, String(n + 1), 3600);
+  const del = !!d.del && !d.add && !d.check;   /* «Удалить пустую запись» (06.12.2026): правка без полей, колонка DEL */
   const check = !!d.check && !d.add;   /* «✓ Проверено по скану — правок нет» (решение автора 04.12.2026): правка без полей, колонка CHECK */
-  const ch = check ? [{ col: CHECK }] : (Array.isArray(d.changes) ? d.changes : []).slice(0, 30);
+  const ch = del ? [{ col: DEL }] : check ? [{ col: CHECK }] : (Array.isArray(d.changes) ? d.changes : []).slice(0, 30);
   const comment = s(d.comment, 2000);
   if (d.add) return addNew(d, u, ch, comment, trusted, doc);
-  if ((!trusted && !check && comment.length < 5) || !s(d.recId, 60)) return { ok: false, err: 'data' };
+  if ((!trusted && !check && !del && comment.length < 5) || !s(d.recId, 60)) return { ok: false, err: 'data' };
   /* #doc= — документ правки (если адрес страницы его не называет); over=1 — сайт показывает запись по запасной копии, внесённое значение ложится поверх неё */
   const over = !!d.over, tags = [doc && !docOf(s(d.page, 300).replace(/#.*$/, '')) ? 'doc=' + encodeURIComponent(doc) : '', over ? 'over=1' : ''].filter(String);
   const page = s(d.page, 300).replace(/#.*$/, '') + (tags.length ? '#' + tags.join('&') : '');
@@ -150,7 +151,10 @@ function addEdit(d, u) {
   let applied = 0;
   const list = (ch.length ? ch : [{}]).map((c) => {
     const r = base.concat([s(c.col, 100), s(c.old, 1000), s(c.new, 1000)], [comment, who_, u.localId, s(d.lang, 5), '', ok_, s(d.src, 300)]);   /* Q «Где смотреть»: дело · лист · ссылка (03.12.2026) */
-    if (trusted && c.col === CHECK) { r[1] = 'внесено'; r[13] = 'внесено сразу (' + rank(u.localId) + ')'; applied++; }   /* отметка: в таблице записи ничего не меняется */
+    if (trusted && c.col === DEL) {
+      const res = delRow(d.sheetId, d.sheet, d.recId);
+      if (res === true) { r[1] = 'внесено'; r[13] = 'удалено сразу (' + rank(u.localId) + ')'; applied++; } else r[13] = 'не удалено сразу: ' + res;
+    } else if (trusted && c.col === CHECK) { r[1] = 'внесено'; r[13] = 'внесено сразу (' + rank(u.localId) + ')'; applied++; }   /* отметка: в таблице записи ничего не меняется */
     else if (trusted && c.col) {
       const res = applyEdit(d.sheetId, d.sheet, d.recId, c.col, c.old, c.new);
       if (res === true) { r[1] = 'внесено'; r[13] = 'внесено сразу (' + rank(u.localId) + ')' + (over ? '; ' + OVER : ''); applied++; }
@@ -846,6 +850,8 @@ function review(d, u) {
       for (const i of open_) {
         const r = v[i]; if (!String(r[6]).trim()) continue;
         if (String(r[6]) === CHECK) { notes[i] = 'проверено, правок нет; принято: ' + nm + ', ' + day + (why ? '; ' + why : ''); continue; }
+        if (String(r[6]) === DEL) { const res = delRow(r[5], r[4], r[3]); if (res !== true) return { ok: false, err: 'apply', msg: res };
+          notes[i] = 'пустая запись удалена; принято: ' + nm + ', ' + day + (why ? '; ' + why : ''); continue; }
         const k = rowKey(r), val = k in vals ? s(vals[k], 1000) : !d.group && d.value != null ? s(d.value, 1000) : String(r[8]);
         const res = applyEdit(r[5], r[4], r[3], r[6], r[7], val), over = (res !== true && NOTABLE.test(String(res))) || (res === true && /[#&]over=1/.test(String(r[2])));
         if (res !== true && !over) return { ok: false, err: 'apply', msg: String(r[6]) + ': ' + res };   // уже внесённые поля при повторе совпадут («уже стоит»)
@@ -866,6 +872,25 @@ function review(d, u) {
 }
 
 /* внести одну правку в таблицу записи: лист → строка с этим ID → колонка «Поле»; только если там всё ещё «Было» */
+/* «Удалить пустую запись» (решение автора 06.12.2026): только если в записи нет ничего, кроме служебных колонок
+   (ID, №, лист, кадр, год, дата, пол, проверено, источник). Удаление строки листа — в базе это пометка removed_at (ничего не стирается). */
+const DEL = '✕ удалить запись';
+const DEL_META = /^(ID|№|лист|листы|кадр|кадры|страниц|год|дата|пол|проверено|источник|документ|ссылка|примечание)/i;
+function delRow(url, sheetName, recId) {
+  const m = /\/d\/([\w-]{20,})/.exec(String(url || '')) || /^([\w-]{20,})$/.exec(String(url || ''));
+  if (!m) return 'нет ссылки на таблицу';
+  let book; try { book = SpreadsheetApp.openById(m[1]); } catch (e) { return 'таблица не открылась'; }
+  const sh = book.getSheetByName(String(sheetName || '')); if (!sh) return 'нет листа «' + sheetName + '»';
+  const head = sh.getRange(1, 1, 1, sh.getLastColumn()).getDisplayValues()[0].map((h) => String(h).trim());
+  const idCol = head.indexOf('ID') + 1; if (!idCol || /^ИСТ-/.test(String(recId))) return 'на листе нет колонки ID';
+  const cell = sh.getRange(2, idCol, Math.max(sh.getLastRow() - 1, 1), 1).createTextFinder(String(recId)).matchEntireCell(true).findNext();
+  if (!cell) return true;   /* уже удалена */
+  const vals = sh.getRange(cell.getRow(), 1, 1, head.length).getDisplayValues()[0];
+  const busy = head.filter((h, i) => h && !DEL_META.test(h) && String(vals[i] || '').trim());
+  if (busy.length) return 'запись не пустая (' + busy.slice(0, 3).join(', ') + ')';
+  sh.deleteRow(cell.getRow());
+  return true;
+}
 function applyEdit(url, sheetName, recId, col, oldV, newV) {
   const m = /\/d\/([\w-]{20,})/.exec(String(url || '')) || /^([\w-]{20,})$/.exec(String(url || ''));
   if (!m) return 'нет ссылки на таблицу';
