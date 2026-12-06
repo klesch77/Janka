@@ -13,9 +13,9 @@
  "rite": "east",
  "panorama": "img/jacviesk-panorama.webp",
  "description": {
-  "ru": "Православная церковь в Ятвеске Волковысского уезда Гродненской губернии; в записях — Ятвеск, Безводники, Лихосельцы, Юшковичи, Малые Михалки, Праздники, Стасютичи, Глушок, Заречаны и другие деревни. Браки 1879–1912 годов из метрической книги о бракосочетавшихся (ф. 891, оп. 2, д. 1). Частичные выписки: выписаны отдельные записи, не вся книга, свидетели не записывались. Если записи здесь нет, это не значит, что её нет в книге.",
-  "be": "Праваслаўная царква ў Яцвеску Ваўкавыскага павета Гродзенскай губерні; у запісах — Яцвеск, Бязводнікі, Ліхасельцы, Юшкавічы, Малыя Міхалкі, Празнікі, Стасюцічы, Глушак, Зарэчаны і іншыя вёскі. Шлюбы 1879–1912 гадоў з метрычнай кнігі пра тых, хто браў шлюб (ф. 891, воп. 2, спр. 1). Частковыя выпіскі: выпісаныя асобныя запісы, не ўся кніга, сведкі не запісваліся. Калі запісу тут няма, гэта не значыць, што яго няма ў кнізе.",
-  "en": "Orthodox church in Jacviesk, Vaŭkavysk district, Hrodna governorate; the entries mention Jacviesk, Biazvodniki, Lichasielcy, Juškavičy, Malyja Michalki, Prazniki, Stasiucičy, Hlušak, Zarečany and other villages. Marriages of 1879–1912 from the register of marriages (f. 891, inv. 2, file 1). Partial extracts: individual entries, not the whole book; witnesses were not copied. If an entry is not here, it may still be in the book."
+  "ru": "Православная церковь в Ятвеске Волковысского уезда Гродненской губернии; в записях — Ятвеск, Безводники, Лихосельцы, Юшковичи, Малые Михалки, Праздники, Стасютичи, Глушок, Заречаны и другие деревни. Браки 1879–1912 годов из метрической книги о бракосочетавшихся (ф. 891, оп. 2, д. 1). Частичные выписки: выписаны отдельные записи, не вся книга, свидетели не записывались. Если записи здесь нет, это не значит, что её нет в книге. Инвентарь населения прихода 1824 года (лл. 742–751, по-польски): деревни Лихосельцы, Глушки, Безводники, Ошивки и двор с местечком Ятвеск — 300 человек по домам, с возрастом; католики латинского обряда в домах не переписаны (отмечены пометкой). Индекс составлен ИИ (Claude).",
+  "be": "Праваслаўная царква ў Яцвеску Ваўкавыскага павета Гродзенскай губерні; у запісах — Яцвеск, Бязводнікі, Ліхасельцы, Юшкавічы, Малыя Міхалкі, Празнікі, Стасюцічы, Глушак, Зарэчаны і іншыя вёскі. Шлюбы 1879–1912 гадоў з метрычнай кнігі пра тых, хто браў шлюб (ф. 891, воп. 2, спр. 1). Частковыя выпіскі: выпісаныя асобныя запісы, не ўся кніга, сведкі не запісваліся. Калі запісу тут няма, гэта не значыць, што яго няма ў кнізе. Інвентар насельніцтва парафіі 1824 года (арк. 742–751, па-польску): вёскі Ліхасельцы, Глушкі, Бязводнікі, Ашыўкі і двор з мястэчкам Яцвеск — 300 чалавек па дамах, з узростам; католікі лацінскага абраду ў дамах не перапісаныя (адзначаныя паметкай). Індэкс складзены ШІ (Claude).",
+  "en": "Orthodox church in Jacviesk, Vaŭkavysk district, Hrodna governorate; the entries mention Jacviesk, Biazvodniki, Lichasielcy, Juškavičy, Malyja Michalki, Prazniki, Stasiucičy, Hlušak, Zarečany and other villages. Marriages of 1879–1912 from the register of marriages (f. 891, inv. 2, file 1). Partial extracts: individual entries, not the whole book; witnesses were not copied. If an entry is not here, it may still be in the book. Inventory of the parish population of 1824 (ff. 742–751, in Polish): the villages of Lichasielcy, Hlušky, Biazvodniki, Ašyŭki and the manor and town of Jacviesk — 300 people by household, with ages; Latin-rite Catholics living in these houses were not listed (marked with a note). Index made by AI (Claude)."
  },
  "records": {
   "braki": "data/parishes/jacviesk/braki.csv"
@@ -38,6 +38,12 @@
    "years": "1879–1912",
    "records": "браки 28",
    "link": ""
+  },
+  {
+   "code": "(шифр не установлен)",
+   "years": "1824",
+   "records": "прихожане 300 · ИИ-индекс (Claude)",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9G3-12C4?i=194&cat=1118466&lang=ru"
   }
  ],
  "alt": "Ятвеск Яцвеск Jacviesk Jatwiesk Ятвесь Ятвеская церковь Яцвеская царква Свислочь",
@@ -52,6 +58,31 @@
     "en": "metric books, 1879–1912"
    },
    "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+  },
+  {
+   "name": "Jan Kabay",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1824",
+    "be": "спіс парафіян 1824",
+    "en": "list of parishioners, 1824"
+   },
+   "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+  }
+ ],
+ "lists": [
+  {
+   "year": "1824",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/jacviesk/prihozhane-1824.csv",
+   "placesCsv": "data/parishes/jacviesk/mesta-1824.csv",
+   "label": {
+    "ru": "Инвентарь прихожан",
+    "be": "Інвентар парафіян",
+    "en": "Inventory of parishioners"
+   }
   }
  ]
 }

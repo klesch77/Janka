@@ -3916,7 +3916,7 @@
   "lat": 52.9833,
   "lng": 24.054,
   "coverage": 1,
-  "years": "1879–1912",
+  "years": "1824–1912",
   "stats": {
    "b": 0,
    "m": 28,
@@ -3926,7 +3926,16 @@
   "page": true,
   "alt": "Ятвеск Яцвеск Jacviesk Jatwiesk Ятвесь Ятвеская церковь Яцвеская царква Свислочь",
   "selective": true,
-  "vypiski": true
+  "vypiski": true,
+  "lists": [
+   "1824"
+  ],
+  "listStats": {
+   "year": "1824",
+   "people": 300,
+   "hh": 52,
+   "places": 5
+  }
  },
  {
   "id": "astryna",
