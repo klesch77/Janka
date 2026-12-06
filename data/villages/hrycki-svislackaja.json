@@ -171,5 +171,97 @@
   "be": "Свіслацкая воласць, Ваўкавыскі павет",
   "en": "Svislač volost, Vaŭkavysk district"
  },
- "osmId": "242982327"
+ "osmId": "242982327",
+ "history": [
+  {
+   "id": "hrycki-1885-1",
+   "date": "1885–1886",
+   "source": "НИАБ в Гродно, ф. 10, оп. 2, д. 2830, лл. 1–18",
+   "title": {
+    "ru": "Огород солдатки Шостаковой",
+    "be": "Агарод салдаткі Шостаковай",
+    "en": "The plot of the soldier’s wife Szostakowa"
+   },
+   "teaser": {
+    "ru": "В 1885 году солдатка Марьянна из Грицек, вышедшая замуж второй раз, просила закрепить её усадебный участок за тремя дочерьми от первого брака — Стефанией, Казимирой и Юзефой Шостаковыми.",
+    "be": "У 1885 годзе салдатка Мар’яна з Грыцак, якая другі раз выйшла замуж, прасіла замацаваць яе сядзібны ўчастак за трыма дочкамі ад першага шлюбу — Стэфаніяй, Казімірай і Юзэфай Шостаковымі.",
+    "en": "In 1885 Marianna, a soldier’s wife from Hrycki who had remarried, asked for her homestead plot to be secured to her three daughters from her first marriage — Stefania, Kazimiera and Józefa Szostakowa."
+   },
+   "text": {
+    "ru": "16 февраля 1885 года мировой посредник 2-го участка Волковысского уезда переслал в Гродненское губернское по крестьянским делам присутствие прошение солдатки Марьянны Михайловой — по первому браку Шостаковой, по второму Смочек — с приложенной квитанцией (л. 1).\n\nМарьянна жила в деревне Грицки Свислочской волости. В прошении (лл. 2–2 об.) она писала: при деревне Грицки под № 18/19 ей был наделён усадебный участок в 0,44 десятины с ежегодным выкупом по 21 копейке. Когда она вышла замуж второй раз, участок перешёл во владение её дочерей от первого брака — Стефании, Казимиры и Юзефы Осиповых Шостаковых. Окончательный выкуп, 4 рубля 20 копеек, она внесла в Волковысское уездное казначейство 26 января 1885 года (квитанция № 444, л. 3) и просила дать дочерям право владеть участком с правом выкупа.\n\nК делу приложены справки об имущественном состоянии (лл. 4–6, 8–9) и справка от 1 апреля 1885 года (лл. 7–7 об.): «после смерти солдатки Марьянны Шостаковой других детей, кроме Стефании, Казимиры и Юзефы, не осталось» — к тому времени Марьянны уже не было в живых.\n\nНа л. 10 — распоряжение выслать в присутствие подлинную данную на надел солдатским детям Луки, Осипа и Прокопа Крихитарских (?) и Стефании, Казимиры и Юзефы Шостоковских. Дело решилось в журнале Гродненского губернского по крестьянским делам присутствия 19 декабря 1885 года (подлинник выписки — лл. 11–13), исполнено 3 января 1886 года. В конце дела — выписка от нотариуса (лл. 14–16 об.) и расписка дочерей Шостоковых (лл. 17–18).",
+    "be": "16 лютага 1885 года міравы пасрэднік 2-га ўчастка Ваўкавыскага павета пераслаў у Гродзенскую губернскую па сялянскіх справах прысутнасць прашэнне салдаткі Мар’яны Міхайлавай — па першым шлюбе Шостаковай, па другім Смочак — з прыкладзенай квітанцыяй (арк. 1).\n\nМар’яна жыла ў вёсцы Грыцкі Свіслацкай воласці. У прашэнні (арк. 2–2 адв.) яна пісала: пры вёсцы Грыцкі пад № 18/19 ёй быў выдзелены сядзібны ўчастак у 0,44 дзесяціны з штогадовым выкупам па 21 капейцы. Калі яна другі раз выйшла замуж, участак перайшоў ва ўладанне яе дачок ад першага шлюбу — Стэфаніі, Казіміры і Юзэфы Восіпавых Шостаковых. Канчатковы выкуп, 4 рублі 20 капеек, яна ўнесла ў Ваўкавыскае павятовае казначэйства 26 студзеня 1885 года (квітанцыя № 444, арк. 3) і прасіла даць дочкам права ўладаць участкам з правам выкупу.\n\nДа справы дададзены даведкі пра маёмасны стан (арк. 4–6, 8–9) і даведка ад 1 красавіка 1885 года (арк. 7–7 адв.): пасля смерці салдаткі Мар’яны Шостаковай іншых дзяцей, акрамя Стэфаніі, Казіміры і Юзэфы, не засталося — на той час Мар’яны ўжо не было ў жывых.\n\nНа арк. 10 — распараджэнне выслаць у прысутнасць арыгінал дадзенай на надзел салдацкім дзецям Лукі, Восіпа і Пракопа Крыхітарскіх (?) і Стэфаніі, Казіміры і Юзэфы Шастакоўскіх. Справу вырашылі ў журнале Гродзенскай губернскай па сялянскіх справах прысутнасці 19 снежня 1885 года (арыгінал выпіскі — арк. 11–13), выканалі 3 студзеня 1886 года. У канцы справы — выпіска ад натарыуса (арк. 14–16 адв.) і распіска дачок Шостаковых (арк. 17–18).",
+    "en": "On 16 February 1885 the peace mediator of the 2nd district of Vaŭkavysk county forwarded to the Hrodna provincial board for peasant affairs a petition from the soldier’s wife Marianna Michajłowa — Szostakowa by her first marriage, Smoczek by her second — with a receipt attached (f. 1).\n\nMarianna lived in the village of Hrycki, Svislač volost. In her petition (ff. 2–2v) she wrote that a homestead plot of 0.44 desiatins, No. 18/19 at Hrycki, had been allotted to her with an annual redemption payment of 21 kopecks. When she remarried, the plot passed to her daughters from the first marriage — Stefania, Kazimiera and Józefa Osipowa Szostakowa. She paid the final redemption of 4 roubles 20 kopecks into the Vaŭkavysk county treasury on 26 January 1885 (receipt No. 444, f. 3) and asked that her daughters be granted ownership of the plot with the right of redemption.\n\nThe file contains statements of property (ff. 4–6, 8–9) and a certificate of 1 April 1885 (ff. 7–7v) that “after the death of the soldier’s wife Marianna Szostakowa no children remained other than Stefania, Kazimiera and Józefa” — by then Marianna had died.\n\nFolio 10 orders the original title deed for the allotment to be sent to the board for the soldiers’ children Łuka, Osip and Prokop Krychitarski (?) and Stefania, Kazimiera and Józefa Szostakowska. The matter was decided in the journal of the Hrodna provincial board for peasant affairs on 19 December 1885 (original extract, ff. 11–13) and carried out on 3 January 1886. The file ends with a notary’s extract (ff. 14–16v) and a receipt signed by the Szostakowa daughters (ff. 17–18)."
+   }
+  }
+ ],
+ "histSenders": [
+  {
+   "name": "Jan Kabay",
+   "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3",
+   "sex": "m",
+   "sec": "hist"
+  }
+ ],
+ "historyPeople": [
+  {
+   "name": "Марьянна Михайлова (Шостакова, Смочек)",
+   "alt": "Марьянна Шостак Шостакова Шостокова Смочек Smoczek Szostak",
+   "role": {
+    "ru": "солдатка, мать; просила о выкупе участка",
+    "be": "салдатка, маці",
+    "en": "soldier’s wife, mother"
+   },
+   "place": "д. Грицки",
+   "date": "1885",
+   "leaf": "лл. 1–2 об."
+  },
+  {
+   "name": "Стефания Осипова Шостакова",
+   "alt": "Стефания Шостак Шостокова Szostak",
+   "role": {
+    "ru": "дочь",
+    "be": "дачка",
+    "en": "daughter"
+   },
+   "place": "д. Грицки",
+   "date": "1885",
+   "leaf": "лл. 2, 7, 10"
+  },
+  {
+   "name": "Казимира Осипова Шостакова",
+   "alt": "Казимира Шостак Шостокова Szostak",
+   "role": {
+    "ru": "дочь",
+    "be": "дачка",
+    "en": "daughter"
+   },
+   "place": "д. Грицки",
+   "date": "1885",
+   "leaf": "лл. 2, 7, 10"
+  },
+  {
+   "name": "Юзефа Осипова Шостакова",
+   "alt": "Юзефа Шостак Шостокова Szostak",
+   "role": {
+    "ru": "дочь",
+    "be": "дачка",
+    "en": "daughter"
+   },
+   "place": "д. Грицки",
+   "date": "1885",
+   "leaf": "лл. 2, 7, 10"
+  },
+  {
+   "name": "Лука, Осип и Прокоп Крихитарские (?)",
+   "alt": "Крихитарский Крыхітарскі",
+   "role": {
+    "ru": "солдатские дети",
+    "be": "салдацкія дзеці",
+    "en": "soldiers’ children"
+   },
+   "place": "д. Грицки",
+   "date": "1885",
+   "leaf": "л. 10"
+  }
+ ]
 }
