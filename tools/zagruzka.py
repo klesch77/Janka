@@ -300,7 +300,51 @@ def jdump(path, obj):
     open(P(path), 'w', encoding='utf-8').write(json.dumps(obj, ensure_ascii=False, indent=1) + ('\n' if old.endswith('\n') else ''))
 
 
+# ---------- очередь выкладки (06.12.2026) ----------
+# Выпуск (поиск, «Недавно добавлено») собирается несколько минут; за это время другой чат успевал выложить своё,
+# GitHub отклонял выпуск, и всё начиналось заново (бывало 5 попыток подряд впустую). Теперь выкладывают по очереди:
+# замок — ветка vylozhit-lock на GitHub: «занято» (vylozhit-lock …) или «свободно» (vylozhit-free). Взять — push с
+# --force-with-lease на то значение, которое видели (атомарно: из двух успеет один); отпустить — вернуть «свободно».
+# Удалять ветки прокси не даёт, поэтому замок не удаляется, а переписывается. Замок старше 15 минут (чат упал
+# посреди выкладки) — считается свободным. Сайт (Pages) строится только из main — ветка замка на него не влияет.
+LOCK = 'refs/heads/vylozhit-lock'
+
+
+def _lock_commit(msg):
+    tree = git('hash-object', '-t', 'tree', '-w', '/dev/null').stdout.strip()
+    return git('commit-tree', tree, '-m', msg).stdout.strip()
+
+
+def lock_take():
+    import time
+    said = False
+    for _ in range(90):                                                        # до ~30 минут ожидания
+        cur = (git('ls-remote', 'origin', LOCK, ok=True).stdout.split() or [''])[0]
+        free = not cur
+        if cur and git('fetch', '-q', 'origin', LOCK, ok=True).returncode == 0:
+            m, t = (git('log', '-1', f'--format={x}', 'FETCH_HEAD', ok=True).stdout.strip() for x in ('%s', '%ct'))
+            free = m.startswith('vylozhit-free') or (t.isdigit() and time.time() - int(t) > 900)
+            if free and not m.startswith('vylozhit-free'): print('прежний замок выкладки завис (>15 мин) — снимаю')
+        if free:
+            sha = _lock_commit(f'vylozhit-lock {int(time.time())}')
+            if git('push', '-q', f'--force-with-lease={LOCK}:{cur}', 'origin', f'{sha}:{LOCK}', ok=True).returncode == 0: return sha
+        if not said: print('выкладывает другой чат — жду очереди…'); said = True
+        time.sleep(20)
+    sys.exit('очередь выкладки не дошла за 30 минут — повторить vylozhit')
+
+
+def lock_free(sha):
+    if sha: git('push', '-q', f'--force-with-lease={LOCK}:{sha}', 'origin', f'{_lock_commit("vylozhit-free")}:{LOCK}', ok=True)
+
+
 def vylozhit(a):
+    if git('status', '--porcelain').stdout.strip() == '': vylozhit_ishodniki(a.msg, os.environ.get('JANKA_TRAILER', '')); sys.exit('на сайте нечего выкладывать')
+    lk = lock_take()
+    try: vylozhit_v_ocheredi(a)
+    finally: lock_free(lk)
+
+
+def vylozhit_v_ocheredi(a):
     for attempt in range(5):
         if git('status', '--porcelain').stdout.strip() == '': vylozhit_ishodniki(a.msg, os.environ.get('JANKA_TRAILER', '')); sys.exit('на сайте нечего выкладывать')
         if git('rev-list', '--count', 'origin/main..HEAD', ok=True).stdout.strip() not in ('', '0'):
