@@ -67,7 +67,7 @@ for f in sorted(glob.glob(R + 'data/parishes/*.json')):
         rs = rows_of(l.get('csv') or '')
         if not rs: continue
         y = str(l.get('year') or '')
-        lab = l.get('label') if isinstance(l.get('label'), dict) else L3(f'Список прихожан {y}', f'Спіс парафіян {y}', f'Parishioners {y}')
+        lab = {k: f'{v} {y}'.strip() for k, v in l['label'].items()} if isinstance(l.get('label'), dict) else L3(f'Список прихожан {y}', f'Спіс парафіян {y}', f'Parishioners {y}')
         pr, ai = cena(rs, len(rs), [l.get('description'), l.get('note'), l.get('label'), p.get('description')])
         T[f'l:{pid}:{y or i}'] = {'pr': pr, 'ai': ai, 'k': 'l', 't': nm, 's': lab, 'n': len(rs), 'csv': l['csv'], 'sheet': p.get('sheet') if l.get('sheet') and not l.get('local') else '',
                                   'pre': prefix(rs), 'year': y, 'place': 'p:' + pid, 'to': uids(p.get('senders'), 'lists')}

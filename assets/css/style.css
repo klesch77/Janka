@@ -216,6 +216,7 @@ td.nowrap { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .tb-row button.primary, .tb-row .tb-buyall { background: var(--ink); color: var(--paper); }
 .tb-row button:disabled { opacity: .5; cursor: default; }
 .tb-lock { vertical-align: -3px; margin-right: 6px; color: #8a8580; }
+.tb-lock.open { margin-right: 8px; }   /* откинутая скоба выходит вправо — чуть больше места до названия */
 /* под таблицей записей (.dl-mini) — строкой, кнопки как ссылки */
 .dl-mini #dl-links { flex-direction: row; gap: 2px 16px; }
 .dl-mini .tb-row { gap: 0 8px; }

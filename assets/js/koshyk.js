@@ -181,6 +181,9 @@ window.JankaTables = async function (box, ids, bundle) {
   const bIds = bundle ? Object.keys(T).filter((k) => T[k].b === bundle) : [];
   /* навесной замок — таблица закрыта (не куплена и не своя); цена — во всплывающей подсказке (решение автора 05.12.2026) */
   const LOCK = '<svg class="tb-lock" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 10.6V7.4a4.8 4.8 0 0 1 9.6 0v3.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4.6 11.2c0-.7.6-1.2 1.3-1.2h12.2c.7 0 1.3.5 1.3 1.2 0 4.6-2.2 8.2-5.4 10.1a2.3 2.3 0 0 1-4 0c-3.2-1.9-5.4-5.5-5.4-10.1z" fill="currentColor"/><circle cx="12" cy="14.2" r="1.6" fill="var(--paper, #fdfbf5)"/><path d="M11.2 15.2h1.6l.5 3.3h-2.6z" fill="var(--paper, #fdfbf5)"/><circle cx="6.9" cy="12.1" r=".7" fill="var(--paper, #fdfbf5)"/><circle cx="17.1" cy="12.1" r=".7" fill="var(--paper, #fdfbf5)"/></svg>';   /* навесной замок XVIII в.: скоба дугой, корпус «щитом» с заклёпками и фигурной скважиной */
+  /* тот же замок, открытый (06.12.2026): скоба поднята и откинута вправо на правой дужке — таблица платная для других, а вам открыта */
+  const LOCK_OPEN = LOCK.replace('class="tb-lock"', 'class="tb-lock open" overflow="visible"').replace('<path d="M7.2 10.6V7.4a4.8 4.8 0 0 1 9.6 0v3.2"', '<path transform="rotate(40 16.8 10.6)" d="M7.2 8.4V6a4.8 4.8 0 0 1 9.6 0v4.6"');   /* скоба поднята и повёрнута вправо — видно сразу */
+  const tipOpen = (n) => L3(`Вам открыто · для остальных ${n} ${plural(n, 'грош', 'гроша', 'грошей')}`, `Вам адкрыта · для астатніх ${n} ${plural(n, 'грош', 'грошы', 'грошаў')}`, `Open to you · ${n} grosze for others`);
   const tip = (n) => L3(`Закрыто · ${n} ${plural(n, 'грош', 'гроша', 'грошей')}, один раз — потом бесплатно`, `Закрыта · ${n} ${plural(n, 'грош', 'грошы', 'грошаў')}, адзін раз — потым бясплатна`, `Locked · ${n} grosze, once — then free`);
   const row = (i, lab) => `<div class="tb-row" data-t="${esc(i)}" title="${esc(tip(prOf(i)))}"><span class="tb-name">${LOCK}${esc(lab)}</span>
       <button type="button" class="tb-dl primary" data-f="txt">${esc(L3('Для ИИ (.txt)', 'Для ШІ (.txt)', 'For AI (.txt)'))}</button><button type="button" class="tb-dl" data-f="xlsx">Excel</button></div>`;
@@ -193,8 +196,8 @@ window.JankaTables = async function (box, ids, bundle) {
       if (!ctx) ctx = await window.JankaReady; const u = ctx.auth.currentUser; if (!u) return;
       const me = await getMe(u.uid), items = (me && me.items) || [], gk = me && /великий князь/.test(String(me.rank || ''));
       box.querySelectorAll('.tb-row[data-t]').forEach((r) => { const e = T[r.dataset.t];
-        if (gk || (e.to || []).includes(u.uid) || items.includes('t:' + r.dataset.t) || (e.b && items.includes('t:vse:' + e.b))) { r.querySelector('.tb-lock')?.remove(); r.removeAttribute('title'); } });
-      if ((bundle && items.includes('t:vse:' + bundle)) || !box.querySelector('.tb-row[data-t] .tb-lock')) box.querySelector('.tb-all')?.remove();   /* всё уже открыто — «Купить все» не нужно */
+        if (gk || (e.to || []).includes(u.uid) || items.includes('t:' + r.dataset.t) || (e.b && items.includes('t:vse:' + e.b))) { const l = r.querySelector('.tb-lock'); if (l) l.outerHTML = LOCK_OPEN; r.title = tipOpen(prOf(r.dataset.t)); } });
+      if ((bundle && items.includes('t:vse:' + bundle)) || !box.querySelector('.tb-row[data-t] .tb-lock:not(.open)')) box.querySelector('.tb-all')?.remove();   /* всё уже открыто — «Купить все» не нужно */
     } catch (e) {}
   })();
   box.querySelectorAll('.tb-dl').forEach((b) => b.addEventListener('click', async () => {

@@ -5,6 +5,14 @@ import json, os, re, glob, subprocess, datetime, collections
 short = lambda s: (s or '').split(' (')[0].strip()  # без пояснений в скобках
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 J = lambda p: json.load(open(R + p, encoding='utf-8'))
+def list_title(nm, L):
+    """строка списка прихожан в «Недавно добавлено» и у Возного; своё название списка (lists[].label) — вместо «список прихожан» (06.12.2026: Дисна — список литовцев)"""
+    lb, y = L.get('label') or {}, L.get('year', '')
+    low = lambda t: t[:1].lower() + t[1:] if t else t
+    return {'ru': f"{nm['ru']} — {low(lb.get('ru')) or 'список прихожан'} {y}", 'be': f"{nm['be']} — {low(lb.get('be')) or 'спіс парафіян'} {y}",
+            'en': f"{nm['en']} — {low(lb.get('en')) or 'list of parishioners'}, {y}"}
+
+
 def first_date(path):
     try:
         out = subprocess.run(['git', '-C', R, 'log', '--diff-filter=A', '--format=%cI', '--', path], capture_output=True, text=True).stdout.split()
@@ -35,7 +43,7 @@ for p in J('data/places.json'):
         L = (d.get('lists') or [{}])[0]
         try: n = sum(1 for _ in __import__('csv').DictReader(open(R + L['csv'], encoding='utf-8')))   # по CSV списка (04.12.2026: у храмов без listStats в вестях не было числа душ)
         except Exception: n = (p.get('listStats') or {}).get('people', 0)
-        title = {'ru': f"{nm['ru']} — список прихожан {L.get('year', '')}", 'be': f"{nm['be']} — спіс парафіян {L.get('year', '')}", 'en': f"{nm['en']} — list of parishioners, {L.get('year', '')}"}
+        title = list_title(nm, L)
     code = short((d.get('sources') or [{}])[0].get('code', ''))
     cnt = forms(n, *REC)
     items.append({'key': 'p:' + p['id'], 'title': title, 'code': {l: ' · '.join(x for x in [code, cnt[l]] if x) for l in cnt}, 'href': f"prihod.html?p={p['id']}", 'path': f"data/parishes/{p['id']}.json"})
@@ -48,7 +56,7 @@ for p in J('data/places.json'):
             src = next((s for s in d.get('sources') or [] if 'прихож' in str(s.get('records', ''))), {})
             c2 = forms(k, *REC)
             items.append({'key': f"p:{p['id']}#list-{L['year']}",
-                          'title': {'ru': f"{nm['ru']} — список прихожан {L['year']}", 'be': f"{nm['be']} — спіс парафіян {L['year']}", 'en': f"{nm['en']} — list of parishioners, {L['year']}"},
+                          'title': list_title(nm, L),
                           'code': {l: ' · '.join(x for x in [short(src.get('code', '')), c2[l]] if x) for l in c2}, 'href': f"prihod.html?p={p['id']}", 'path': L['csv']})
 # дела о переходе без мест (только приходы, напр. «Ракаў Архіў» 1905, 03.12.2026) — строкой храма, куда переходили: «p:<храм>#conv-<ключ>»
 import csv as _pc

@@ -31,7 +31,12 @@
    "sheet": "Прихожане",
    "places": "Места",
    "csv": "data/parishes/dzisna-kasciol/prihozhane-1909-1915.csv",
-   "placesCsv": "data/parishes/dzisna-kasciol/mesta-1909-1915.csv"
+   "placesCsv": "data/parishes/dzisna-kasciol/mesta-1909-1915.csv",
+   "label": {
+    "ru": "Список литовцев-прихожан",
+    "be": "Спіс літоўцаў-парафіян",
+    "en": "List of Lithuanian parishioners"
+   }
   }
  ],
  "sources": [
