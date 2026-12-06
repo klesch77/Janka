@@ -1287,6 +1287,7 @@ function verifyAsk(d) {
   return { ok: true };
 }
 function verifyAskList() {
+  if (!ss().getSheetByName('Подтверждение почты')) return [];   /* лист появится с первой просьбой */
   return rows('Подтверждение почты').filter((r) => r[1] && !String(r[3] || ''))
     .map((r) => ({ email: String(r[1]), note: String(r[2] || ''), date: r[0] instanceof Date ? Utilities.formatDate(r[0], SITE_TZ, 'yyyy-MM-dd HH:mm') : String(r[0] || '') })).reverse();
 }
