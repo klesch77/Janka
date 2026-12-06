@@ -1,0 +1,51 @@
+{
+ "id": "carnaucycy-kasciol",
+ "name": {
+  "ru": "Чернавчицы",
+  "be": "Чарнаўчыцы",
+  "en": "Čarnaŭčycy"
+ },
+ "church": {
+  "ru": "Костёл Святой Троицы · Брестский уезд",
+  "be": "Касцёл Святой Тройцы · Брэсцкі павет",
+  "en": "Church of the Holy Trinity · Brest district"
+ },
+ "rite": "latin",
+ "panorama": "img/carnaucycy-kasciol-panorama.webp",
+ "description": {
+  "ru": "Костёл Святой Троицы в селе Чернавчицы Брестского уезда Гродненской губернии (ныне Брестский район), построен в конце XVI века на средства Николая Радзивилла Сиротки. После восстания 1863–1864 годов костёл передали православным — здесь была церковь Святителя Николая; католикам храм вернули после Первой мировой войны. Индекс — метрическая книга об умерших за 1882 год, то есть православного прихода того времени: 186 записей (№ 1–186, январь–декабрь), Чернавчицы и деревни прихода. Индекс составлен вручную, записи переданы как в книге.",
+  "be": "Касцёл Святой Тройцы ў сяле Чарнаўчыцы Брэсцкага павета Гродзенскай губерні (цяпер Брэсцкі раён), пабудаваны ў канцы XVI стагоддзя коштам Мікалая Радзівіла Сіроткі. Пасля паўстання 1863–1864 гадоў касцёл перадалі праваслаўным — тут была царква Святога Мікалая; каталікам храм вярнулі пасля Першай сусветнай вайны. Індэкс — метрычная кніга пра памерлых за 1882 год, гэта значыць праваслаўнай парафіі таго часу: 186 запісаў (№ 1–186, студзень–снежань), Чарнаўчыцы і вёскі парафіі. Індэкс складзены ўручную, запісы перададзены як у кнізе.",
+  "en": "The Church of the Holy Trinity in the village of Čarnaŭčycy, Brest district, Grodno governorate (now Brest raion), built in the late 16th century at the expense of Mikołaj Radziwiłł 'the Orphan'. After the uprising of 1863–1864 the church was handed over to the Orthodox as the church of St Nicholas; it was returned to Catholics after the First World War. The index covers the register of deaths for 1882, i.e. of the Orthodox parish of that time: 186 entries (nos. 1–186, January–December), Čarnaŭčycy and the villages of the parish. The index was made by hand; entries keep the wording of the book."
+ },
+ "chartNote": {
+  "ru": "умершие православной церкви Святителя Николая (бывший и нынешний костёл) за 1882 год",
+  "be": "памерлыя праваслаўнай царквы Святога Мікалая (былы і цяперашні касцёл) за 1882 год",
+  "en": "deaths of the Orthodox church of St Nicholas (former and present Catholic church), 1882"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "(шифр не установлен)",
+   "years": "1882",
+   "records": "умершие Свято-Николаевской (православной) церкви: 186",
+   "link": ""
+  }
+ ],
+ "alt": "Чернавчицы Чарнаўчыцы Čarnaŭčycy Czarnawczyce Chernavchitsy костёл касцёл kościół Святой Троицы Тройцы Trójcy Świętej церковь Святителя Николая Свято-Николаевская православная умершие 1882 Брестский",
+ "records": {
+  "pogrebenija": "data/parishes/carnaucycy-kasciol/pogrebenija.csv"
+ },
+ "senders": [
+  {
+   "name": "Макарий",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "умершие 1882 (православный период)",
+    "be": "памерлыя 1882 (праваслаўны перыяд)",
+    "en": "deaths, 1882 (Orthodox period)"
+   },
+   "uid": "gkWuzVmKqGUYsnp3KeWV0FIUuYo1"
+  }
+ ]
+}

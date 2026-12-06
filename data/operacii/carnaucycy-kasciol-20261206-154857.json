@@ -1,0 +1,19 @@
+{
+ "key": "carnaucycy-kasciol-20261206-154857",
+ "doc": "carnaucycy-kasciol",
+ "credit": [
+  {
+   "uid": "gkWuzVmKqGUYsnp3KeWV0FIUuYo1",
+   "coins": 62,
+   "why": "метрические книги 1882 (вручную): 186 уникальных строк, 1 за 3",
+   "place": "p:carnaucycy-kasciol",
+   "rows": 186
+  }
+ ],
+ "appoint": [
+  {
+   "land": "p:carnaucycy-kasciol",
+   "uid": "gkWuzVmKqGUYsnp3KeWV0FIUuYo1"
+  }
+ ]
+}

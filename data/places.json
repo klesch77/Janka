@@ -4110,5 +4110,29 @@
   "alt": "Свислочь Свіслач Svislač Swisłocz Свислочский костёл Свіслацкі касцёл",
   "selective": true,
   "vypiski": true
+ },
+ {
+  "id": "carnaucycy-kasciol",
+  "name": {
+   "ru": "Чернавчицы",
+   "be": "Чарнаўчыцы",
+   "en": "Čarnaŭčycy"
+  },
+  "church": {
+   "ru": "Костёл Святой Троицы",
+   "be": "Касцёл Святой Тройцы",
+   "en": "Church of the Holy Trinity"
+  },
+  "rite": "latin",
+  "lat": 52.2117,
+  "lng": 23.7471,
+  "coverage": 1,
+  "years": "1882",
+  "stats": {
+   "d": 186
+  },
+  "icon": "img/carnaucycy-kasciol-icon.webp",
+  "page": true,
+  "alt": "Чернавчицы Чарнаўчыцы Čarnaŭčycy Czarnawczyce Chernavchitsy костёл касцёл kościół Святой Троицы Тройцы Trójcy Świętej церковь Святителя Николая Свято-Николаевская православная умершие 1882 Брестский"
  }
 ]
