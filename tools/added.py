@@ -111,6 +111,8 @@ for f in sorted(glob.glob(R + 'data/villages/*.json')):
                       'href': f"derevnja.html?v={j['id']}#hist-{h['id']}", 'path': f"data/villages/{j['id']}.json"})
 # документы мест: группа = одинаковое название документа (папка data/docs/<ключ>)
 V = {v['id']: v for v in J('data/villages.json')}
+try: DOCS = {x['id'] for x in J('data/dokumenty.json')}   # страницы документов (tools/dokumenty.py)
+except Exception: DOCS = set()
 G = collections.OrderedDict()
 for f in sorted(glob.glob(R + 'data/villages/*.json')):
     j = json.load(open(f, encoding='utf-8'))
@@ -118,7 +120,7 @@ for f in sorted(glob.glob(R + 'data/villages/*.json')):
         folder = d['csv']['zhiteli'].split('/')[2]
         g = folder if folder in ('ani', 'per') else d['title']['ru']
         e = G.setdefault(g, {'folders': set(), 'title': d['title'], 'years': set(), 'places': {}, 'n': 0, 'code': (d.get('sources') or [{}])[0].get('code', '')})
-        e['folders'].add(folder); e['years'].add(str(d['year']))
+        e['folders'].add(folder); e['years'].add(str(d['year'])); e.setdefault('keys', set()).add(d['key'])
         rv = next((r for r in V.get(j['id'], {}).get('revisions', []) if r.get('key') == d['key'] or (r.get('key', '').startswith(d['key']) and str(r.get('year')) == str(d['year']))), None)
         k = rv.get('n', 0) if rv and not rv.get('dup') else 0
         if not rv and d.get('sheet'):   # документ из своей Google-таблицы без строки в revisions (02.12.2026): считаем по запасной копии CSV
@@ -145,6 +147,9 @@ for g, e in G.items():
     else:
         t = e['title']; title = {l: f'{short(t[l])}, {yr}' for l in t}
         href = 'derevnja.html?v=' + max(e['places'], key=e['places'].get); code = {l: short(e['code']) for l in t}
+        # весть о документе целиком — ссылка на страницу документа, если она есть (решение автора 06.12.2026), а не на одну его деревню
+        dk = [k for k in sorted(e.get('keys', ())) if k in DOCS]
+        if len(dk) == 1: href = 'dokument.html?d=' + dk[0]
     pl, rc = forms(len(e['places']), *PL), forms(e['n'], *REC)
     dc = forms(e['docs'], ('документ', 'документа', 'документов'), ('дакумент', 'дакументы', 'дакументаў'), ('document', 'documents')) if e.get('docs') else {}
     items.append({'key': 'd:' + g, 'title': title, 'code': {l: ' · '.join(x for x in [code[l], dc.get(l), pl[l], rc[l]] if x) for l in pl}, 'href': href,
