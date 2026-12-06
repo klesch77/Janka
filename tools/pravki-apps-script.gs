@@ -412,7 +412,16 @@ function rating() {
     edits: best((uid) => ed[uid] || 0),
     rows: best((uid) => Object.keys(uniq[uid] || {}).length),
     fresh: best((uid) => vn[uid] || 0),
-    rich: best((uid) => { try { return wallet(uid).balance; } catch (e) { return 0; } }),
+    /* богатство — сводка раз в час (решение автора 06.12.2026): пересчёт кошельков дорогой, а сброс кэша рейтинга после каждой записи
+       заставлял пересчитывать их каждый раз (до минуты, сервер на это время вставал). Кошелёк — только у тех, у кого есть хоть что-то:
+       операции, правки, места, воспоминания или владения; у остальных баланс 0. Остальные пункты рейтинга дешёвые — как раньше. */
+    rich: (() => { const h = c.get('rich1'); if (h) return JSON.parse(h);
+      const act = {}; rows('Операции').forEach((o) => { act[String(o[1])] = 1; }); editGroups().forEach((g) => { act[g.uid] = 1; });
+      Object.keys(placeStats()).forEach((u) => { act[u] = 1; }); events().forEach((e) => { if (e.a) act[e.a] = 1; });
+      Object.keys(people).forEach((u) => { if (people[u].lands.length) act[u] = 1; });
+      const v = best((uid) => { if (!act[uid]) return 0; try { return wallet(uid).balance; } catch (e) { return 0; } });
+      try { c.put('rich1', JSON.stringify(v), 3600); } catch (e) {}
+      return v; })(),
     lands: best((uid) => people[uid].lands.filter((x) => x[0] === 'v' || x[0] === 'o').length) };   // больше всего дедичных владений (деревень)
   try { c.put('rating1', JSON.stringify(res), 1800); } catch (e) {}
   return res;
@@ -423,7 +432,7 @@ function noRating(d, u) {
   if (i < 1) return { ok: false, err: 'nouser' };
   if (String(sh.getRange(1, 9).getValue()) !== 'Без рейтинга') sh.getRange(1, 9).setValue('Без рейтинга');
   sh.getRange(i + 1, 9).setValue(d.hide ? 'да' : '');
-  CacheService.getScriptCache().remove('rating1');
+  ['rating1', 'rich1'].forEach((k) => CacheService.getScriptCache().remove(k));   /* убрал себя из рейтинга — и из «богатства» сразу */
   MEMO = {};
   return me(u);
 }

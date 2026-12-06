@@ -607,7 +607,15 @@ class Z:
                     if x > v: v, top = x, uid
                 return dict({'uid': top}, **people[top]) if top else None
 
+            # богатство: кошелёк считается только у тех, у кого есть хоть что-то (06.12.2026: раньше — у всех ~7 тыс.,
+            # рейтинг считался до минуты). Без операций, владений, правок и воспоминаний баланс 0 — такие первыми не будут.
+            act = set()
+            act |= {u for u in people if self.by_uid('Операции')(u) or self.by_uid('Доступ')(u) or people[u]['lands']}
+            act |= {u for u in (self.ed_stats() or {}) if u in people}
+            act |= {e['a'] for e in self.events() if e.get('a') in people}
+
             def rich(uid):
+                if uid not in act: return 0
                 try: return self.wallet(uid)['balance']
                 except Exception: return 0
             return {'ok': True, 'edits': best(lambda u: ed.get(u, 0)), 'rows': best(lambda u: len(uniq.get(u, {}))),
