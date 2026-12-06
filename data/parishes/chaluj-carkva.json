@@ -1,0 +1,56 @@
+{
+ "id": "chaluj-carkva",
+ "name": {
+  "ru": "Холуй",
+  "be": "Халуй",
+  "en": "Chaluj"
+ },
+ "church": {
+  "ru": "Холуйская церковь · Игуменский уезд",
+  "be": "Халуйская царква · Ігуменскі павет",
+  "en": "Church of Chaluj · Ihumień district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Рождество-Богородичная церковь в Холуе (ныне Липень) Игуменского уезда, Погорельская волость; в записях — Холуй, Бозок, Вязовница, Новосёлки, Химное, Орча, Гравы и другие деревни. Браки 1895–1908 годов из метрической книги церквей Игуменского уезда (НИАБ, ф. 136, оп. 52, д. 159), с возрастом, сословием и поручителями. Частичные выписки: выписаны отдельные записи, не вся книга. Если записи здесь нет, это не значит, что её нет в книге.",
+  "be": "Раства-Багародзіцкая царква ў Халуі (цяпер Ліпень) Ігуменскага павета, Пагарэльская воласць; у запісах — Халуй, Бозак, Вязаўніца, Навасёлкі, Хімное, Орча, Гравы і іншыя вёскі. Шлюбы 1895–1908 гадоў з метрычнай кнігі цэркваў Ігуменскага павета (НГАБ, ф. 136, воп. 52, спр. 159), з узростам, саслоўем і паручыцелямі. Частковыя выпіскі: выпісаныя асобныя запісы, не ўся кніга. Калі запісу тут няма, гэта не значыць, што яго няма ў кнізе.",
+  "en": "Church of the Nativity of the Theotokos in Chaluj (now Lipień), Ihumień district, Paharelskaja volost; the entries mention Chaluj, Bozak, Viazaŭnica, Navasiolki, Chimnoje, Orča, Hravy and other villages. Marriages of 1895–1908 from the register of the churches of Ihumień district (NHAB, f. 136, inv. 52, file 159), with ages, estate and sponsors. Partial extracts: individual entries, not the whole book. If an entry is not here, it may still be in the book."
+ },
+ "records": {
+  "braki": "data/parishes/chaluj-carkva/braki.csv"
+ },
+ "downloads": [
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/chaluj-carkva/braki.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "частичные выписки",
+  "be": "частковыя выпіскі",
+  "en": "partial extracts"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 52, д. 159",
+   "years": "1895–1908",
+   "records": "браки 33",
+   "link": ""
+  }
+ ],
+ "alt": "Холуй Халуй Chaluj Chołuj Холуя Холуи Липень Ліпень Lipień Холуйская церковь Халуйская царква Рождество-Богородичная церковь Погорельская волость Игуменский уезд Бозок Бозка Бозки Вязовница Химное Орча Новоселки Гравы Вязычин Малые Каменичи Якшицы Шадура Климко Цесленок Мычко Коженец Рудько Купрейчик Дивак Жук Кошлач",
+ "senders": [
+  {
+   "name": "Jan Kabay",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "частичные выписки из метрических книг 1895–1908",
+    "be": "частковыя выпіскі з метрычных кніг 1895–1908",
+    "en": "partial register extracts, 1895–1908"
+   },
+   "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+  }
+ ]
+}
