@@ -1,0 +1,19 @@
+{
+ "key": "niasiata-carkva-20261206-160332",
+ "doc": "niasiata-carkva",
+ "credit": [
+  {
+   "uid": "CcO2ohLCMoNlwYKQ8mIfDNkrSQ53",
+   "coins": 47,
+   "why": "метрические книги 1799–1809 (ИИ: Claude Opus): 476 уникальных строк, 1 за 10",
+   "place": "p:niasiata-carkva",
+   "rows": 476
+  }
+ ],
+ "appoint": [
+  {
+   "land": "p:niasiata-carkva",
+   "uid": "CcO2ohLCMoNlwYKQ8mIfDNkrSQ53"
+  }
+ ]
+}

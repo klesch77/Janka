@@ -1,0 +1,73 @@
+{
+ "id": "niasiata-carkva",
+ "name": {
+  "ru": "Несята",
+  "be": "Нясята",
+  "en": "Niasiata"
+ },
+ "church": {
+  "ru": "Несятская церковь · Бобруйский уезд",
+  "be": "Нясяцкая царква · Бабруйскі павет",
+  "en": "Niasiata church · Babrujsk district"
+ },
+ "rite": "east",
+ "panorama": "img/niasiata-carkva-panorama.webp",
+ "description": {
+  "ru": "Униатская приходская церковь Преображения Господня в селе Несята (Niesieta) Бобруйского повета (Бацевичская волость; ныне Кировский район). В индексе — копии метрических книг 1799–1809 годов (НИАБ, ф. 136, оп. 13, д. 710): крещения, браки и погребения, записи на польском языке; 1801 года в деле нет, браки и погребения — только за 1799–1800 и 1807–1808 годы, копия браков 1808 года обрывается. Индекс составлен ИИ (Claude Opus), у каждой записи — ссылка на кадр FamilySearch («Лист»), записи переданы в написании книги, «(?)» — неуверенное чтение.",
+  "be": "Уніяцкая парафіяльная царква Праабражэння Гасподняга ў сяле Нясята (Niesieta) Бабруйскага павета (Бацэвіцкая воласць; цяпер Кіраўскі раён). У індэксе — копіі метрычных кніг 1799–1809 гадоў (НГАБ, ф. 136, воп. 13, спр. 710): хрышчэнні, шлюбы і пахаванні, запісы на польскай мове; 1801 года ў справе няма, шлюбы і пахаванні — толькі за 1799–1800 і 1807–1808 гады, копія шлюбаў 1808 года абрываецца. Індэкс складзены ШІ (Claude Opus), у кожнага запісу — спасылка на кадр FamilySearch («Ліст»), запісы перададзены ў напісанні кнігі, «(?)» — няўпэўненае чытанне.",
+  "en": "Uniate parish church of the Transfiguration in the village of Niasiata (Niesieta), Babrujsk district (Bacevičy volost; now Kiraŭsk district). The index covers copies of the metric books of 1799–1809 (NIAB, f. 136, inv. 13, file 710): baptisms, marriages and burials, recorded in Polish; 1801 is missing from the file, marriages and burials survive only for 1799–1800 and 1807–1808, and the copy of the 1808 marriages breaks off. The index was made by AI (Claude Opus), each record links to its FamilySearch image (“Sheet”); records keep the spelling of the book, “(?)” marks an uncertain reading."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/niasiata-carkva/kreshchenija.csv",
+  "braki": "data/parishes/niasiata-carkva/braki.csv",
+  "pogrebenija": "data/parishes/niasiata-carkva/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/niasiata-carkva/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/niasiata-carkva/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/niasiata-carkva/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "1801 года в деле нет; браки и погребения — 1799–1800, 1807–1808",
+  "be": "1801 года ў справе няма; шлюбы і пахаванні — 1799–1800, 1807–1808",
+  "en": "1801 is missing; marriages and burials — 1799–1800, 1807–1808"
+ },
+ "finds": [],
+ "alt": "Несята Нясята Niasiata Niesieta Несецкая Несятская униатская церковь царква Преображения Бацевичская волость Бобруйский уезд Кировский район",
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 710",
+   "years": "1799–1809",
+   "records": "крещения 319, браки 34, погребения 123 · ИИ-индекс (Claude Opus)",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 710",
+   "years": "1799–1809",
+   "records": "крещения 319, браки 34, погребения 123 · ИИ-индекс (Claude Opus)",
+   "link": ""
+  }
+ ],
+ "senders": [
+  {
+   "name": "Orgish",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1799–1809",
+    "be": "метрычныя кнігі 1799–1809",
+    "en": "metric books, 1799–1809"
+   },
+   "uid": "CcO2ohLCMoNlwYKQ8mIfDNkrSQ53"
+  }
+ ]
+}

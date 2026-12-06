@@ -4185,5 +4185,31 @@
   "page": true,
   "alt": "Смиловичи Смілавічы Smiłowicze Smiłavičy Smilovichi Смиловичский костёл касцёл kościół Игуменский уезд",
   "selective": true
+ },
+ {
+  "id": "niasiata-carkva",
+  "name": {
+   "ru": "Несята",
+   "be": "Нясята",
+   "en": "Niasiata"
+  },
+  "church": {
+   "ru": "Несятская церковь · Бобруйский уезд",
+   "be": "Нясяцкая царква · Бабруйскі павет",
+   "en": "Niasiata church · Babrujsk district"
+  },
+  "rite": "east",
+  "lat": 53.4803,
+  "lng": 29.2231,
+  "coverage": 1,
+  "years": "1799–1809",
+  "stats": {
+   "b": 319,
+   "m": 34,
+   "d": 123
+  },
+  "icon": "img/niasiata-carkva-icon.webp",
+  "page": true,
+  "alt": "Несята Нясята Niasiata Niesieta Несецкая Несятская униатская церковь царква Преображения Бацевичская волость Бобруйский уезд Кировский район"
  }
 ]
