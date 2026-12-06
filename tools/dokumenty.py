@@ -122,7 +122,13 @@ for i, meta in docs.items():
         leaves.append({'delo': delo, 'unit': unit, 'total': tot, 'from': lo, 'to': hi, 'have': ranges(have), 'gaps': gaps, 'nHave': len(have), 'nGap': sum(b - a + 1 for a, b in gaps)})
     # владельцы документа — кто прислал индекс (uid аккаунта): правят его источники и записи сразу (решение автора 02.12.2026)
     owners = sorted({x['uid'] for vid, d in members[i] for x in (d.get('senders') or []) if x.get('uid')})
-    meta.update({'id': i, 'n': len(R), 'places': places, 'unplaced': unplaced, 'leaves': leaves, 'owners': owners})
+    # кто прислал — подпись «Индекс прислал …» на странице документа (06.12.2026, решение Артёма: как у документа на странице места)
+    snd, seen = [], set()
+    for vid, d in members[i]:
+        for x in d.get('senders') or []:
+            k = x.get('uid') or x.get('name')
+            if k and k not in seen: seen.add(k); snd.append({kk: x[kk] for kk in ('name', 'uid', 'sex', 'what', 'sec') if x.get(kk)})
+    meta.update({'id': i, 'n': len(R), 'places': places, 'unplaced': unplaced, 'leaves': leaves, 'owners': owners, 'senders': snd})
     json.dump(meta, open(os.path.join(OUT, i + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     index.append({'id': i, 'type': meta['type'], 'title': meta.get('title'), 'year': meta.get('year'), 'n': len(R), 'places': len(places),
                   'gaps': sum(l['nGap'] for l in leaves if l['total'])})

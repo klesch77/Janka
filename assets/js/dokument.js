@@ -84,7 +84,9 @@
       };
     };
   })();
-  if (d.description) { $('ddesc').hidden = false; $('ddesc').innerHTML = `<p>${esc(pick(d.description))}</p>`; }
+  /* кто прислал — над описанием, как на странице места (06.12.2026) */
+  const snd = typeof senderLine === 'function' ? senderLine((d.senders || []).map((x) => ({ ...x, what: null }))).replace('class="votchina sender"', 'class="votchina sender sender-doc"') : '';
+  if (d.description || snd) { $('ddesc').hidden = false; $('ddesc').innerHTML = snd + (d.description ? `<p>${esc(pick(d.description))}</p>` : ''); }
 
   /* ---------- листы ---------- */
   const unitW = (u, n) => (u === 'кадр' ? (n === 1 ? L3('кадр', 'кадр', 'frame') : L3('кадры', 'кадры', 'frames')) : L3('лл.', 'арк.', 'ff.'));
