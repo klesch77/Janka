@@ -13,9 +13,9 @@
  "rite": "latin",
  "panorama": "img/smilavicy-kasciol-panorama.webp",
  "description": {
-  "ru": "Римско-католический костёл в местечке Смиловичи Игуменского уезда Минской губернии; среди мест жениха и невесты — Смиловичи, Старино, Корзуны, Дукорщина, Журавковичи, Заполье, Смоленка, Верхлес, Снежки, Убель и другие. Индекс выборочный: выписки из метрических книг о браках 1827–1858 годов. Индекс составлен вручную, записи переданы в написании источника.",
-  "be": "Рымска-каталіцкі касцёл у мястэчку Смілавічы Ігуменскага павета Мінскай губерні; сярод месцаў жаніха і нявесты — Смілавічы, Старына, Карзуны, Дукоршчына, Жураўковічы, Заполле, Смаленка, Верхлес, Снежкі, Убель і іншыя. Індэкс выбарачны: выпіскі з метрычных кніг аб шлюбах 1827–1858 гадоў. Індэкс складзены ўручную, запісы перададзены ў напісанні крыніцы.",
-  "en": "Roman Catholic church in the town of Smiłavičy, Ihumen district, Minsk province; grooms and brides came from Smiłavičy, Staryna, Karzuny, Dukorščyna, Žuraŭkovičy, Zapollie and other villages. Selective index: extracts from marriage registers, 1827–1858. Indexed manually; records are given as spelled in the source."
+  "ru": "Римско-католический костёл в местечке Смиловичи Игуменского уезда Минской губернии; среди мест жениха и невесты — Смиловичи, Старино, Корзуны, Дукорщина, Журавковичи, Заполье, Смоленка, Верхлес, Снежки, Убель и другие. Список прихожан костёла, переведённых в православие в 1866 году (1079 человек, 22 деревни; НИАБ, ф. 136, оп. 4, д. 33), — полностью. Индекс выборочный: выписки из метрических книг о браках 1827–1858 годов. Индекс составлен вручную, записи переданы в написании источника.",
+  "be": "Рымска-каталіцкі касцёл у мястэчку Смілавічы Ігуменскага павета Мінскай губерні; сярод месцаў жаніха і нявесты — Смілавічы, Старына, Карзуны, Дукоршчына, Жураўковічы, Заполле, Смаленка, Верхлес, Снежкі, Убель і іншыя. Спіс парафіян касцёла, пераведзеных у праваслаўе ў 1866 годзе (1079 чалавек, 22 вёскі; НИАБ, ф. 136, оп. 4, д. 33), — цалкам. Індэкс выбарачны: выпіскі з метрычных кніг аб шлюбах 1827–1858 гадоў. Індэкс складзены ўручную, запісы перададзены ў напісанні крыніцы.",
+  "en": "Roman Catholic church in the town of Smiłavičy, Ihumen district, Minsk province; grooms and brides came from Smiłavičy, Staryna, Karzuny, Dukorščyna, Žuraŭkovičy, Zapollie and other villages. The list of parishioners transferred to Orthodoxy in 1866 (1,079 people, 22 villages; NIAB, f. 136, op. 4, d. 33) is complete. Selective index: extracts from marriage registers, 1827–1858. Indexed manually; records are given as spelled in the source."
  },
  "records": {
   "braki": "data/parishes/smilavicy-kasciol/braki.csv"
@@ -27,6 +27,12 @@
    "code": "НИАБ, ф. 1234, оп. 1, д. 3",
    "years": "1827–1858",
    "records": "браки 182",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 4, д. 33",
+   "years": "1866",
+   "records": "прихожане 1079",
    "link": ""
   }
  ],
@@ -53,11 +59,47 @@
     "en": "metric books, 1827–1858"
    },
    "uid": "JoixMuY2YmaSOXLx38cTQFMrUq63"
+  },
+  {
+   "name": "Ирина",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1866",
+    "be": "спіс парафіян 1866",
+    "en": "list of parishioners, 1866"
+   },
+   "uid": "Qq1TUy9QUBd9dQ3bhSBnqgImdw42"
+  },
+  {
+   "name": "Игорь",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1866",
+    "be": "спіс парафіян 1866",
+    "en": "list of parishioners, 1866"
+   },
+   "uid": "JoixMuY2YmaSOXLx38cTQFMrUq63"
   }
  ],
  "chartNote": {
-  "ru": "выписки из метрик о браках 1827–1858 (выборочный индекс)",
-  "be": "выпіскі з метрык аб шлюбах 1827–1858 (выбарачны індэкс)",
-  "en": "extracts from marriage registers, 1827–1858 (selective index)"
- }
+  "ru": "выписки из метрик о браках 1827–1858 (выборочный индекс); список прихожан, переведённых в православие, 1866",
+  "be": "выпіскі з метрык аб шлюбах 1827–1858 (выбарачны індэкс); спіс парафіян, пераведзеных у праваслаўе, 1866",
+  "en": "extracts from marriage registers, 1827–1858 (selective index); parishioners transferred to Orthodoxy, 1866"
+ },
+ "lists": [
+  {
+   "year": "1866",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/smilavicy-kasciol/prihozhane-1866.csv",
+   "placesCsv": "data/parishes/smilavicy-kasciol/mesta-1866.csv",
+   "label": {
+    "ru": "Прихожане, переведённые в православие, 1866",
+    "be": "Парафіяне, пераведзеныя ў праваслаўе, 1866",
+    "en": "Parishioners transferred to Orthodoxy, 1866"
+   }
+  }
+ ]
 }
