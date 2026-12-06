@@ -1,0 +1,68 @@
+{
+ "id": "svislac-carkva",
+ "name": {
+  "ru": "Свислочь",
+  "be": "Свіслач",
+  "en": "Svislač"
+ },
+ "church": {
+  "ru": "Свислочская церковь · Волковысский уезд",
+  "be": "Свіслацкая царква · Ваўкавыскі павет",
+  "en": "Svislač church · Vaŭkavysk district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Униатская (греко-католическая) церковь в местечке Свислочь Волковысского уезда Гродненской губернии. Инвентарь населения прихода 1824 года (LVIA, ф. 634, оп. 1, д. 19, лл. 752–767, по-польски): местечко Свислочь и 16 деревень — Рошки (Рожки), Раневичи, Грицки, Жанки (Занки), Огородники, Ганчары (Гончары), Павыё, Празники, Юшкевичи, Лошевичи, Ясколды, Дворчаны, Ковали, Михалки, Рудавка, Дудичи; по домам, с владельцем каждой деревни в заголовке и возрастом (графы причащающихся и детей). Католики латинского обряда в домах часто отмечены без имени («Żona Rzymianka») — такие пометки показаны у имени. Индекс составлен ИИ (Claude) без сверки со снимками; «(?)» — неуверенное чтение.",
+  "be": "Уніяцкая (грэка-каталіцкая) царква ў мястэчку Свіслач Ваўкавыскага павета Гродзенскай губерні. Інвентар насельніцтва парафіі 1824 года (LVIA, ф. 634, воп. 1, спр. 19, арк. 752–767, па-польску): мястэчка Свіслач і 16 вёсак — Рожкі, Раневічы, Грыцкі, Занкі, Агароднікі, Ганчары, Павыё, Празнікі, Юшкевічы, Лашэвічы, Яскалды, Дворчаны, Кавалі, Міхалкі, Рудаўка, Дудзічы; па дамах, з уладальнікам кожнай вёскі ў загалоўку і ўзростам. Католікі лацінскага абраду ў дамах часта адзначаныя без імя («Żona Rzymianka») — такія паметкі паказаныя каля імя. Індэкс складзены ШІ (Claude) без звяркі са здымкамі; «(?)» — няпэўнае прачытанне.",
+  "en": "Uniate (Greek Catholic) church in the town of Svislač, Vaŭkavysk district, Hrodna governorate. Inventory of the parish population of 1824 (LVIA, f. 634, inv. 1, file 19, ff. 752–767, in Polish): the town of Svislač and 16 villages — Rožki, Ranievičy, Hrycki, Zanki, Aharodniki, Hančary, Pavyjo, Prazniki, Juškievičy, Lašavičy, Jaskaldy, Dvorčany, Kavali, Michalki, Rudaŭka, Dudzičy; by household, with each village’s owner in the heading and ages. Latin-rite Catholics in these houses are often marked without a name (“Żona Rzymianka”); such notes are shown at the name. Index made by AI (Claude) without checking against the scans; “(?)” marks an uncertain reading."
+ },
+ "chartNote": {
+  "ru": "инвентарь прихожан 1824 года",
+  "be": "інвентар парафіян 1824 года",
+  "en": "inventory of parishioners, 1824"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "CSV · 1824",
+   "href": "data/parishes/svislac-carkva/prihozhane-1824.csv",
+   "primary": true
+  }
+ ],
+ "sources": [
+  {
+   "code": "LVIA, ф. 634, оп. 1, д. 19",
+   "years": "1824",
+   "records": "прихожане 1314 · ИИ-индекс (Claude)",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9G3-1KK7?i=205&cat=1118466&lang=ru"
+  }
+ ],
+ "alt": "Свислочь Свіслач Svislač Swisłocz Свислочская церковь Свіслацкая царква инвентарь прихожане 1824 Волковысский уезд Рожки Раневичи Грицки Занки Огородники Гончары Праздники Юшкевичи Лашевичи Ясколды Дворчаны Ковали Михалки Рудавка Дудичи Roszki Raniewicze Hrycki Żanki Ogrodniki Hańczary Pawyjo Prazniki Juszkiewicze Łoszewicze Jaskołdy Dworczany Kowale Michałki Rudawka Dudzicze",
+ "lists": [
+  {
+   "year": "1824",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/svislac-carkva/prihozhane-1824.csv",
+   "placesCsv": "data/parishes/svislac-carkva/mesta-1824.csv",
+   "label": {
+    "ru": "Инвентарь прихожан",
+    "be": "Інвентар парафіян",
+    "en": "Inventory of parishioners"
+   }
+  }
+ ],
+ "senders": [
+  {
+   "name": "Jan Kabay",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1824",
+    "be": "спіс парафіян 1824",
+    "en": "list of parishioners, 1824"
+   },
+   "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+  }
+ ]
+}

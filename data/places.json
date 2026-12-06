@@ -3964,5 +3964,36 @@
   "alt": "Острино Астрына Astryna Ostryna Остринская церковь Астрынская царква",
   "selective": true,
   "vypiski": true
+ },
+ {
+  "id": "svislac-carkva",
+  "name": {
+   "ru": "Свислочь",
+   "be": "Свіслач",
+   "en": "Svislač"
+  },
+  "church": {
+   "ru": "Свислочская церковь",
+   "be": "Свіслацкая царква",
+   "en": "Svislač church"
+  },
+  "rite": "east",
+  "lat": 53.0365,
+  "lng": 24.0942,
+  "coverage": 1,
+  "years": "1824",
+  "stats": null,
+  "icon": null,
+  "page": true,
+  "alt": "Свислочь Свіслач Svislač Swisłocz Свислочская церковь Свіслацкая царква инвентарь прихожане 1824 Волковысский уезд Рожки Раневичи Грицки Занки Огородники Гончары Праздники Юшкевичи Лашевичи Ясколды Дворчаны Ковали Михалки Рудавка Дудичи Roszki Raniewicze Hrycki Żanki Ogrodniki Hańczary Pawyjo Prazniki Juszkiewicze Łoszewicze Jaskołdy Dworczany Kowale Michałki Rudawka Dudzicze",
+  "lists": [
+   "1824"
+  ],
+  "listStats": {
+   "year": "1824",
+   "people": 1314,
+   "hh": 251,
+   "places": 18
+  }
  }
 ]

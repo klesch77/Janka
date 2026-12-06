@@ -1,0 +1,14 @@
+{
+ "key": "svislac-carkva-20261206-144411",
+ "doc": "svislac-carkva",
+ "credit": [
+  {
+   "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3",
+   "coins": 131,
+   "why": "список прихожан 1824 (ИИ: Claude): 1314 уникальных строк, 1 за 10",
+   "place": "p:svislac-carkva",
+   "rows": 1314
+  }
+ ],
+ "appoint": []
+}
