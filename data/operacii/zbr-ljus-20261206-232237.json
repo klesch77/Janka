@@ -1,0 +1,21 @@
+{
+ "key": "zbr-ljus-20261206-232237",
+ "doc": "zbr-ljus",
+ "credit": [
+  {
+   "uid": "Uaqq0sAR7La3WCUs5566P0JxbH13",
+   "coins": 1,
+   "why": "люстрация имения Збироги: дописано 28 строк без места (ИИ: Gemini Neon, индексировал Артём за отправителя); всего 168 уникальных строк, 1 за 20 → 8 (было 7)",
+   "place": "v:charytony-zbirohauskaja",
+   "rows": 28
+  },
+  {
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2",
+   "coins": 1,
+   "why": "люстрация имения Збироги: дописано 28 строк (ИИ: Gemini Neon), 1 за 20 — половина ставки ИИ в казну",
+   "place": "v:charytony-zbirohauskaja",
+   "rows": 0
+  }
+ ],
+ "appoint": []
+}

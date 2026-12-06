@@ -74,4 +74,27 @@ def posle():
                 json.dump(j, open(d, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     json.dump(V, open(vp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
-{'vhod': vhod, 'posle': posle}[sys.argv[1]]()
+
+
+def bez_mesta():
+    """28 строк, где селение на листе не указано (л. 41 — семьи 24–27; л. 35 — конец семьи с л. 34): решение Артёма 06.12.2026 —
+    «деревня не определена», только на странице документа, ни к какой деревне не привязывать. Дописываются в конец 1868 года."""
+    p = os.path.join(R, 'data/docs/zbr-ljus/zhiteli.csv'); rows = list(csv.DictReader(open(p, encoding='utf-8'))); H = list(rows[0].keys())
+    rows = [r for r in rows if r['Населённый пункт'] != 'деревня не определена']
+    n0 = sum(1 for r in rows if r['Ревизия'] == '1868'); k = 0
+    for x in L:
+        if x['np']: continue
+        k += 1; nm = sovr(x['name']); a1, a2 = x['a1'], x['a2']
+        born = str(1868 - int(a2)) if a2.isdigit() else (str(1858 - int(a1)) if a1.isdigit() else '')
+        r = {h: '' for h in H}
+        r.update({'ID': f'ZBR-R1868-{n0 + k:04d}', 'Ревизия': '1868', 'Год': '1868', '№': str(k), 'Населённый пункт': 'деревня не определена',
+                  'Категория': ' · '.join(t for t in [sovr(x['cat']) or 'конец семьи с л. 34 (селение и фамилия — на л. 34, его нет)', 'деревня не определена'] if t),
+                  'Двор': x['dvor'], 'Прежн. №': x['sk'], 'Фамилия (как в сказке)': sovr(x['fam']), 'Фамилия (норм.)': sovr(x['fam']), 'Имя': nm, 'Отчество': sovr(x['otch']),
+                  'Родство': sovr(x['rel']), 'Лет прежн.': a1, 'Выбыл': sovr(x['out']), 'Лет ныне': a2, 'Год рожд. (расч.)': born, 'Пометки': sovr(x['pm']), 'Лист': x['list']})
+        rel = r['Родство'].lower(); n = re.sub(r'\(\?\)', '', nm).strip()
+        r['Пол'] = 'Ж' if re.search(r'жена|дочь|дочер|доч\.|сестр|мать', rel) else 'М' if re.search(r'сын|брат|дядя', rel) else ('М' if n in ('Кузьма', 'Данило', 'Кирило') or not re.search(r'[ая]$', n) else 'Ж')
+        rows.append(r)
+    s = io.StringIO(); w = csv.DictWriter(s, H, lineterminator='\n'); w.writeheader(); w.writerows(rows); open(p, 'w', encoding='utf-8', newline='').write(s.getvalue())
+    print('дописано без места', k)
+
+{'vhod': vhod, 'posle': posle, 'bez_mesta': bez_mesta}[sys.argv[1]]()
