@@ -1,0 +1,19 @@
+{
+ "key": "werstok-20261206-204502",
+ "doc": "werstok",
+ "credit": [
+  {
+   "uid": "gkWuzVmKqGUYsnp3KeWV0FIUuYo1",
+   "coins": 11,
+   "why": "метрические книги 1914 (вручную): 34 уникальных строк, 1 за 3",
+   "place": "p:werstok",
+   "rows": 34
+  }
+ ],
+ "appoint": [
+  {
+   "land": "p:werstok",
+   "uid": "gkWuzVmKqGUYsnp3KeWV0FIUuYo1"
+  }
+ ]
+}
