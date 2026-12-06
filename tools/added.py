@@ -196,6 +196,12 @@ def _podpis(x):
         if m:
             w = json.load(open(R + f'data/villages/{m.group(1)}.json', encoding='utf-8'))
             return any(d.get('senders') and (not tk or (d.get('title') or {}).get('ru', '').startswith(tk)) for d in w.get('docs', []))
+        md = re.search(r'dokument\.html\?d=([^&#]+)', x.get('href', ''))   # весть о документе целиком (06.12.2026) — подпись у документа в его местах
+        if md:
+            for pid in x.get('places') or []:
+                f = R + f'data/villages/{pid}.json'
+                if os.path.exists(f) and any(d.get('key') == md.group(1) and d.get('senders') for d in json.load(open(f, encoding='utf-8')).get('docs', [])): return True
+            return False
         m = re.search(r'prihod\.html\?p=([^&#]+)', x.get('href', ''))
         if m: return bool(json.load(open(R + f'data/parishes/{m.group(1)}.json', encoding='utf-8')).get('senders'))
     except Exception: return True

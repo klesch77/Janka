@@ -121,6 +121,11 @@ function femOf(sex, name) {
   async function senderOf(a) {   /* кто прислал — из JSON прихода (senders) */
     const m = /derevnja\.html\?v=([^&#]+)/.exec(a.href || '');   /* документы мест — senders у документа места (с 01.12.2026) */
     if (m) { try { const j = await loadJSON(`data/villages/${m[1]}.json`); const tk = /^d:/.test(a.key || '') ? a.key.slice(2).split('#')[0] : ''   /* «d:<документ>#<место>» — новая деревня сборного документа (06.12.2026) */, ds = (j.docs || []).filter((x) => x.senders && x.senders.length); const d = tk ? ds.find((x) => ((x.title || {}).ru || '') === tk) : ds[0]; return d ? await liveJoint(d.senders) : null;   /* 05.12.2026: подписи у документа нет — без имени, но не чужое (Сорога приписывалась Телюку) */   /* документ — по названию из ключа «d:…», а не первый попавшийся (01.12.2026: инвентарь Старинок приписывался Миките) */ } catch (e) { return null; } }
+    /* весть о документе целиком ведёт на его страницу (dokument.html?d=<ключ>, 06.12.2026) — подпись берём у этого документа в JSON его мест (Харитоны, Кошелево: «привезено» без имени) */
+    const md = /dokument\.html\?d=([^&#]+)/.exec(a.href || '');
+    if (md) { const key = decodeURIComponent(md[1]);
+      for (const pid of a.places || []) { try { const j = await loadJSON(`data/villages/${pid}.json`), d = (j.docs || []).find((x) => x.key === key && x.senders && x.senders.length); if (d) return await liveJoint(d.senders); } catch (e) { /* следующее место */ } }
+      return null; }
     if (!/^p:/.test(a.key || '')) return null;
     /* «p:<храм>#list-<год>» — список прихожан храма с метриками (03.12.2026): отправители списка; у строки метрик — сначала отправители записей */
     const [pid, part] = a.key.slice(2).split('#');
