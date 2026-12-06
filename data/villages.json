@@ -67358,5 +67358,145 @@
    "be": "Пагосцкая воласць, Ігуменскі павет",
    "en": "Pahost volost, Ihumien district"
   }
+ },
+ {
+  "id": "abidauka-vysaka-haradzieckaja",
+  "name": {
+   "ru": "Обидовка",
+   "be": "Абідаўка",
+   "en": "Abidaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gls-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 95,
+    "households": 13,
+    "m": 59,
+    "f": 36
+   }
+  ],
+  "page": true,
+  "alt": "Обидовка Абідаўка Abidaŭka",
+  "region": {
+   "ru": "Высоко-Городецкая волость, Сенненский уезд",
+   "be": "Высака-Гарадзецкая воласць, Сенненскі павет",
+   "en": "Vysaka-Haradzieckaja volost, Siennienski district"
+  }
+ },
+ {
+  "id": "asinauka-vysaka-haradzieckaja",
+  "name": {
+   "ru": "Осиновка",
+   "be": "Асінаўка",
+   "en": "Asinaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.658082,
+  "lng": 29.574649,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gls-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 269,
+    "households": 43,
+    "m": 149,
+    "f": 120
+   }
+  ],
+  "page": true,
+  "alt": "Осиновка Асінаўка Asinaŭka",
+  "region": {
+   "ru": "Высоко-Городецкая волость, Сенненский уезд",
+   "be": "Высака-Гарадзецкая воласць, Сенненскі павет",
+   "en": "Vysaka-Haradzieckaja volost, Siennienski district"
+  }
+ },
+ {
+  "id": "vidoki-vysaka-haradzieckaja",
+  "name": {
+   "ru": "Видоки",
+   "be": "Відокі",
+   "en": "Vidoki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.642241,
+  "lng": 29.552461,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gls-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 17,
+    "households": 9,
+    "m": 12,
+    "f": 5
+   }
+  ],
+  "page": true,
+  "alt": "Видоки Відокі Vidoki",
+  "region": {
+   "ru": "Высоко-Городецкая волость, Сенненский уезд",
+   "be": "Высака-Гарадзецкая воласць, Сенненскі павет",
+   "en": "Vysaka-Haradzieckaja volost, Siennienski district"
+  }
+ },
+ {
+  "id": "sasylauka-vysaka-haradzieckaja",
+  "name": {
+   "ru": "Шашиловка",
+   "be": "Шашылаўка",
+   "en": "Šašyłaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gls-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 80,
+    "households": 13,
+    "m": 50,
+    "f": 30
+   }
+  ],
+  "page": true,
+  "alt": "Шашиловка Шашылаўка Šašyłaŭka",
+  "region": {
+   "ru": "Высоко-Городецкая волость, Сенненский уезд",
+   "be": "Высака-Гарадзецкая воласць, Сенненскі павет",
+   "en": "Vysaka-Haradzieckaja volost, Siennienski district"
+  }
  }
 ]

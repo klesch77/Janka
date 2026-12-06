@@ -1,0 +1,31 @@
+{
+ "key": "gls-rev-1858-20261206-140256",
+ "doc": "gls-rev-1858",
+ "credit": [
+  {
+   "uid": "Ay3bNVmC5zbK6k53k2wlTxHnxnD2",
+   "coins": 153,
+   "why": "ревизская сказка (вручную): 461 уникальных строк, 1 за 3",
+   "place": "v:abidauka-vysaka-haradzieckaja",
+   "rows": 461
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:abidauka-vysaka-haradzieckaja",
+   "uid": "Ay3bNVmC5zbK6k53k2wlTxHnxnD2"
+  },
+  {
+   "land": "v:asinauka-vysaka-haradzieckaja",
+   "uid": "Ay3bNVmC5zbK6k53k2wlTxHnxnD2"
+  },
+  {
+   "land": "v:vidoki-vysaka-haradzieckaja",
+   "uid": "Ay3bNVmC5zbK6k53k2wlTxHnxnD2"
+  },
+  {
+   "land": "v:sasylauka-vysaka-haradzieckaja",
+   "uid": "Ay3bNVmC5zbK6k53k2wlTxHnxnD2"
+  }
+ ]
+}
