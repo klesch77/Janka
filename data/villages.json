@@ -68264,6 +68264,21 @@
      "be": "страхаванне 1910–1912",
      "en": "insurance 1910–1912"
     }
+   },
+   {
+    "key": "lja870-1869",
+    "year": 1869,
+    "kind": "list",
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0,
+    "label": {
+     "ru": "люстр. акт 1869",
+     "be": "люстр. акт 1869",
+     "en": "lustration act 1869"
+    }
    }
   ],
   "page": true,
