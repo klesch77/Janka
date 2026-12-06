@@ -100,6 +100,15 @@ for p in J('data/places.json'):
                       'title': {l: f"{nm[l]} — «{h['title'][l].strip('«»“”')}»" for l in ('ru', 'be', 'en')},
                       'code': {l: short(h.get('source', '')) + ' · ' + h.get('date', '') for l in ('ru', 'be', 'en')},
                       'href': f"prihod.html?p={p['id']}#hist-{h['id']}", 'path': f"data/parishes/{p['id']}.json"})
+# истории деревень (06.12.2026, решение Артёма): v.history — как у храмов, весть «поделились историей»
+for f in sorted(glob.glob(R + 'data/villages/*.json')):
+    j = json.load(open(f, encoding='utf-8'))
+    for h in j.get('history') or []:
+        nm = j['name']
+        items.append({'key': f"v:{j['id']}#hist-{h['id']}", 'kind': 'story',
+                      'title': {l: f"{nm[l]} — «{h['title'][l].strip('«»“”')}»" for l in ('ru', 'be', 'en')},
+                      'code': {l: short(h.get('source', '')) + ' · ' + h.get('date', '') for l in ('ru', 'be', 'en')},
+                      'href': f"derevnja.html?v={j['id']}#hist-{h['id']}", 'path': f"data/villages/{j['id']}.json"})
 # документы мест: группа = одинаковое название документа (папка data/docs/<ключ>)
 V = {v['id']: v for v in J('data/villages.json')}
 G = collections.OrderedDict()

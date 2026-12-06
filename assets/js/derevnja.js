@@ -47,6 +47,21 @@
     catch (e) { $('desc').textContent = t('notFound'); return; }
   }
   const docs = v.docs || [];
+  /* истории деревни (06.12.2026, решение Артёма; как у храмов, образец — Трабы): v.history — [{id, date, source, title, teaser, text}], отправители — v.histSenders (sec 'hist') */
+  if ((v.history || []).length) {
+    const L3h = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
+    const paras = (x) => String(x || '').split(/\n{2,}/).map((y) => `<p>${esc(y).replace(/\n/g, '<br>')}</p>`).join('');
+    $('vosp-sec').hidden = false;
+    $('vosp-title').textContent = L3h('Воспоминания', 'Успаміны', 'Memories');
+    $('vosp-list').innerHTML = v.history.map((h) => `<article class="mem-card open"><h3>${esc(pick(h.title))}</h3>
+      <div class="mem-text"><p>${esc(pick(h.teaser))}</p></div>
+      <p class="mem-by">${esc(h.date || '')}${h.date ? ' · ' : ''}<a href="#hist-${esc(h.id)}">${esc(L3h('Читать полностью →', 'Чытаць цалкам →', 'Read in full →'))}</a></p></article>`).join('');
+    $('hist-sec').hidden = false;
+    $('hist-title').textContent = L3h('История', 'Гісторыя', 'History');
+    $('hist-list').innerHTML = (v.histSenders && v.histSenders.length ? senderLine(v.histSenders) : '') + v.history.map((h) => `<article class="hist-item" id="hist-${esc(h.id)}"><h3>${esc(pick(h.title))}</h3>
+      <p class="hist-meta">${esc([h.date, h.source].filter(Boolean).join(' · '))}</p><div class="hist-text">${paras(pick(h.text))}</div></article>`).join('');
+    if (location.hash.startsWith('#hist-')) setTimeout(() => { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }, 300);
+  }
   const joined = [];
   for (const x of Object.keys(OP).filter((k) => OP[k].merge === 'v:' + id).map((k) => k.slice(2))) {
     try {
