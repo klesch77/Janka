@@ -96,9 +96,9 @@
    "csv": "data/parishes/smilavicy-kasciol/prihozhane-1866.csv",
    "placesCsv": "data/parishes/smilavicy-kasciol/mesta-1866.csv",
    "label": {
-    "ru": "Прихожане, переведённые в православие, 1866",
-    "be": "Парафіяне, пераведзеныя ў праваслаўе, 1866",
-    "en": "Parishioners transferred to Orthodoxy, 1866"
+    "ru": "Прихожане, переведённые в православие",
+    "be": "Парафіяне, пераведзеныя ў праваслаўе",
+    "en": "Parishioners transferred to Orthodoxy"
    }
   }
  ]
