@@ -344,6 +344,19 @@
     for (const p of PS) { let rr = []; try { rr = await fromSheet(p, p.sheetByYear ? String(p.filter.year || p.year) : 'Жители', 'ID', p.csv.zhiteli); } catch (e) {}   /* sheetByYear: в таблице автора лист на каждую ревизию */
       rows = rows.concat(rr.filter((r) => inDoc(p, r)).map((r) => [r, p])); }
     if (d !== cur) return;
+    /* графы ревизской сказки — только у ревизских сказок (в названии «ревиз…»). Всё остальное в шаблоне РС (люстрации, переписи,
+       выкупные дела, инвентари, посемейные и прочие дела со своими колонками) — как на странице документа: все заполненные колонки
+       как есть (решение автора 06.12.2026, Харитоны). Свои графы (tcols), инвентари, списки и переходы — как были. */
+    if (!d.tcols && !lst && !cv && !inv && rows.length && !/ревиз/i.test((d.title || {}).ru || '')) {
+      const R0 = rows.map(([r]) => r);
+      {
+        const one = new Set(R0.map((r) => r['Населённый пункт'] || '')).size <= 1;
+        const HID = /^(ID|Ревизия|Год|Проверено|Место \(id\)|Приход из \(id\)|Приход в \(id\)|Дело|Примечание|Искомые фамилии)$/;
+        d.tcols = Object.keys(R0[0]).filter((c) => c && !HID.test(c) && !(one && c === 'Населённый пункт') && R0.some((r) => String(r[c] || '').trim()))
+          .map((c) => ({ h: { ru: c, be: c, en: c }, f: c }));
+        d.autoT = 1;
+      }
+    }
     { const sh = d.tcols ? shapeTab(d) : lst ? shapeList : cv ? shapeConv : inv ? shapeInv(d) : shapeRev; recs = rows.map(([r, p]) => Object.assign(sh(r), { row: r, part: p })); }
     itogi = []; fams = []; dvory = [];
     if (lst || cv) { /* у публикаций и дел о переходе — только список */ } else if (!inv) {
