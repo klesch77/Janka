@@ -19,6 +19,10 @@ def first_date(path):
         return out[-1] if out else None
     except Exception: return None
 old = {x['key']: x for x in (J('data/added.json') if os.path.exists(R + 'data/added.json') else [])}
+# поправки дат вестей руками (06.12.2026): data/added.json собирается заново при каждой выкладке и правки в нём не держатся —
+# дата здесь главнее; ключ «d:<документ>#<место>» здесь — весть о деревне сборного документа будет, даже если деревня уже учтена
+F = J('data/spravochnik/vesti-daty.json') if os.path.exists(R + 'data/spravochnik/vesti-daty.json') else {}
+F = {k: v for k, v in F.items() if not k.startswith('_')}
 now = datetime.datetime.now().astimezone().isoformat(timespec='seconds')
 def num(n): return f'{n:,}'.replace(',', ' ')
 def forms(n, ru, be, en):
@@ -144,7 +148,7 @@ for g, e in G.items():
     if g != 'ani' and og and 'places' in og:
         for vid in sorted(e['places']):
             vk = f'd:{g}#{vid}'
-            if vk not in old and vid in og['places']: continue
+            if vk not in old and vk not in F and vid in og['places']: continue
             vn = (V.get(vid) or {}).get('name') or {}
             if not vn: continue
             t = e['title']; low = lambda x: x[:1].lower() + x[1:] if x else x
@@ -167,6 +171,7 @@ for it in items:
     else: date = min([d for d in (first_date(p) for p in paths) if d] or [now])
     # большое пополнение (≥ 100 записей; решение автора 01.12) — снова в «Вести» с сегодняшней датой
     if o and o.get('n') and n - o['n'] >= 200: date = now   # обновление документа — весть, если прибавилось 200+ записей (решение автора 03.12.2026)
+    if it['key'] in F: date = F[it['key']]
     out.append(dict(it, date=date, n=n))
 out.sort(key=lambda x: x['date'], reverse=True)
 # у каждого документа должен быть указан, кто прислал (решение автора 05.12.2026: иначе «Возный» пишет «привезено» без имени

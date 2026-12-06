@@ -1,19 +1,19 @@
 [
  {
-  "key": "p:porazava-kasciol#list-1894",
+  "key": "p:porazava-kasciol",
   "title": {
-   "ru": "Порозово — список прихожан 1894",
-   "be": "Поразава — спіс парафіян 1894",
-   "en": "Porazava — list of parishioners, 1894"
+   "ru": "Порозово — метрические книги 1892–1947",
+   "be": "Поразава — метрычныя кнігі 1892–1947",
+   "en": "Porazava — parish registers, 1892–1947"
   },
   "code": {
-   "ru": "APP · 7 512 записей",
-   "be": "APP · 7 512 запісаў",
-   "en": "APP · 7 512 entries"
+   "ru": "APP · 204 записи",
+   "be": "APP · 204 запісы",
+   "en": "APP · 204 entries"
   },
   "href": "prihod.html?p=porazava-kasciol",
   "date": "2026-12-06T17:18:35+01:00",
-  "n": 7512
+  "n": 204
  },
  {
   "key": "p:vavierka-kasciol",
@@ -30,6 +30,22 @@
   "href": "prihod.html?p=vavierka-kasciol",
   "date": "2026-12-06T17:18:35+01:00",
   "n": 29
+ },
+ {
+  "key": "d:Списки домохозяев (перепись 1926)#macevicy-pahosckaja-ihumienski",
+  "title": {
+   "ru": "Матевичи — списки домохозяев, 1926",
+   "be": "Мацевічы — спісы гаспадароў, 1926",
+   "en": "Macievičy — lists of householders, 1926"
+  },
+  "code": {
+   "ru": "НАРБ, ф. 30, оп. 2, д. 6187 · 167 записей",
+   "be": "НАРБ, ф. 30, оп. 2, д. 6187 · 167 запісаў",
+   "en": "НАРБ, ф. 30, оп. 2, д. 6187 · 167 entries"
+  },
+  "href": "derevnja.html?v=macevicy-pahosckaja-ihumienski",
+  "date": "2026-12-06T17:08:31+01:00",
+  "n": 167
  },
  {
   "key": "p:dolnaja-ruta-carkva",
@@ -4062,20 +4078,20 @@
   "n": 1548
  },
  {
-  "key": "p:porazava-kasciol",
+  "key": "p:porazava-kasciol#list-1894",
   "title": {
-   "ru": "Порозово — метрические книги 1892–1947",
-   "be": "Поразава — метрычныя кнігі 1892–1947",
-   "en": "Porazava — parish registers, 1892–1947"
+   "ru": "Порозово — список прихожан 1894",
+   "be": "Поразава — спіс парафіян 1894",
+   "en": "Porazava — list of parishioners, 1894"
   },
   "code": {
-   "ru": "APP · 204 записи",
-   "be": "APP · 204 запісы",
-   "en": "APP · 204 entries"
+   "ru": "APP · 7 512 записей",
+   "be": "APP · 7 512 запісаў",
+   "en": "APP · 7 512 entries"
   },
   "href": "prihod.html?p=porazava-kasciol",
   "date": "2026-11-29T20:06:26+01:00",
-  "n": 204
+  "n": 7512
  },
  {
   "key": "p:lelcycy",
