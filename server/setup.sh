@@ -232,7 +232,7 @@ if [ -f "$(dirname "$0")/PROBA_Z" ] && [ "$REZHIM" = rabota ]; then echo "== п�
   sudo -u ubuntu env JANKA_NODE=http://127.0.0.1:8209/ timeout 1200 /opt/janka/venv/bin/python /opt/janka/zapis/proba_zapisi.py 2>&1 | sed -E 's#[a-z]+://[^ ]*@[^ ]*#‹адрес базы›#g; s/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' | tail -90 || true
   sudo kill $PRP 2>/dev/null; sleep 1; curl -s -m 2 http://127.0.0.1:8209/ >/dev/null && echo "!! временный сервер пробы ещё жив" || echo "-- временный сервер пробы остановлен"; curl -s -m 3 http://127.0.0.1:8200/ | head -c 80; echo
 elif [ -f "$(dirname "$0")/PROBA_Z" ]; then echo "== проба всех действий записи (база-копия janka_proba)"; sudo -u ubuntu timeout 1200 /opt/janka/venv/bin/python /opt/janka/zapis/proba_zapisi.py 2>&1 | sed -E 's#[a-z]+://[^ ]*@[^ ]*#‹адрес базы›#g; s/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' | tail -80 || true; fi
-if [ -f "$(dirname "$0")/MESTO_OP.json" ]; then echo "== место у строк «Операций» (05.12.2026)"; sudo systemctl stop janka-zapis
+if [ -f "$(dirname "$0")/MESTO_OP.json" ]; then echo "== правка строки «Операций» (место или сумма)"; sudo systemctl stop janka-zapis
   sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/zapis/operacii_mesto.py "$(dirname "$0")/MESTO_OP.json" 2>&1 | tail -10; sudo systemctl start janka-zapis; fi
 if [ -f "$(dirname "$0")/GROSHI" ]; then echo "== пересчёт грошей (списки избирателей): $(cat "$(dirname "$0")/GROSHI")"
   if [ "$(cat "$(dirname "$0")/GROSHI")" = zhivaja ]; then sudo systemctl stop janka-zapis; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/zapis/groshi_pravka.py zhivaja "$(dirname "$0")/GROSHI_PLAN.json" 2>&1 | tail -60; sudo systemctl start janka-zapis
