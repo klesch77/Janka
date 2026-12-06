@@ -1,0 +1,79 @@
+{
+ "id": "kavali-carkva",
+ "name": {
+  "ru": "Ковали",
+  "be": "Кавалі",
+  "en": "Kavali"
+ },
+ "church": {
+  "ru": "Ковальская церковь · Дисненский уезд",
+  "be": "Кавальская царква · Дзісенскі павет",
+  "en": "Kavali church · Dzisna district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Православный приход в селе Ковали Дисненского уезда Виленской губернии (Глубокское благочиние; ныне деревня Ковали Глубокского района Витебской области). Индекс — исповедная ведомость Ковальской Успенской церкви за 1915 год (ЛГИА (LVIA), ф. 605, оп. 2, д. 2624), лл. 1–47 об., целиком: 2673 человек — причт, учитель, село Ковали и деревни прихода (Ледники, Шараги, Нестеровичи, Королево, Замошье, Дегтяри, Шипы, Старое и Новое Заполовье, Мойсеенки, Бараны, Обруб, Ластовица, Матясы). Между лл. 40 и 40 об. в ведомости перерыв: номера идут с м. 1116, ж. 1133, двора 279 сразу на м. 1148, ж. 1161, двор 287 (деревня Бараны) — вероятно, в деле не хватает листа; архивная нумерация листов сплошная. Индекс составлен ИИ (Gemini Neon) без сверки со снимками, записи переданы так, как прочитаны, в современной орфографии; «(?)» — неуверенное чтение. Номера дворов — как в ведомости. В «Сословии» — звание и пометки ведомости («вдова», «внебр.», «в отлучке», «латинск. исповед.»); пометки графы «Показания действа» («в отлучке», «по малолетству») — во всплывающей подсказке у имени; «был/была» не выводится — это обычное состояние.",
+  "be": "Праваслаўная парафія ў сяле Кавалі Дзісенскага павета Віленскай губерні (Глыбоцкае благачынне; цяпер вёска Кавалі Глыбоцкага раёна Віцебскай вобласці). Індэкс — спавядальная ведамасць Кавальскай Успенскай царквы за 1915 год (ЛДГА (LVIA), ф. 605, воп. 2, спр. 2624), арк. 1–47 адв., цалкам: 2673 чалавек — прычт, настаўнік, сяло Кавалі і вёскі парафіі (Леднікі, Шарагі, Несцеравічы, Каралева, Замошша, Дзегцяры, Шыпы, Старое і Новае Запалоўе, Майсеенкі, Бараны, Абруб, Ластавіца, Мацясы). Паміж арк. 40 і 40 адв. у ведамасці перапынак: нумары ідуць з м. 1116, ж. 1133, двара 279 адразу на м. 1148, ж. 1161, двор 287 (вёска Бараны) — верагодна, у справе не хапае аркуша; архіўная нумарацыя аркушаў суцэльная. Індэкс складзены ШІ (Gemini Neon) без звяркі са здымкамі, запісы перададзены так, як прачытаныя, у сучаснай арфаграфіі; «(?)» — няпэўнае прачытанне. Нумары двароў — як у ведамасці. У «Саслоўі» — званне і пазнакі ведамасці («вдова», «внебр.», «в отлучке», «латинск. исповед.»); пазнакі графы «Показания действа» («в отлучке», «по малолетству») — ва ўсплывальнай падказцы ля імя; «был/была» не паказваецца — гэта звычайны стан.",
+  "en": "Orthodox parish of the village of Kavali, Dzisna district, Vilna Governorate (Hlybokaje deanery; now the village of Kavali, Hlybokaje District, Vitebsk Region). The index is the 1915 confession list of the Dormition church of Kavali (LVIA, f. 605, inv. 2, file 2624), ff. 1–47v, complete: 2673 people — the clergy, a teacher, the village of Kavali and the villages of the parish (Ledniki, Šarahi, Niescieravičy, Karaleva, Zamošša, Dziehciary, Šypy, Old and New Zapaloŭje, Majsieenki, Barany, Abrub, Lastavica, Maciasy). Between ff. 40 and 40v the list breaks off: numbers jump from m. 1116, f. 1133, household 279 to m. 1148, f. 1161, household 287 (Barany) — probably a leaf is missing from the file; the archival foliation is continuous. The index was made by AI (Gemini Neon) without checking against the scans; records are given as read, in modern Russian spelling; “(?)” marks an uncertain reading. Household numbers are as in the list. The “Estate” column holds titles and notes from the list (widow, illegitimate, absent, Catholic); notes from the confession column (absent, too young) are shown as a tooltip on the name; “was present” is not shown, as it is the usual state."
+ },
+ "chartNote": {
+  "ru": "исповедная ведомость за 1915 год",
+  "be": "спавядальная ведамасць за 1915 год",
+  "en": "confession list for 1915"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "CSV · 1915",
+   "href": "data/parishes/kavali-carkva/prihozhane-1915.csv",
+   "primary": true
+  }
+ ],
+ "alt": "Ковали Кавалі Kavali Kowale Ковальская Успенская церковь царква исповедная ведомость прихожане Дисненский уезд Глубокское благочиние Глубокский район Ледники Шараги Нестеровичи Королево Замошье Дегтяри Шипы Старое Заполовье Новое Заполовье Мойсеенки Моисеинки Майсеенкі Бараны Обруб Ластовица Ластовичи Матясы",
+ "lists": [
+  {
+   "year": "1915",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/kavali-carkva/prihozhane-1915.csv",
+   "placesCsv": "data/parishes/kavali-carkva/mesta-1915.csv",
+   "label": {
+    "ru": "Исповедная ведомость",
+    "be": "Спавядальная ведамасць",
+    "en": "Confession list"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "ЛГИА (LVIA), ф. 605, оп. 2, д. 2624",
+   "years": "1915",
+   "records": "исповедная ведомость 2673 чел. · ИИ-индекс (Gemini Neon)",
+   "link": ""
+  }
+ ],
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "исповедная ведомость 1915",
+    "be": "спавядальная ведамасць 1915",
+    "en": "confession list, 1915"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "исповедная ведомость 1915",
+    "be": "спавядальная ведамасць 1915",
+    "en": "confession list, 1915"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ]
+}
