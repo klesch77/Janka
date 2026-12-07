@@ -1599,7 +1599,11 @@ function me(u) {
   /* документы, присланные вдвоём и больше (ачивка «Обоих народов», 04.12.2026): в описании «прислали», «Строк» > 0 */
   const docsJoint = rows('Операции').filter((r) => String(r[1]) === u.localId && /прислали|пополам/i.test(String(r[4])) && (parseInt(r[7], 10) || 0) > 0).length;   /* документов, присланных одному («Трилогия», 03.12.2026) */
   const rowsSoloHand = soloOps.filter((r) => !/\(ИИ|1 за 10/.test(String(r[4]))).reduce((a_, r) => a_ + (parseInt(r[7], 10) || 0), 0);   /* «Число зверя» — только ручные строки (06.12.2026) */
-  return { ok: true, rowsSolo, rowsSoloHand, docsSolo, docsJoint, tag: tagOf(meRow), tagChanged: !!String(meRow[10] || '').trim(), welcome: welcomeDue(meRow) ? { coins: parseInt(meRow[INH_COL - 1], 10) || 0 } : null, sexLocked: !!String(meRow[HELLO_COL - 1] || '').trim(), noRating: noR, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, SITE_TZ, 'yyyy-MM-dd') : null, items: w.items, hist };
+  /* «Темник» (07.12.2026): самый большой одиночный взнос — «Строк» одной операции без соавторов; считаются только взносы с 07.12.2026
+     (решение автора: прежним вкладчикам не выдавать, первым — Александру Клещенку, Свислочь 13 734) */
+  const rowsOneDoc = soloOps.filter((r) => { const d = r[0] instanceof Date ? r[0] : new Date(r[0]); return !isNaN(d) && d >= new Date('2026-12-07T00:00:00+01:00'); })
+    .reduce((m_, r) => Math.max(m_, parseInt(r[7], 10) || 0), 0);
+  return { ok: true, rowsSolo, rowsSoloHand, rowsOneDoc, docsSolo, docsJoint, tag: tagOf(meRow), tagChanged: !!String(meRow[10] || '').trim(), welcome: welcomeDue(meRow) ? { coins: parseInt(meRow[INH_COL - 1], 10) || 0 } : null, sexLocked: !!String(meRow[HELLO_COL - 1] || '').trim(), noRating: noR, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, SITE_TZ, 'yyyy-MM-dd') : null, items: w.items, hist };
 }
 
 function buy(d, u) {

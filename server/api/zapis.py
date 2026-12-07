@@ -537,11 +537,14 @@ class Z:
         no_r = bool(S(pr[8]).strip()) if pr else False
         # счётчики присланных документов для ачивок (как в старом Apps Script; 06.12.2026 — после переезда их не было,
         # «Число зверя», «Трилогия», «Обоих народов» никому не выдавались): только операции со «Строк» > 0
-        docs = [(S(r[4]), pint(r[7])) for r in (self.by_uid('Операции')(uid) or []) if len(r) > 7 and pint(r[7]) > 0]
+        ops_ = [r for r in (self.by_uid('Операции')(uid) or []) if len(r) > 7 and pint(r[7]) > 0]
+        docs = [(S(r[4]), pint(r[7])) for r in ops_]
         joint = lambda w: bool(re.search(r'прислали|пополам', w, re.I))
         solo = [(w, n) for w, n in docs if not joint(w)]
         hand = [(w, n) for w, n in solo if not re.search(r'\(ИИ|1 за 10', w)]   # «Число зверя» — только ручные строки (решение автора 06.12.2026)
-        cnt = {'rowsSolo': sum(n for _, n in solo), 'docsSolo': len(solo), 'docsJoint': sum(1 for w, _ in docs if joint(w)), 'rowsSoloHand': sum(n for _, n in hand)}
+        cnt = {'rowsSolo': sum(n for _, n in solo), 'docsSolo': len(solo), 'docsJoint': sum(1 for w, _ in docs if joint(w)), 'rowsSoloHand': sum(n for _, n in hand),
+               # «Темник» (07.12.2026): самый большой одиночный взнос, только с 07.12.2026 (как в pravki-apps-script.gs)
+               'rowsOneDoc': max((pint(r[7]) for r in ops_ if not joint(S(r[4])) and (jdate(r[0]) or '') and ms(jdate(r[0])) >= ms(jdate('2026-12-07'))), default=0)}
         return {'ok': True, **cnt, 'noRating': no_r, 'claims': self.claim_list(uid), 'role': self.role(uid), 'rank': self.rank(uid), 'lands': self.lands(uid),
                 'reviewed': w['reviewed'], 'balance': w['balance'], 'earned': w['earned'], 'edits': w['ed'], 'prices': w['p'],
                 'all': g2(w['allUntil']) if w['allUntil'] else None, 'items': w['items'], 'hist': hist}
