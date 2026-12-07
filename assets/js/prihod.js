@@ -379,6 +379,7 @@
     LIST_SET = (y) => { if (y === yr || !sets[y]) return; yr = y; $('ltabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x.dataset.y === y))); setYear(); };
     $('lq').placeholder = t('searchPh'); $('lq-label').textContent = t('searchPh'); $('lplace-label').textContent = t('placeCol');
     function setYear() {
+      document.body.dataset.tbCurL = 'l:' + data.id + ':' + yr;   /* «Скачать» — только этот список (07.12.2026) */
       const S = sets[yr], rows = S.rows;
       /* своё название списка (lists[].label, ru/be/en) — например «Список прихожан (православный)» */
       { const Lc = data.lists.find((L) => L.year === yr) || {}; const lb = Lc.label ? (Lc.label[LANG] || Lc.label.ru) : '';
@@ -516,7 +517,9 @@
     page = 0; drawTable();
   });
   let timer; $('rq').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { page = 0; drawTable(); }, 200); });
+  const SECL = { kreshchenija: 'k', braki: 'b', pogrebenija: 'd', obyski: 'o', prisoedinenija: 'j', rozhdenija: 'r' };   /* = tools/tablicy.py SEC */
   function drawTable() {
+    if (SECL[tab]) document.body.dataset.tbCurM = 'p:' + data.id + ':' + SECL[tab];   /* «Скачать» — только открытая таблица (07.12.2026) */
     const q = $('rq').value.trim();
     const match = q ? makeMatcher(q) : null;
     let a = yearVal($('yfrom')), b = yearVal($('yto'));

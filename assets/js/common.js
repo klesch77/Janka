@@ -757,6 +757,12 @@ function holds(m, target, U) {
     if (mini.parentElement !== foot) foot.append(mini);
     if (links.parentElement !== mini) mini.append(links);
     mini.hidden = false; sec.classList.add('dl-gone');
+    /* только таблица, что открыта (решение автора 07.12.2026): страница пишет её ключ в body[data-tb-cur-m] (метрики) / [data-tb-cur-l] (списки), prihod.js;
+       остальные строки и «купить все разделы» прячем. Нет такой строки — показываем всё, как было. */
+    const curT = (tbl.querySelector('#ltbody') ? document.body.dataset.tbCurL : document.body.dataset.tbCurM) || '', rowsT = [...links.querySelectorAll('.tb-row[data-t]')];
+    const hasCur = curT && rowsT.some((r) => r.dataset.t === curT);
+    rowsT.forEach((r) => { r.hidden = hasCur && r.dataset.t !== curT; });
+    links.querySelectorAll('.tb-all').forEach((e) => { e.hidden = !!hasCur; });
     const tip = (document.getElementById('dl-text') || {}).textContent || '';
     links.querySelectorAll('a').forEach((a) => {
       if (!a.dataset.full) a.dataset.full = a.textContent;
@@ -772,6 +778,7 @@ function holds(m, target, U) {
     new MutationObserver(run).observe(sec, { attributes: true, attributeFilter: ['hidden'] });
     new MutationObserver(run).observe(links, { childList: true });
     ['tbody', 'ltbody'].forEach((id) => { const b = document.getElementById(id); if (b) new MutationObserver(run).observe(b, { childList: true }); });
+    new MutationObserver(run).observe(document.body, { attributes: true, attributeFilter: ['data-tb-cur-m', 'data-tb-cur-l'] });
     run();
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
