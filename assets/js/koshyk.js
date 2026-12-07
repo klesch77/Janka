@@ -133,6 +133,7 @@ window.JankaApi = (a, x) => api(a, x);
    Файл отдаёт сервер (POST /api/tablica): владельцам, держателям мест и купившим. Не куплено — окно «Купить за N грошей»
    (action kupitTablicu), потом сразу скачивание. bundle — 'p:<храм>': «Все разделы» со скидкой. */
 const TBS = {
+  have: L3('У вас эта таблица уже открыта — гроши не списаны.', 'У вас гэтая табліца ўжо адкрыта — грошы не спісаныя.', 'This table is already open to you — nothing was charged.'),
   buy: (n) => L3(`Купить за ${n} ${plural(n, 'грош', 'гроша', 'грошей')}`, `Купіць за ${n} ${plural(n, 'грош', 'грошы', 'грошаў')}`, `Buy for ${n} grosze`),
   lead: L3('Таблица платная: один раз купили — скачиваете сколько угодно, Excel и файл для ИИ. Доход получает составитель индекса, 30 % держава берёт мытом на административные расходы.',
     'Табліца платная: адзін раз купілі — спампоўваеце колькі заўгодна, Excel і файл для ШІ. Даход атрымлівае складальнік індэкса, 30 % дзяржава бярэ мытам на адміністрацыйныя выдаткі.',
@@ -168,7 +169,9 @@ function tableBuy(id, price, title) {
     d.querySelector('.al-x').onclick = () => close(false); d.querySelector('[data-c]').onclick = () => close(false);
     d.querySelector('.al-main').onclick = async (ev) => {
       ev.target.disabled = true; const msg = d.querySelector('.al-msg'); msg.textContent = '…';
-      try { const r = await api('kupitTablicu', { t: id }); if (r && (r.ok || r.err === 'have' || r.err === 'free')) return close(true); msg.textContent = r && r.err === 'money' ? TBS.money : TBS.err; }
+      try { const r = await api('kupitTablicu', { t: id }); if (r && r.ok) return close(true);
+        if (r && (r.err === 'have' || r.err === 'free')) { msg.textContent = TBS.have; msg.classList.add('ok'); setTimeout(() => close(true), 1600); return; }   /* 07.12.2026: князю «купить» показывало как покупку, хотя ничего не списано */
+        msg.textContent = r && r.err === 'money' ? TBS.money : TBS.err; }
       catch (e) { msg.textContent = TBS.err; }
       ev.target.disabled = false;
     };
@@ -194,7 +197,9 @@ window.JankaTables = async function (box, ids, bundle) {
   (async () => {
     try {
       if (!ctx) ctx = await window.JankaReady; const u = ctx.auth.currentUser; if (!u) return;
-      const me = await getMe(u.uid), items = (me && me.items) || [], gk = me && /великий князь/.test(String(me.rank || ''));
+      /* кошелёк мог не ответить (сервер перезапускался) — ещё попытки, иначе замки оставались закрытыми и у князя (07.12.2026) */
+      let me = null; for (let i = 0; i < 4 && !me; i++) { try { me = await getMe(u.uid, i > 0); } catch (e) { await new Promise((r) => setTimeout(r, 1500 * (i + 1))); } }
+      const items = (me && me.items) || [], gk = me && /великий князь/.test(String(me.rank || ''));
       box.querySelectorAll('.tb-row[data-t]').forEach((r) => { const e = T[r.dataset.t];
         if (gk || (e.to || []).includes(u.uid) || items.includes('t:' + r.dataset.t) || (e.b && items.includes('t:vse:' + e.b))) { const l = r.querySelector('.tb-lock'); if (l) l.outerHTML = LOCK_OPEN; r.title = tipOpen(prOf(r.dataset.t)); } });
       if ((bundle && items.includes('t:vse:' + bundle)) || !box.querySelector('.tb-row[data-t] .tb-lock:not(.open)')) box.querySelector('.tb-all')?.remove();   /* всё уже открыто — «Купить все» не нужно */
