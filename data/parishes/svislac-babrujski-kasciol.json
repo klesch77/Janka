@@ -1,0 +1,200 @@
+{
+ "id": "svislac-babrujski-kasciol",
+ "name": {
+  "ru": "Свислочь",
+  "be": "Свіслач",
+  "en": "Svislač"
+ },
+ "church": {
+  "ru": "Свислочский костёл · Бобруйский уезд",
+  "be": "Свіслацкі касцёл · Бабруйскі павет",
+  "en": "Svislač church · Babrujsk district"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический приход в местечке Свислочь Бобруйского уезда Минской губернии (ныне агрогородок Свислочь Осиповичского района Могилёвской области; не путать со Свислочью Волковысского уезда). Приход охватывал деревни, застенки, фольварки и имения Бобруйского и Игуменского уездов. Индекс — исповедные ведомости (списки прихожан) за 1869, 1872, 1873, 1875, 1876, 1877 и 1878 годы (LVIA, ф. 604, оп. 1, дд. 10632, 10645, 10634, 10633, 10646, 10651, 10652): 13 734 записи, по одной строке на человека, в порядке книги, места — по алфавиту. Индекс составлен ИИ (Claude Opus), часть строк сверена по снимкам дел; записи переданы в современной орфографии, «(?)» — неуверенное прочтение. В ведомости 1877 года оборот л. 19 и л. 20 не сняты: около 109 человек (Тецин, Татарковичи, Тайзянка, Устижская лесная стража, Усохи) в индекс не вошли; у строк между л. 19 и л. 22 номер листа не указан.",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Свіслач Бабруйскага павета Мінскай губерні (цяпер аграгарадок Свіслач Асіповіцкага раёна Магілёўскай вобласці; не блытаць са Свіслаччу Ваўкавыскага павета). Парафія ахоплівала вёскі, засценкі, фальваркі і маёнткі Бабруйскага і Ігуменскага паветаў. Індэкс — споведныя ведамасці (спісы парафіян) за 1869, 1872, 1873, 1875, 1876, 1877 і 1878 гады (LVIA, ф. 604, воп. 1, спр. 10632, 10645, 10634, 10633, 10646, 10651, 10652): 13 734 запісы, па адным радку на чалавека, у парадку кнігі, месцы — па алфавіце. Індэкс складзены ШІ (Claude Opus), частка радкоў звераная па здымках спраў; запісы перададзены ў сучаснай арфаграфіі, «(?)» — няпэўнае прачытанне. У ведамасці 1877 года адварот л. 19 і л. 20 не зняты: каля 109 чалавек (Тэцын, Татарковічы, Тайзянка, Усціжская лясная варта, Усохі) у індэкс не ўвайшлі; у радкоў паміж л. 19 і л. 22 нумар ліста не пазначаны.",
+  "en": "Roman Catholic parish in the town of Svislač, Babrujsk district, Minsk governorate (today the village of Svislač, Asipovičy district, Mahilioŭ region; not to be confused with Svislač in the Vaŭkavysk district). The parish covered villages, zaścianki, folwarks and estates in the Babrujsk and Ihumien districts. The index covers the confession lists (lists of parishioners) for 1869, 1872, 1873, 1875, 1876, 1877 and 1878 (LVIA, f. 604, inv. 1, files 10632, 10645, 10634, 10633, 10646, 10651, 10652): 13,734 entries, one line per person, in the order of the book, places in alphabetical order. The index was made by AI (Claude Opus); part of the lines were checked against photographs of the files; entries are given in modern spelling, “(?)” marks an uncertain reading. In the 1877 list the verso of leaf 19 and leaf 20 were not photographed: about 109 people (Tecin, Tatarkovičy, Tajzianka, Ustiža forest guard, Usochi) are missing from the index; lines between leaves 19 and 22 have no leaf number."
+ },
+ "chartNote": {
+  "ru": "исповедные ведомости 1869–1878 годов",
+  "be": "споведныя ведамасці 1869–1878 гадоў",
+  "en": "confession lists, 1869–1878"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "CSV · 1869",
+   "href": "data/parishes/svislac-babrujski-kasciol/prihozhane-1869.csv",
+   "primary": true
+  },
+  {
+   "label": "CSV · 1872",
+   "href": "data/parishes/svislac-babrujski-kasciol/prihozhane-1872.csv"
+  },
+  {
+   "label": "CSV · 1873",
+   "href": "data/parishes/svislac-babrujski-kasciol/prihozhane-1873.csv"
+  },
+  {
+   "label": "CSV · 1875",
+   "href": "data/parishes/svislac-babrujski-kasciol/prihozhane-1875.csv"
+  },
+  {
+   "label": "CSV · 1876",
+   "href": "data/parishes/svislac-babrujski-kasciol/prihozhane-1876.csv"
+  },
+  {
+   "label": "CSV · 1877",
+   "href": "data/parishes/svislac-babrujski-kasciol/prihozhane-1877.csv"
+  },
+  {
+   "label": "CSV · 1878",
+   "href": "data/parishes/svislac-babrujski-kasciol/prihozhane-1878.csv"
+  }
+ ],
+ "alt": "Свислочь Свіслач Svislač Swisłocz Свислочский костёл Свіслацкі касцёл костёл касцёл kościół исповедная ведомость прихожане Бобруйский уезд Игуменский уезд Осиповичский район",
+ "lists": [
+  {
+   "year": "1869",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/svislac-babrujski-kasciol/prihozhane-1869.csv",
+   "placesCsv": "data/parishes/svislac-babrujski-kasciol/mesta-1869.csv",
+   "label": {
+    "ru": "Исповедная ведомость",
+    "be": "Споведная ведамасць",
+    "en": "Confession list"
+   }
+  },
+  {
+   "year": "1872",
+   "sheet": "Прихожане 1872",
+   "places": "Места 1872",
+   "csv": "data/parishes/svislac-babrujski-kasciol/prihozhane-1872.csv",
+   "placesCsv": "data/parishes/svislac-babrujski-kasciol/mesta-1872.csv",
+   "label": {
+    "ru": "Исповедная ведомость",
+    "be": "Споведная ведамасць",
+    "en": "Confession list"
+   }
+  },
+  {
+   "year": "1873",
+   "sheet": "Прихожане 1873",
+   "places": "Места 1873",
+   "csv": "data/parishes/svislac-babrujski-kasciol/prihozhane-1873.csv",
+   "placesCsv": "data/parishes/svislac-babrujski-kasciol/mesta-1873.csv",
+   "label": {
+    "ru": "Исповедная ведомость",
+    "be": "Споведная ведамасць",
+    "en": "Confession list"
+   }
+  },
+  {
+   "year": "1875",
+   "sheet": "Прихожане 1875",
+   "places": "Места 1875",
+   "csv": "data/parishes/svislac-babrujski-kasciol/prihozhane-1875.csv",
+   "placesCsv": "data/parishes/svislac-babrujski-kasciol/mesta-1875.csv",
+   "label": {
+    "ru": "Исповедная ведомость",
+    "be": "Споведная ведамасць",
+    "en": "Confession list"
+   }
+  },
+  {
+   "year": "1876",
+   "sheet": "Прихожане 1876",
+   "places": "Места 1876",
+   "csv": "data/parishes/svislac-babrujski-kasciol/prihozhane-1876.csv",
+   "placesCsv": "data/parishes/svislac-babrujski-kasciol/mesta-1876.csv",
+   "label": {
+    "ru": "Исповедная ведомость",
+    "be": "Споведная ведамасць",
+    "en": "Confession list"
+   }
+  },
+  {
+   "year": "1877",
+   "sheet": "Прихожане 1877",
+   "places": "Места 1877",
+   "csv": "data/parishes/svislac-babrujski-kasciol/prihozhane-1877.csv",
+   "placesCsv": "data/parishes/svislac-babrujski-kasciol/mesta-1877.csv",
+   "label": {
+    "ru": "Исповедная ведомость",
+    "be": "Споведная ведамасць",
+    "en": "Confession list"
+   }
+  },
+  {
+   "year": "1878",
+   "sheet": "Прихожане 1878",
+   "places": "Места 1878",
+   "csv": "data/parishes/svislac-babrujski-kasciol/prihozhane-1878.csv",
+   "placesCsv": "data/parishes/svislac-babrujski-kasciol/mesta-1878.csv",
+   "label": {
+    "ru": "Исповедная ведомость",
+    "be": "Споведная ведамасць",
+    "en": "Confession list"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "LVIA, ф. 604, оп. 1, д. 10632",
+   "years": "1869",
+   "records": "исповедная ведомость, 1765 чел. · ИИ-индекс (Claude Opus)",
+   "link": ""
+  },
+  {
+   "code": "LVIA, ф. 604, оп. 1, д. 10645",
+   "years": "1872",
+   "records": "исповедная ведомость, 1768 чел. · ИИ-индекс (Claude Opus)",
+   "link": ""
+  },
+  {
+   "code": "LVIA, ф. 604, оп. 1, д. 10634",
+   "years": "1873",
+   "records": "исповедная ведомость, 1788 чел. · ИИ-индекс (Claude Opus)",
+   "link": ""
+  },
+  {
+   "code": "LVIA, ф. 604, оп. 1, д. 10633",
+   "years": "1875",
+   "records": "исповедная ведомость, 2013 чел. · ИИ-индекс (Claude Opus)",
+   "link": ""
+  },
+  {
+   "code": "LVIA, ф. 604, оп. 1, д. 10646",
+   "years": "1876",
+   "records": "исповедная ведомость, 2154 чел. · ИИ-индекс (Claude Opus)",
+   "link": ""
+  },
+  {
+   "code": "LVIA, ф. 604, оп. 1, д. 10651",
+   "years": "1877",
+   "records": "исповедная ведомость, 2090 чел. · ИИ-индекс (Claude Opus)",
+   "link": ""
+  },
+  {
+   "code": "LVIA, ф. 604, оп. 1, д. 10652",
+   "years": "1878",
+   "records": "исповедная ведомость, 2156 чел. · ИИ-индекс (Claude Opus)",
+   "link": ""
+  }
+ ],
+ "senders": [
+  {
+   "name": "Александр Клещенок",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "исповедные ведомости 1869–1878",
+    "be": "споведныя ведамасці 1869–1878",
+    "en": "confession lists, 1869–1878"
+   },
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1"
+  }
+ ]
+}

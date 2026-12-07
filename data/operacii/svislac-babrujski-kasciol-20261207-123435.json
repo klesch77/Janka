@@ -1,0 +1,19 @@
+{
+ "key": "svislac-babrujski-kasciol-20261207-123435",
+ "doc": "svislac-babrujski-kasciol",
+ "credit": [
+  {
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1",
+   "coins": 1373,
+   "why": "исповедные ведомости 1869–1878, 7 лет (ИИ: Claude Opus): 13734 уникальных строк, 1 за 10",
+   "place": "p:svislac-babrujski-kasciol",
+   "rows": 13734
+  }
+ ],
+ "appoint": [
+  {
+   "land": "p:svislac-babrujski-kasciol",
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1"
+  }
+ ]
+}
