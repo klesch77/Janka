@@ -1,0 +1,215 @@
+{
+ "id": "zabloccie-dubotauskaja",
+ "name": {
+  "ru": "Заблотье",
+  "be": "Заблоцце",
+  "en": "Zabłoccie"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Заблотье Заблоцце Zabłoccie Zabłocie",
+ "region": {
+  "ru": "Дуботовская волость, Свенцянский уезд, Виленская губерния",
+  "be": "Дуботаўская воласць, Свянцянскі павет, Віленская губерня",
+  "en": "Dubotaŭskaja volost, Sviancianski district, Vilenskaja governorate"
+ },
+ "docs": [
+  {
+   "key": "dan-rev-1795",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Ревизские сказки Данюшевской и Кобыльникской парафий",
+    "be": "Рэвізскія казкі Данюшаўскай і Кабыльніцкай парафій",
+    "en": "Revision lists of the Daniušava and Kabylnik parishes"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизские сказки 1795 · Завилейский повет",
+    "be": "Рэвізскія казкі 1795 · Завілейскі павет",
+    "en": "Revision lists 1795 · Zavilejka county"
+   },
+   "description": {
+    "ru": "Ревизские сказки 1795 года (podanie dymów i dusz) Завилейского повета — всё дело LVIA, ф. 515, оп. 15, д. 41 (лл. 1–147об): Данюшевская парафия и часть Кобыльникской. Сказки подали: Бригида Корсакова — имение Пошевичи (?) (Данюшево и окрестные деревни) и фольварк Цецевцы (?); графиня Анна Ласкарисова (?); наследники Пшецишевских (Светляны (?), Рыбаки, Войниденяты); владельцы фольварков Черняты и Овечки; Данюшевская униатская церковь; Антоний Свентецкий — Мокрица; Ян Свенторецкий (?) — Кобыльник с деревнями; владельцы Курмичей, Козинца, Свиран, шляхетских околиц Нивье (?) и Семёновщина (?), фольварка Марачи; Кобыльникская плебания со шпиталем; парох униатской церкви в Занарочи; Ясево фундуша Корсаковского; кармелиты Засвирские — фольварк Помошье. Ныне в основном Сморгонский и Мядельский районы. Люди по дымам (дворам), с возрастами и родством; записи — как в документе, по-польски. Листов 115–116 в деле нет (так отмечено ещё при ревизии 1832 г.). Индекс составлен ИИ (Claude Opus 5.5) по сканам FamilySearch; «(?)» — неуверенное чтение. Сословие и пометки индексатора (кадр, «группа Synowie», «вдова» и т. п.) — в подсказке у имени. Деревни, которых нет в нашей базе волостей, — без точки на карте.",
+    "be": "Рэвізскія казкі 1795 года (podanie dymów i dusz) Завілейскага павета — уся справа LVIA, ф. 515, воп. 15, спр. 41 (арк. 1–147адв.): Данюшаўская парафія і частка Кабыльніцкай. Казкі падалі: Брыгіда Корсакава — маёнтак Пашэвічы (?) (Данюшава і навакольныя вёскі) і фальварак Цацеўцы (?); графіня Ганна Ласкарысава (?); спадкаемцы Пшэцішэўскіх (Святляны (?), Рыбакі, Вайнідзеняты); уладальнікі фальваркаў Чарняты і Авечкі; Данюшаўская уніяцкая царква; Антоній Свянтэцкі — Мокрыца; Ян Свянтарэцкі (?) — Кабыльнік з вёскамі; уладальнікі Курмічаў, Казінца, Свіран, шляхецкіх ваколіц Ніўе (?) і Сямёнаўшчына (?), фальварка Марачы; Кабыльніцкая плябанія са шпіталем; парах уніяцкай царквы ў Занарачы; Ясева фундушу Корсакаўскага; кармеліты Засвірскія — фальварак Памошша. Цяпер пераважна Смаргонскі і Мядзельскі раёны. Людзі па дымах (дварах), з узростамі і сваяцтвам; запісы — як у дакуменце, па-польску. Аркушаў 115–116 у справе няма (так адзначана яшчэ пры рэвізіі 1832 г.). Індэкс складзены ШІ (Claude Opus 5.5) па сканах FamilySearch; «(?)» — няўпэўненае чытанне. Саслоўе і пазнакі індэксатара (кадр, «група Synowie», «удава» і г. д.) — у падказцы каля імя. Вёскі, якіх няма ў нашай базе валасцей, — без кропкі на мапе.",
+    "en": "The 1795 revision lists (podanie dymów i dusz) of Zavilejka county — the whole file LVIA, f. 515, inv. 15, file 41 (ff. 1–147v): the Daniušava parish and part of the Kabylnik parish. Lists were submitted by Brygida Korsakowa (the Poszewicze (?) estate — Daniušava and nearby villages — and the Cieciewce (?) manor), Countess Anna Laskarysowa (?), the heirs of the Przeciszewski family (Sviatlany (?), Rybaki, Vajnidzieniaty), the owners of the Čarniaty and Aviečki manors, the Daniušava Uniate church, Antoni Świątecki (Mokryca), Jan Świętorzecki (?) (Kabylnik and its villages), the owners of Kurmičy, Kaziniec, Svirany, the gentry settlements Niŭje (?) and Siamionaŭščyna (?) and the Maračy manor, the Kabylnik parsonage with its almshouse, the Uniate parish priest of Zanarač, the Korsak foundation estate of Jasieva, and the Carmelites of Zasvir (the Pamošša manor). Today mostly the Smarhoń and Miadzieł districts. People by household, with ages and relationships; entries as in the document, in Polish. Folios 115–116 are missing from the file (already noted at the 1832 revision). Index made by AI (Claude Opus 5.5) from FamilySearch scans; “(?)” marks an uncertain reading. Social estate and indexer’s notes (frame, “group Synowie”, “widow”, etc.) are in the tooltip by the name. Villages not found in our volost database have no point on the map."
+   },
+   "csv": {
+    "zhiteli": "data/docs/dan-rev/zhiteli.csv",
+    "itogi": "data/docs/dan-rev/itogi.csv",
+    "familii": "data/docs/dan-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "LVIA, ф. 515, оп. 15, д. 41",
+     "doc": "Ревизские сказки (podanie dymów i dusz) · ИИ-индекс (Claude Opus 5.5)",
+     "years": "1795",
+     "leaves": "1–147об",
+     "records": "жители 5863",
+     "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS72-3XD1?i=0&cat=3498960&lang=ru"
+    }
+   ],
+   "senders": [
+    {
+     "name": "Janka",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки 1795",
+      "be": "рэвізскія казкі 1795",
+      "en": "revision lists 1795"
+     },
+     "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/dan-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/dan-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1795",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Заблотье"
+    ],
+    "main": [
+     "Заблотье"
+    ],
+    "year": "1795"
+   },
+   "findKeys": null,
+   "siblings": [
+    "daniusava-dubotauskaja",
+    "vuhlany-vajstomskaja",
+    "markoucy-dubotauskaja",
+    "novaja-rudnia-dubotauskaja",
+    "zabloccie-dubotauskaja",
+    "harydzieniaty-dubotauskaja",
+    "kazianiaty-dubotauskaja",
+    "dzieviatni-dubotauskaja",
+    "staraja-rudnia-dubotauskaja",
+    "dvarysca-dan-rev",
+    "dubalouki-dan-rev",
+    "martyski-dubotauskaja",
+    "aviecki-dubotauskaja",
+    "sviatlany-smarhonskaja",
+    "rybaki-smarhonskaja",
+    "vajnidzieniaty-smarhonskaja",
+    "carniaty-vajstomskaja",
+    "dubatouka-dubotauskaja",
+    "mokryca-zanarockaja",
+    "zalezniki-zanarockaja",
+    "nanosy-zanarockaja",
+    "balasy-zanarockaja",
+    "baravyja-zanarockaja",
+    "pronki-zanarockaja",
+    "blizniki-dan-rev",
+    "kabylnik-kabylnickaja",
+    "hurliki-dan-rev",
+    "sermiez-dan-rev",
+    "abramy-zanarockaja",
+    "rydupla-kabylnickaja",
+    "mielniki-kabylnickaja",
+    "kutazin-dan-rev",
+    "loscie-dan-rev",
+    "svaksty-kabylnickaja",
+    "hrybauscyna-dan-rev",
+    "cechi-kabylnickaja",
+    "maciasy-dan-rev",
+    "bahusouscyna-dan-rev",
+    "muniski-dan-rev",
+    "rusaliski-kabylnickaja",
+    "luki-dan-rev",
+    "michali-kabylnickaja",
+    "duboni-dan-rev",
+    "kazly-kabylnickaja",
+    "kryvanosy-kabylnickaja",
+    "skakuny-kabylnickaja",
+    "humienniki-kabylnickaja",
+    "rudasany-kabylnickaja",
+    "jejny-kabylnickaja",
+    "zary-kabylnickaja",
+    "viarenki-kabylnickaja",
+    "falevicy-kabylnickaja",
+    "lapincy-kabylnickaja",
+    "hiejbauscyna-dan-rev",
+    "cacviorc-dan-rev",
+    "padalany-kabylnickaja",
+    "kiamsy-kabylnickaja",
+    "buturlouscyna-dan-rev",
+    "bajavincy-dan-rev",
+    "jaskavicy-kabylnickaja",
+    "kurmicy-dan-rev",
+    "syski-kabylnickaja",
+    "pleciasy-kabylnickaja",
+    "moucanava-dan-rev",
+    "piscy-dan-rev",
+    "mikrasy-kabylnickaja",
+    "piaconki-kabylnickaja",
+    "susciki-dan-rev",
+    "chamiejki-dan-rev",
+    "stuki-dan-rev",
+    "kaziniec-dan-rev",
+    "karabany-zanarockaja",
+    "sidaravicy-zanarockaja",
+    "niastuc-dan-rev",
+    "kraski-kabylnickaja",
+    "lencauscyna-dan-rev",
+    "svirany-kabylnickaja",
+    "niuje-kabylnickaja",
+    "siamionauscyna-dan-rev",
+    "maracy-kabylnickaja",
+    "jaskaldouscyna-dan-rev",
+    "ciunse-dan-rev",
+    "sumieli-kabylnickaja",
+    "cierluki-kabylnickaja",
+    "karaleuscyna-dan-rev",
+    "kaviazycy-dan-rev",
+    "jasieva-kabylnickaja",
+    "biadunki-kabylnickaja",
+    "alseuskija-kabylnickaja",
+    "jakavicy-kabylnickaja",
+    "daski-malyja-kabylnickaja",
+    "daski-vialikija-kabylnickaja",
+    "juskauscyna-kabylnickaja",
+    "kojry-kabylnickaja",
+    "skuraty-kabylnickaja",
+    "orsy-dan-rev",
+    "adojeucy-dan-rev",
+    "chvascou-dan-rev",
+    "siuscyna-dan-rev",
+    "kusieuscyna-kabylnickaja",
+    "kupa-kabylnickaja",
+    "zialonki-kabylnickaja",
+    "carouki-dan-rev",
+    "hiryny",
+    "cuchi-dan-rev",
+    "pamossa-zanarockaja",
+    "bajaryny-dan-rev"
+   ],
+   "srcYear": "1795",
+   "leavesWord": {
+    "ru": "л.",
+    "be": "арк.",
+    "en": "f."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  }
+ ]
+}

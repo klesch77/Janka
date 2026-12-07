@@ -18742,6 +18742,16 @@
     "households": 4,
     "m": null,
     "f": null
+   },
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 50,
+    "households": 8,
+    "m": 28,
+    "f": 22
    }
   ],
   "page": true,
@@ -68428,6 +68438,3736 @@
    "ru": "Збироговская волость, Кобринский уезд",
    "be": "Збірогаўская воласць, Кобрынскі павет",
    "en": "Zbirohaŭskaja volost, Kobrynski district"
+  }
+ },
+ {
+  "id": "daniusava-dubotauskaja",
+  "name": {
+   "ru": "Данюшево",
+   "be": "Данюшава",
+   "en": "Daniušava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.557663,
+  "lng": 26.403608,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 195,
+    "households": 28,
+    "m": 93,
+    "f": 102
+   }
+  ],
+  "page": true,
+  "alt": "Данюшево Данюшава Daniušava Dwór Daniuszew Daniuszewo",
+  "region": {
+   "ru": "Дуботовская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Дуботаўская воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Dubotaŭskaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "vuhlany-vajstomskaja",
+  "name": {
+   "ru": "Угляны",
+   "be": "Вугляны",
+   "en": "Vuhlany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.51776,
+  "lng": 26.616779,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 30,
+    "households": 6,
+    "m": 14,
+    "f": 16
+   }
+  ],
+  "page": true,
+  "alt": "Угляны Вугляны Vuhlany Uhlany",
+  "region": {
+   "ru": "Войстомская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Вайстомская воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Vajstomskaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "markoucy-dubotauskaja",
+  "name": {
+   "ru": "Марковцы",
+   "be": "Маркоўцы",
+   "en": "Markoŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.561829,
+  "lng": 26.391941,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 62,
+    "households": 12,
+    "m": 32,
+    "f": 30
+   }
+  ],
+  "page": true,
+  "alt": "Марковцы Маркоўцы Markoŭcy Markowce",
+  "region": {
+   "ru": "Дуботовская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Дуботаўская воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Dubotaŭskaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "novaja-rudnia-dubotauskaja",
+  "name": {
+   "ru": "Новая Рудня",
+   "be": "Новая Рудня",
+   "en": "Novaja Rudnia"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.569169,
+  "lng": 26.389714,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 17,
+    "households": 2,
+    "m": 7,
+    "f": 10
+   }
+  ],
+  "page": true,
+  "alt": "Новая Рудня Novaja Rudnia Nowa Rudnia",
+  "region": {
+   "ru": "Дуботовская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Дуботаўская воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Dubotaŭskaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "zabloccie-dubotauskaja",
+  "name": {
+   "ru": "Заблотье",
+   "be": "Заблоцце",
+   "en": "Zabłoccie"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.544918,
+  "lng": 26.434181,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 174,
+    "households": 24,
+    "m": 82,
+    "f": 92
+   }
+  ],
+  "page": true,
+  "alt": "Заблотье Заблоцце Zabłoccie Zabłocie",
+  "region": {
+   "ru": "Дуботовская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Дуботаўская воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Dubotaŭskaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "harydzieniaty-dubotauskaja",
+  "name": {
+   "ru": "Гориденяты",
+   "be": "Гарыдзеняты",
+   "en": "Harydzieniaty"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.550754,
+  "lng": 26.475167,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 186,
+    "households": 28,
+    "m": 92,
+    "f": 94
+   }
+  ],
+  "page": true,
+  "alt": "Гориденяты Гарыдзеняты Harydzieniaty Horydzienienta(?)",
+  "region": {
+   "ru": "Дуботовская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Дуботаўская воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Dubotaŭskaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kazianiaty-dubotauskaja",
+  "name": {
+   "ru": "Козеняты",
+   "be": "Казяняты",
+   "en": "Kazianiaty"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.578018,
+  "lng": 26.469839,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 234,
+    "households": 37,
+    "m": 120,
+    "f": 114
+   }
+  ],
+  "page": true,
+  "alt": "Козеняты Казяняты Kazianiaty Kozienienta Folwark Kozienienta",
+  "region": {
+   "ru": "Дуботовская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Дуботаўская воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Dubotaŭskaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "dzieviatni-dubotauskaja",
+  "name": {
+   "ru": "Девятни",
+   "be": "Дзевятні",
+   "en": "Dzieviatni"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.592781,
+  "lng": 26.410879,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 82,
+    "households": 11,
+    "m": 32,
+    "f": 50
+   }
+  ],
+  "page": true,
+  "alt": "Девятни Дзевятні Dzieviatni Folwark Dziewientnie Dziewientnie",
+  "region": {
+   "ru": "Дуботовская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Дуботаўская воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Dubotaŭskaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "staraja-rudnia-dubotauskaja",
+  "name": {
+   "ru": "Старая Рудня",
+   "be": "Старая Рудня",
+   "en": "Staraja Rudnia"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.622131,
+  "lng": 26.33766,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 26,
+    "households": 4,
+    "m": 10,
+    "f": 16
+   }
+  ],
+  "page": true,
+  "alt": "Старая Рудня Staraja Rudnia Stara Rudnia",
+  "region": {
+   "ru": "Дуботовская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Дуботаўская воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Dubotaŭskaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "dvarysca-dan-rev",
+  "name": {
+   "ru": "Дворище",
+   "be": "Дварышча",
+   "en": "Dvaryšča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 11,
+    "households": 1,
+    "m": 5,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Дворище Дварышча Dvaryšča Dworzyszcze",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "dubalouki-dan-rev",
+  "name": {
+   "ru": "Дуболовки",
+   "be": "Дубалоўкі",
+   "en": "Dubałoŭki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 164,
+    "households": 28,
+    "m": 85,
+    "f": 79
+   }
+  ],
+  "page": true,
+  "alt": "Дуболовки Дубалоўкі Dubałoŭki Dubołowki",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "martyski-dubotauskaja",
+  "name": {
+   "ru": "Мартышки",
+   "be": "Мартышкі",
+   "en": "Martyški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.555439,
+  "lng": 26.50872,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 138,
+    "households": 21,
+    "m": 66,
+    "f": 72
+   }
+  ],
+  "page": true,
+  "alt": "Мартышки Мартышкі Martyški Martyszki",
+  "region": {
+   "ru": "Дуботовская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Дуботаўская воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Dubotaŭskaja volost, Sviancianski district, Vilenskaja governorate"
+  },
+  "nameNow": {
+   "ru": "Берёзы",
+   "be": "Бярозы",
+   "en": "Biarozy"
+  }
+ },
+ {
+  "id": "aviecki-dubotauskaja",
+  "name": {
+   "ru": "Овечки",
+   "be": "Авечкі",
+   "en": "Aviečki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.539051,
+  "lng": 26.453621,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 53,
+    "households": 7,
+    "m": 33,
+    "f": 20
+   }
+  ],
+  "page": true,
+  "alt": "Овечки Авечкі Aviečki Owieczki (?) Folwark Owieczki Owieczki",
+  "region": {
+   "ru": "Дуботовская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Дуботаўская воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Dubotaŭskaja volost, Sviancianski district, Vilenskaja governorate"
+  },
+  "nameNow": {
+   "ru": "Сосновка",
+   "be": "Сасноўка",
+   "en": "Sasnoŭka"
+  }
+ },
+ {
+  "id": "sviatlany-smarhonskaja",
+  "name": {
+   "ru": "Светляны",
+   "be": "Святляны",
+   "en": "Sviatlany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.51725,
+  "lng": 26.389851,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 96,
+    "households": 17,
+    "m": 47,
+    "f": 49
+   }
+  ],
+  "page": true,
+  "alt": "Светляны Святляны Sviatlany Dwór (Swietlany?) Swietlany",
+  "region": {
+   "ru": "Сморгонская волость, Ошмянский уезд, Виленская губерния",
+   "be": "Смаргонская воласць, Ашмянскі павет, Віленская губерня",
+   "en": "Smarhonskaja volost, Ašmianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "rybaki-smarhonskaja",
+  "name": {
+   "ru": "Рыбаки",
+   "be": "Рыбакі",
+   "en": "Rybaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.524787,
+  "lng": 26.406007,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 86,
+    "households": 13,
+    "m": 48,
+    "f": 38
+   }
+  ],
+  "page": true,
+  "alt": "Рыбаки Рыбакі Rybaki",
+  "region": {
+   "ru": "Сморгонская волость, Ошмянский уезд, Виленская губерния",
+   "be": "Смаргонская воласць, Ашмянскі павет, Віленская губерня",
+   "en": "Smarhonskaja volost, Ašmianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "vajnidzieniaty-smarhonskaja",
+  "name": {
+   "ru": "Войниденяты",
+   "be": "Вайнідзеняты",
+   "en": "Vajnidzieniaty"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.520248,
+  "lng": 26.42487,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 189,
+    "households": 31,
+    "m": 100,
+    "f": 89
+   }
+  ],
+  "page": true,
+  "alt": "Войниденяты Вайнідзеняты Vajnidzieniaty Woynidzienięta",
+  "region": {
+   "ru": "Сморгонская волость, Ошмянский уезд, Виленская губерния",
+   "be": "Смаргонская воласць, Ашмянскі павет, Віленская губерня",
+   "en": "Smarhonskaja volost, Ašmianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "carniaty-vajstomskaja",
+  "name": {
+   "ru": "Черняты",
+   "be": "Чарняты",
+   "en": "Čarniaty"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.535,
+  "lng": 26.488354,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 83,
+    "households": 4,
+    "m": 39,
+    "f": 44
+   }
+  ],
+  "page": true,
+  "alt": "Черняты Чарняты Čarniaty Czernięta Folwark Czernięta",
+  "region": {
+   "ru": "Войстомская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Вайстомская воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Vajstomskaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "dubatouka-dubotauskaja",
+  "name": {
+   "ru": "Дубатовка",
+   "be": "Дубатоўка",
+   "en": "Dubatoŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.594501,
+  "lng": 26.50864,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 9,
+    "households": 0,
+    "m": 4,
+    "f": 5
+   }
+  ],
+  "page": true,
+  "alt": "Дубатовка Дубатоўка Dubatoŭka Cerkiew parafialna (wioska Dubatowszczyzna?)",
+  "region": {
+   "ru": "Дуботовская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Дуботаўская воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Dubotaŭskaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "mokryca-zanarockaja",
+  "name": {
+   "ru": "Мокрица",
+   "be": "Мокрыца",
+   "en": "Mokryca"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.794295,
+  "lng": 26.721983,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 129,
+    "households": 18,
+    "m": 71,
+    "f": 58
+   }
+  ],
+  "page": true,
+  "alt": "Мокрица Мокрыца Mokryca Dwór Mokrzyce Mokrzyca",
+  "region": {
+   "ru": "Занарочская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Занароцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Zanarockaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "zalezniki-zanarockaja",
+  "name": {
+   "ru": "Железники",
+   "be": "Жалезнікі",
+   "en": "Žalezniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.794239,
+  "lng": 26.703676,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 90,
+    "households": 8,
+    "m": 40,
+    "f": 50
+   }
+  ],
+  "page": true,
+  "alt": "Железники Жалезнікі Žalezniki Żelezniki",
+  "region": {
+   "ru": "Занарочская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Занароцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Zanarockaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "nanosy-zanarockaja",
+  "name": {
+   "ru": "Наносы",
+   "be": "Наносы",
+   "en": "Nanosy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.862171,
+  "lng": 26.713952,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 33,
+    "households": 5,
+    "m": 16,
+    "f": 17
+   }
+  ],
+  "page": true,
+  "alt": "Наносы Nanosy",
+  "region": {
+   "ru": "Занарочская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Занароцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Zanarockaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "balasy-zanarockaja",
+  "name": {
+   "ru": "Балаши",
+   "be": "Балашы",
+   "en": "Bałašy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.85281,
+  "lng": 26.661213,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 43,
+    "households": 6,
+    "m": 18,
+    "f": 25
+   }
+  ],
+  "page": true,
+  "alt": "Балаши Балашы Bałašy Bałasze",
+  "region": {
+   "ru": "Занарочская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Занароцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Zanarockaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "baravyja-zanarockaja",
+  "name": {
+   "ru": "Боровые",
+   "be": "Баравыя",
+   "en": "Baravyja"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.851676,
+  "lng": 26.703437,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 21,
+    "households": 3,
+    "m": 11,
+    "f": 10
+   }
+  ],
+  "page": true,
+  "alt": "Боровые Баравыя Baravyja Borowe z Ściepieniewem",
+  "region": {
+   "ru": "Занарочская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Занароцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Zanarockaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "pronki-zanarockaja",
+  "name": {
+   "ru": "Проньки",
+   "be": "Пронькі",
+   "en": "Prońki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.818915,
+  "lng": 26.699928,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 117,
+    "households": 20,
+    "m": 57,
+    "f": 60
+   }
+  ],
+  "page": true,
+  "alt": "Проньки Пронькі Prońki",
+  "region": {
+   "ru": "Занарочская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Занароцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Zanarockaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "blizniki-dan-rev",
+  "name": {
+   "ru": "Близники",
+   "be": "Блізнікі",
+   "en": "Blizniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 72,
+    "households": 8,
+    "m": 33,
+    "f": 39
+   }
+  ],
+  "page": true,
+  "alt": "Близники Блізнікі Blizniki Bliźnik (plebania cerkwi) Bliźniki",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kabylnik-kabylnickaja",
+  "name": {
+   "ru": "Кобыльник",
+   "be": "Кабыльнік",
+   "en": "Kabylnik"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.937166,
+  "lng": 26.689747,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 329,
+    "households": 36,
+    "m": 174,
+    "f": 155
+   }
+  ],
+  "page": true,
+  "alt": "Кобыльник Кабыльнік Kabylnik Folwark Kobylnik Kobylnik Plebania Kobylnicka Szpital Kobylnicki Wioska Plebańska przy Plebanii w Kobylniku",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  },
+  "nameNow": {
+   "ru": "Нарочь",
+   "be": "Нарач",
+   "en": "Narač"
+  }
+ },
+ {
+  "id": "hurliki-dan-rev",
+  "name": {
+   "ru": "Гурлики",
+   "be": "Гурлікі",
+   "en": "Hurliki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 20,
+    "households": 3,
+    "m": 10,
+    "f": 10
+   }
+  ],
+  "page": true,
+  "alt": "Гурлики Гурлікі Hurliki",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "sermiez-dan-rev",
+  "name": {
+   "ru": "Шермез (?)",
+   "be": "Шэрмез (?)",
+   "en": "Šermiez (?)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 34,
+    "households": 5,
+    "m": 18,
+    "f": 16
+   }
+  ],
+  "page": true,
+  "alt": "Шермез (?) Шэрмез (?) Šermiez (?) Szermez (?)",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "abramy-zanarockaja",
+  "name": {
+   "ru": "Абрамы",
+   "be": "Абрамы",
+   "en": "Abramy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.85825,
+  "lng": 26.63575,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 34,
+    "households": 4,
+    "m": 14,
+    "f": 20
+   }
+  ],
+  "page": true,
+  "alt": "Абрамы Abramy",
+  "region": {
+   "ru": "Занарочская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Занароцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Zanarockaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "rydupla-kabylnickaja",
+  "name": {
+   "ru": "Ридупля",
+   "be": "Рыдупля",
+   "en": "Rydupla"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.89267,
+  "lng": 26.57885,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 17,
+    "households": 2,
+    "m": 7,
+    "f": 10
+   }
+  ],
+  "page": true,
+  "alt": "Ридупля Рыдупля Rydupla Rudupie (?)",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "mielniki-kabylnickaja",
+  "name": {
+   "ru": "Мельники",
+   "be": "Мельнікі",
+   "en": "Mielniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.92129,
+  "lng": 26.633277,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 44,
+    "households": 6,
+    "m": 22,
+    "f": 22
+   }
+  ],
+  "page": true,
+  "alt": "Мельники Мельнікі Mielniki",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kutazin-dan-rev",
+  "name": {
+   "ru": "Кутазин (?)",
+   "be": "Кутазін (?)",
+   "en": "Kutazin (?)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 4,
+    "households": 1,
+    "m": 3,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Кутазин (?) Кутазін (?) Kutazin (?)",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "loscie-dan-rev",
+  "name": {
+   "ru": "Лостье (?)",
+   "be": "Лосце (?)",
+   "en": "Łoscie (?)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 30,
+    "households": 4,
+    "m": 16,
+    "f": 14
+   }
+  ],
+  "page": true,
+  "alt": "Лостье (?) Лосце (?) Łoscie (?) Łoście (?)",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "svaksty-kabylnickaja",
+  "name": {
+   "ru": "Швакшты",
+   "be": "Швакшты",
+   "en": "Švakšty"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.958148,
+  "lng": 26.647753,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 78,
+    "households": 10,
+    "m": 41,
+    "f": 37
+   }
+  ],
+  "page": true,
+  "alt": "Швакшты Švakšty Szwakszty (?)",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "hrybauscyna-dan-rev",
+  "name": {
+   "ru": "Грибовщина",
+   "be": "Грыбаўшчына",
+   "en": "Hrybaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 19,
+    "households": 3,
+    "m": 9,
+    "f": 10
+   }
+  ],
+  "page": true,
+  "alt": "Грибовщина Грыбаўшчына Hrybaŭščyna Grzybowszczyzna",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "cechi-kabylnickaja",
+  "name": {
+   "ru": "Чехи",
+   "be": "Чэхі",
+   "en": "Čechi"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.964257,
+  "lng": 26.680883,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 57,
+    "households": 9,
+    "m": 31,
+    "f": 26
+   }
+  ],
+  "page": true,
+  "alt": "Чехи Чэхі Čechi Czechi",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "maciasy-dan-rev",
+  "name": {
+   "ru": "Мацясы",
+   "be": "Мацясы",
+   "en": "Maciasy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 53,
+    "households": 9,
+    "m": 25,
+    "f": 28
+   }
+  ],
+  "page": true,
+  "alt": "Мацясы Maciasy",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "bahusouscyna-dan-rev",
+  "name": {
+   "ru": "Богушовщина",
+   "be": "Багушоўшчына",
+   "en": "Bahušoŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 8,
+    "households": 1,
+    "m": 3,
+    "f": 5
+   }
+  ],
+  "page": true,
+  "alt": "Богушовщина Багушоўшчына Bahušoŭščyna Bohuszowszczyzna",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "muniski-dan-rev",
+  "name": {
+   "ru": "Мунишки (?)",
+   "be": "Мунішкі (?)",
+   "en": "Muniški (?)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 32,
+    "households": 5,
+    "m": 19,
+    "f": 13
+   }
+  ],
+  "page": true,
+  "alt": "Мунишки (?) Мунішкі (?) Muniški (?) Muniszki (?)",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "rusaliski-kabylnickaja",
+  "name": {
+   "ru": "Русалишки",
+   "be": "Русалішкі",
+   "en": "Rusališki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.026101,
+  "lng": 26.678532,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 8,
+    "households": 1,
+    "m": 6,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Русалишки Русалішкі Rusališki Rusaliszki (?)",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "luki-dan-rev",
+  "name": {
+   "ru": "Луки (?)",
+   "be": "Лукі (?)",
+   "en": "Łuki (?)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 35,
+    "households": 5,
+    "m": 22,
+    "f": 13
+   }
+  ],
+  "page": true,
+  "alt": "Луки (?) Лукі (?) Łuki (?)",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "michali-kabylnickaja",
+  "name": {
+   "ru": "Михали",
+   "be": "Міхалі",
+   "en": "Michali"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.000309,
+  "lng": 26.826775,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 69,
+    "households": 8,
+    "m": 32,
+    "f": 37
+   }
+  ],
+  "page": true,
+  "alt": "Михали Міхалі Michali Michale",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "duboni-dan-rev",
+  "name": {
+   "ru": "Дубони",
+   "be": "Дубоні",
+   "en": "Duboni"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 38,
+    "households": 6,
+    "m": 19,
+    "f": 19
+   }
+  ],
+  "page": true,
+  "alt": "Дубони Дубоні Duboni Dubonie",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kazly-kabylnickaja",
+  "name": {
+   "ru": "Козлы",
+   "be": "Казлы",
+   "en": "Kazły"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.992072,
+  "lng": 26.752487,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 61,
+    "households": 8,
+    "m": 31,
+    "f": 30
+   }
+  ],
+  "page": true,
+  "alt": "Козлы Казлы Kazły Kozły",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kryvanosy-kabylnickaja",
+  "name": {
+   "ru": "Кривоносы",
+   "be": "Крываносы",
+   "en": "Kryvanosy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.802,
+  "lng": 26.35248,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 13,
+    "households": 2,
+    "m": 5,
+    "f": 8
+   }
+  ],
+  "page": true,
+  "alt": "Кривоносы Крываносы Kryvanosy Krzywonosy",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "skakuny-kabylnickaja",
+  "name": {
+   "ru": "Скакуны",
+   "be": "Скакуны",
+   "en": "Skakuny"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.97335,
+  "lng": 26.742467,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 14,
+    "households": 2,
+    "m": 6,
+    "f": 8
+   }
+  ],
+  "page": true,
+  "alt": "Скакуны Skakuny Skakuny (?)/Skałkuny (?)",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "humienniki-kabylnickaja",
+  "name": {
+   "ru": "Гуменники",
+   "be": "Гуменнікі",
+   "en": "Humienniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.973099,
+  "lng": 26.711294,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 103,
+    "households": 14,
+    "m": 49,
+    "f": 54
+   }
+  ],
+  "page": true,
+  "alt": "Гуменники Гуменнікі Humienniki",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "rudasany-kabylnickaja",
+  "name": {
+   "ru": "Рудошаны",
+   "be": "Рудашаны",
+   "en": "Rudašany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.972973,
+  "lng": 26.639359,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 96,
+    "households": 10,
+    "m": 43,
+    "f": 53
+   }
+  ],
+  "page": true,
+  "alt": "Рудошаны Рудашаны Rudašany Folwark Rudoszany Rudoszany",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "jejny-kabylnickaja",
+  "name": {
+   "ru": "Ейны",
+   "be": "Ейны",
+   "en": "Jejny"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.989739,
+  "lng": 26.623866,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 91,
+    "households": 11,
+    "m": 46,
+    "f": 45
+   }
+  ],
+  "page": true,
+  "alt": "Ейны Jejny Jeyny",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "zary-kabylnickaja",
+  "name": {
+   "ru": "Жары",
+   "be": "Жары",
+   "en": "Žary"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.978672,
+  "lng": 26.701017,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 8,
+    "households": 0,
+    "m": 5,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Жары Žary Folwark Żary (?)",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "viarenki-kabylnickaja",
+  "name": {
+   "ru": "Вереньки",
+   "be": "Вярэнькі",
+   "en": "Viareńki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.995627,
+  "lng": 26.749906,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 83,
+    "households": 11,
+    "m": 42,
+    "f": 41
+   }
+  ],
+  "page": true,
+  "alt": "Вереньки Вярэнькі Viareńki Wiereńki (?)",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "falevicy-kabylnickaja",
+  "name": {
+   "ru": "Фалевичи",
+   "be": "Фалевічы",
+   "en": "Falevičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.022618,
+  "lng": 26.755595,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 49,
+    "households": 6,
+    "m": 23,
+    "f": 26
+   }
+  ],
+  "page": true,
+  "alt": "Фалевичи Фалевічы Falevičy Falewicze (?)",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "lapincy-kabylnickaja",
+  "name": {
+   "ru": "Лапинцы",
+   "be": "Лапінцы",
+   "en": "Łapincy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.009754,
+  "lng": 26.704863,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 54,
+    "households": 5,
+    "m": 33,
+    "f": 21
+   }
+  ],
+  "page": true,
+  "alt": "Лапинцы Лапінцы Łapincy Folwark Łapince (?) Łapincowo (?)",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "hiejbauscyna-dan-rev",
+  "name": {
+   "ru": "Гейбовщина",
+   "be": "Гейбаўшчына",
+   "en": "Hiejbaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 29,
+    "households": 4,
+    "m": 17,
+    "f": 12
+   }
+  ],
+  "page": true,
+  "alt": "Гейбовщина Гейбаўшчына Hiejbaŭščyna Heybowszczyzna",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "cacviorc-dan-rev",
+  "name": {
+   "ru": "Четверть (?)",
+   "be": "Чацвёрць (?)",
+   "en": "Čacviorć (?)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 10,
+    "households": 0,
+    "m": 5,
+    "f": 5
+   }
+  ],
+  "page": true,
+  "alt": "Четверть (?) Чацвёрць (?) Čacviorć (?) Folwark Czecwierć (?) Folwark Czecwierci (?)",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "padalany-kabylnickaja",
+  "name": {
+   "ru": "Подоляны",
+   "be": "Падаляны",
+   "en": "Padalany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.020311,
+  "lng": 26.784873,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 33,
+    "households": 5,
+    "m": 14,
+    "f": 19
+   }
+  ],
+  "page": true,
+  "alt": "Подоляны Падаляны Padalany Podolany",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kiamsy-kabylnickaja",
+  "name": {
+   "ru": "Кемсы",
+   "be": "Кямсы",
+   "en": "Kiamsy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.998468,
+  "lng": 26.808381,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 42,
+    "households": 7,
+    "m": 20,
+    "f": 22
+   }
+  ],
+  "page": true,
+  "alt": "Кемсы Кямсы Kiamsy Kiemsy (?)",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "buturlouscyna-dan-rev",
+  "name": {
+   "ru": "Бутурловщина (?)",
+   "be": "Бутурлоўшчына (?)",
+   "en": "Buturłoŭščyna (?)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 10,
+    "households": 2,
+    "m": 6,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Бутурловщина (?) Бутурлоўшчына (?) Buturłoŭščyna (?) Buturłowszczyzna (?)",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "bajavincy-dan-rev",
+  "name": {
+   "ru": "Боевинцы (?)",
+   "be": "Баявінцы (?)",
+   "en": "Bajavincy (?)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 26,
+    "households": 4,
+    "m": 12,
+    "f": 14
+   }
+  ],
+  "page": true,
+  "alt": "Боевинцы (?) Баявінцы (?) Bajavincy (?) Boewinięce (?)",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "jaskavicy-kabylnickaja",
+  "name": {
+   "ru": "Яськовичи",
+   "be": "Яськавічы",
+   "en": "Jaśkavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.972354,
+  "lng": 26.777491,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 20,
+    "households": 4,
+    "m": 12,
+    "f": 8
+   }
+  ],
+  "page": true,
+  "alt": "Яськовичи Яськавічы Jaśkavičy Jaśkowicze",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kurmicy-dan-rev",
+  "name": {
+   "ru": "Курмичи",
+   "be": "Курмічы",
+   "en": "Kurmičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 8,
+    "households": 0,
+    "m": 4,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Курмичи Курмічы Kurmičy Folwark Kurmicze",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "syski-kabylnickaja",
+  "name": {
+   "ru": "Шишки",
+   "be": "Шышкі",
+   "en": "Šyški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.949713,
+  "lng": 26.763673,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 35,
+    "households": 6,
+    "m": 13,
+    "f": 22
+   }
+  ],
+  "page": true,
+  "alt": "Шишки Шышкі Šyški Szyszki",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "pleciasy-kabylnickaja",
+  "name": {
+   "ru": "Плетяши",
+   "be": "Плецяшы",
+   "en": "Pleciašy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.941757,
+  "lng": 26.744049,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 38,
+    "households": 8,
+    "m": 15,
+    "f": 23
+   }
+  ],
+  "page": true,
+  "alt": "Плетяши Плецяшы Pleciašy Pleciesze",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "moucanava-dan-rev",
+  "name": {
+   "ru": "Мовчаново",
+   "be": "Моўчанава",
+   "en": "Moŭčanava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 16,
+    "households": 2,
+    "m": 7,
+    "f": 9
+   }
+  ],
+  "page": true,
+  "alt": "Мовчаново Моўчанава Moŭčanava Mowczanowo",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "piscy-dan-rev",
+  "name": {
+   "ru": "Пищи",
+   "be": "Пішчы",
+   "en": "Piščy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 26,
+    "households": 4,
+    "m": 12,
+    "f": 14
+   }
+  ],
+  "page": true,
+  "alt": "Пищи Пішчы Piščy Piszcze",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "mikrasy-kabylnickaja",
+  "name": {
+   "ru": "Никраши",
+   "be": "Мікрашы",
+   "en": "Mikrašy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.947512,
+  "lng": 26.805844,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 30,
+    "households": 6,
+    "m": 16,
+    "f": 14
+   }
+  ],
+  "page": true,
+  "alt": "Никраши Мікрашы Mikrašy Nikrasze",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "piaconki-kabylnickaja",
+  "name": {
+   "ru": "Печёнки",
+   "be": "Пячонкі",
+   "en": "Piačonki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.914704,
+  "lng": 26.812986,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 19,
+    "households": 3,
+    "m": 8,
+    "f": 11
+   }
+  ],
+  "page": true,
+  "alt": "Печёнки Пячонкі Piačonki Pieczonki",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "susciki-dan-rev",
+  "name": {
+   "ru": "Шусцики",
+   "be": "Шусцікі",
+   "en": "Šusciki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 27,
+    "households": 5,
+    "m": 14,
+    "f": 13
+   }
+  ],
+  "page": true,
+  "alt": "Шусцики Шусцікі Šusciki Szuściki",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "chamiejki-dan-rev",
+  "name": {
+   "ru": "Хомейки",
+   "be": "Хамейкі",
+   "en": "Chamiejki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 48,
+    "households": 8,
+    "m": 23,
+    "f": 25
+   }
+  ],
+  "page": true,
+  "alt": "Хомейки Хамейкі Chamiejki Chomieyki",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "stuki-dan-rev",
+  "name": {
+   "ru": "Стуки",
+   "be": "Стукі",
+   "en": "Stuki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 15,
+    "households": 3,
+    "m": 8,
+    "f": 7
+   }
+  ],
+  "page": true,
+  "alt": "Стуки Стукі Stuki",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kaziniec-dan-rev",
+  "name": {
+   "ru": "Козинец",
+   "be": "Казінец",
+   "en": "Kaziniec"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 8,
+    "households": 1,
+    "m": 4,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Козинец Казінец Kaziniec Folwark Koziniec",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "karabany-zanarockaja",
+  "name": {
+   "ru": "Карабаны",
+   "be": "Карабаны",
+   "en": "Karabany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.79748,
+  "lng": 26.641271,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 61,
+    "households": 11,
+    "m": 30,
+    "f": 31
+   }
+  ],
+  "page": true,
+  "alt": "Карабаны Karabany",
+  "region": {
+   "ru": "Занарочская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Занароцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Zanarockaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "sidaravicy-zanarockaja",
+  "name": {
+   "ru": "Сидоровичи",
+   "be": "Сідаравічы",
+   "en": "Sidaravičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.792211,
+  "lng": 26.683521,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 45,
+    "households": 8,
+    "m": 21,
+    "f": 24
+   }
+  ],
+  "page": true,
+  "alt": "Сидоровичи Сідаравічы Sidaravičy Sidorowicze",
+  "region": {
+   "ru": "Занарочская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Занароцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Zanarockaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "niastuc-dan-rev",
+  "name": {
+   "ru": "Нестуч (?)",
+   "be": "Нястуч (?)",
+   "en": "Niastuč (?)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 8,
+    "households": 1,
+    "m": 3,
+    "f": 5
+   }
+  ],
+  "page": true,
+  "alt": "Нестуч (?) Нястуч (?) Niastuč (?) Niestucz (?)",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kraski-kabylnickaja",
+  "name": {
+   "ru": "Краски",
+   "be": "Краскі",
+   "en": "Kraski"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.96803,
+  "lng": 26.729712,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 70,
+    "households": 7,
+    "m": 36,
+    "f": 34
+   }
+  ],
+  "page": true,
+  "alt": "Краски Краскі Kraski",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "lencauscyna-dan-rev",
+  "name": {
+   "ru": "Ленчевщина",
+   "be": "Ленчаўшчына",
+   "en": "Lenčaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 13,
+    "households": 1,
+    "m": 6,
+    "f": 7
+   }
+  ],
+  "page": true,
+  "alt": "Ленчевщина Ленчаўшчына Lenčaŭščyna Zaścianek Lenczewszczyzna",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "svirany-kabylnickaja",
+  "name": {
+   "ru": "Свираны",
+   "be": "Свіраны",
+   "en": "Svirany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.999558,
+  "lng": 26.655267,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 185,
+    "households": 28,
+    "m": 89,
+    "f": 96
+   }
+  ],
+  "page": true,
+  "alt": "Свираны Свіраны Svirany Swirany",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "niuje-kabylnickaja",
+  "name": {
+   "ru": "Нивье",
+   "be": "Ніўе",
+   "en": "Niŭje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.87923,
+  "lng": 26.340773,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 20,
+    "households": 4,
+    "m": 9,
+    "f": 11
+   }
+  ],
+  "page": true,
+  "alt": "Нивье Ніўе Niŭje Niwia (?)",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "siamionauscyna-dan-rev",
+  "name": {
+   "ru": "Семёновщина (?)",
+   "be": "Сямёнаўшчына (?)",
+   "en": "Siamionaŭščyna (?)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 31,
+    "households": 4,
+    "m": 15,
+    "f": 16
+   }
+  ],
+  "page": true,
+  "alt": "Семёновщина (?) Сямёнаўшчына (?) Siamionaŭščyna (?) Siemienowszczyzna (?)",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "maracy-kabylnickaja",
+  "name": {
+   "ru": "Марачи",
+   "be": "Марачы",
+   "en": "Maračy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.989728,
+  "lng": 26.595087,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 17,
+    "households": 1,
+    "m": 12,
+    "f": 5
+   }
+  ],
+  "page": true,
+  "alt": "Марачи Марачы Maračy Folwark Maracze",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "jaskaldouscyna-dan-rev",
+  "name": {
+   "ru": "Ясколдовщина (?)",
+   "be": "Яскалдоўшчына (?)",
+   "en": "Jaskałdoŭščyna (?)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 12,
+    "households": 0,
+    "m": 4,
+    "f": 8
+   }
+  ],
+  "page": true,
+  "alt": "Ясколдовщина (?) Яскалдоўшчына (?) Jaskałdoŭščyna (?) Folwark Jaskułdowszczyzna (?)",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "ciunse-dan-rev",
+  "name": {
+   "ru": "Цюнше (?)",
+   "be": "Цюншэ (?)",
+   "en": "Ciunše (?)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 82,
+    "households": 12,
+    "m": 43,
+    "f": 39
+   }
+  ],
+  "page": true,
+  "alt": "Цюнше (?) Цюншэ (?) Ciunše (?) Ciunsze (?) z Zaściankiem Szumiele",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "sumieli-kabylnickaja",
+  "name": {
+   "ru": "Шумели",
+   "be": "Шумелі",
+   "en": "Šumieli"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.948483,
+  "lng": 26.6028,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 13,
+    "households": 1,
+    "m": 6,
+    "f": 7
+   }
+  ],
+  "page": true,
+  "alt": "Шумели Шумелі Šumieli Zaścianek Szumiele",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "cierluki-kabylnickaja",
+  "name": {
+   "ru": "Терлюки",
+   "be": "Церлюкі",
+   "en": "Cierluki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.967544,
+  "lng": 26.666233,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 48,
+    "households": 7,
+    "m": 27,
+    "f": 21
+   }
+  ],
+  "page": true,
+  "alt": "Терлюки Церлюкі Cierluki Ciorluki",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "karaleuscyna-dan-rev",
+  "name": {
+   "ru": "Королевщина",
+   "be": "Каралеўшчына",
+   "en": "Karaleŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 7,
+    "households": 1,
+    "m": 3,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Королевщина Каралеўшчына Karaleŭščyna Zaścianek Krołowszczyzna",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kaviazycy-dan-rev",
+  "name": {
+   "ru": "Ковяжицы",
+   "be": "Кавяжыцы",
+   "en": "Kaviažycy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 7,
+    "households": 1,
+    "m": 5,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Ковяжицы Кавяжыцы Kaviažycy Kowiażyce",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "jasieva-kabylnickaja",
+  "name": {
+   "ru": "Ясево",
+   "be": "Ясева",
+   "en": "Jasieva"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.993292,
+  "lng": 26.737107,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 10,
+    "households": 0,
+    "m": 7,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Ясево Ясева Jasieva Dwór Jasiew",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "biadunki-kabylnickaja",
+  "name": {
+   "ru": "Бедунки",
+   "be": "Бядункі",
+   "en": "Biadunki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.984524,
+  "lng": 26.679264,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 60,
+    "households": 11,
+    "m": 29,
+    "f": 31
+   }
+  ],
+  "page": true,
+  "alt": "Бедунки Бядункі Biadunki Biedunki",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "alseuskija-kabylnickaja",
+  "name": {
+   "ru": "Ольшевские",
+   "be": "Альшэўскія",
+   "en": "Alšeŭskija"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.989659,
+  "lng": 26.690789,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 30,
+    "households": 4,
+    "m": 19,
+    "f": 11
+   }
+  ],
+  "page": true,
+  "alt": "Ольшевские Альшэўскія Alšeŭskija Olszewskie",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "jakavicy-kabylnickaja",
+  "name": {
+   "ru": "Яковичи",
+   "be": "Якавічы",
+   "en": "Jakavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.991444,
+  "lng": 26.706506,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 50,
+    "households": 8,
+    "m": 25,
+    "f": 25
+   }
+  ],
+  "page": true,
+  "alt": "Яковичи Якавічы Jakavičy Jakowicze",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "daski-malyja-kabylnickaja",
+  "name": {
+   "ru": "Дашки Малые",
+   "be": "Дашкі Малыя",
+   "en": "Daški Małyja"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.997766,
+  "lng": 26.685312,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 24,
+    "households": 5,
+    "m": 9,
+    "f": 15
+   }
+  ],
+  "page": true,
+  "alt": "Дашки Малые Дашкі Малыя Daški Małyja Daszki Małe",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "daski-vialikija-kabylnickaja",
+  "name": {
+   "ru": "Дашки Большие",
+   "be": "Дашкі Вялікія",
+   "en": "Daški Vialikija"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.001475,
+  "lng": 26.715414,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 46,
+    "households": 8,
+    "m": 28,
+    "f": 18
+   }
+  ],
+  "page": true,
+  "alt": "Дашки Большие Дашкі Вялікія Daški Vialikija Daszki Wielkie",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "juskauscyna-kabylnickaja",
+  "name": {
+   "ru": "Юшковщина",
+   "be": "Юшкаўшчына",
+   "en": "Juškaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.021294,
+  "lng": 26.764265,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 24,
+    "households": 3,
+    "m": 12,
+    "f": 12
+   }
+  ],
+  "page": true,
+  "alt": "Юшковщина Юшкаўшчына Juškaŭščyna Juszkowszczyzna",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kojry-kabylnickaja",
+  "name": {
+   "ru": "Койры",
+   "be": "Койры",
+   "en": "Kojry"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.01335,
+  "lng": 26.75609,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 31,
+    "households": 4,
+    "m": 15,
+    "f": 16
+   }
+  ],
+  "page": true,
+  "alt": "Койры Kojry Koyry",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "skuraty-kabylnickaja",
+  "name": {
+   "ru": "Скураты",
+   "be": "Скураты",
+   "en": "Skuraty"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.012726,
+  "lng": 26.765663,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 25,
+    "households": 3,
+    "m": 13,
+    "f": 12
+   }
+  ],
+  "page": true,
+  "alt": "Скураты Skuraty",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "orsy-dan-rev",
+  "name": {
+   "ru": "Орсы",
+   "be": "Орсы",
+   "en": "Orsy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 65,
+    "households": 9,
+    "m": 32,
+    "f": 33
+   }
+  ],
+  "page": true,
+  "alt": "Орсы Orsy",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "adojeucy-dan-rev",
+  "name": {
+   "ru": "Одоевцы",
+   "be": "Адоеўцы",
+   "en": "Adojeŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 21,
+    "households": 3,
+    "m": 12,
+    "f": 9
+   }
+  ],
+  "page": true,
+  "alt": "Одоевцы Адоеўцы Adojeŭcy Odoiowce",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "chvascou-dan-rev",
+  "name": {
+   "ru": "Хвощов",
+   "be": "Хвашчоў",
+   "en": "Chvaščoŭ"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 33,
+    "households": 5,
+    "m": 17,
+    "f": 16
+   }
+  ],
+  "page": true,
+  "alt": "Хвощов Хвашчоў Chvaščoŭ Chwoszczow",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "siuscyna-dan-rev",
+  "name": {
+   "ru": "Сивщина",
+   "be": "Сіўшчына",
+   "en": "Siŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 23,
+    "households": 3,
+    "m": 10,
+    "f": 13
+   }
+  ],
+  "page": true,
+  "alt": "Сивщина Сіўшчына Siŭščyna Siwszczyzna",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kusieuscyna-kabylnickaja",
+  "name": {
+   "ru": "Кусевщина",
+   "be": "Кусеўшчына",
+   "en": "Kusieŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.92955,
+  "lng": 26.717295,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 30,
+    "households": 4,
+    "m": 16,
+    "f": 14
+   }
+  ],
+  "page": true,
+  "alt": "Кусевщина Кусеўшчына Kusieŭščyna Kusiewszczyzna",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kupa-kabylnickaja",
+  "name": {
+   "ru": "Купа",
+   "be": "Купа",
+   "en": "Kupa"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.91027,
+  "lng": 26.70691,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 76,
+    "households": 14,
+    "m": 43,
+    "f": 33
+   }
+  ],
+  "page": true,
+  "alt": "Купа Kupa",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  },
+  "nameNow": {
+   "ru": "Нарочь",
+   "be": "Нарач",
+   "en": "Narač"
+  }
+ },
+ {
+  "id": "zialonki-kabylnickaja",
+  "name": {
+   "ru": "Зелёнки",
+   "be": "Зялёнкі",
+   "en": "Zialonki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.926367,
+  "lng": 26.756327,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 58,
+    "households": 9,
+    "m": 34,
+    "f": 24
+   }
+  ],
+  "page": true,
+  "alt": "Зелёнки Зялёнкі Zialonki Zielonki",
+  "region": {
+   "ru": "Кобыльникская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Кабыльніцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Kabylnickaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "carouki-dan-rev",
+  "name": {
+   "ru": "Чаровки",
+   "be": "Чароўкі",
+   "en": "Čaroŭki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 82,
+    "households": 10,
+    "m": 40,
+    "f": 42
+   }
+  ],
+  "page": true,
+  "alt": "Чаровки Чароўкі Čaroŭki Czarowki",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "cuchi-dan-rev",
+  "name": {
+   "ru": "Цухи (?)",
+   "be": "Цухі (?)",
+   "en": "Cuchi (?)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 11,
+    "households": 2,
+    "m": 6,
+    "f": 5
+   }
+  ],
+  "page": true,
+  "alt": "Цухи (?) Цухі (?) Cuchi (?)",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "pamossa-zanarockaja",
+  "name": {
+   "ru": "Помошье",
+   "be": "Памошша",
+   "en": "Pamošša"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.816631,
+  "lng": 26.65258,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 105,
+    "households": 15,
+    "m": 56,
+    "f": 49
+   }
+  ],
+  "page": true,
+  "alt": "Помошье Памошша Pamošša Folwark Pomosze Pomosza",
+  "region": {
+   "ru": "Занарочская волость, Свенцянский уезд, Виленская губерния",
+   "be": "Занароцкая воласць, Свянцянскі павет, Віленская губерня",
+   "en": "Zanarockaja volost, Sviancianski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "bajaryny-dan-rev",
+  "name": {
+   "ru": "Боярыны (Помошье)",
+   "be": "Баярыны (Памошша)",
+   "en": "Bajaryny (Pamošša)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dan-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 129,
+    "households": 21,
+    "m": 59,
+    "f": 70
+   }
+  ],
+  "page": true,
+  "alt": "Боярыны (Помошье) Баярыны (Памошша) Bajaryny (Pamošša) Pomosze Niedziełata (?) Bojarzyny",
+  "region": {
+   "ru": "Свенцянский уезд, Виленская губерния",
+   "be": "Свянцянскі павет, Віленская губерня",
+   "en": "Sviancianski district, Vilenskaja governorate"
   }
  }
 ]

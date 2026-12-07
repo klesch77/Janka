@@ -1,0 +1,1115 @@
+{
+ "_": "Ревизские сказки 1795, Завилейский повет: Данюшевская парафия и часть Кобыльникской (LVIA 515-15-41), одно дело = один документ (решение Артёма 07.12.2026). Места сверены tools/najti_mesto.py; без osm — место без точки («название-документ»).",
+ "key": "dan-rev",
+ "prefix": "DAN",
+ "year": 1795,
+ "volost": "kabylnickaja",
+ "prevYear": null,
+ "places": [
+  {
+   "id": "daniusava-dubotauskaja",
+   "ru": "Данюшево",
+   "be": "Данюшава",
+   "as": [
+    "Dwór Daniuszew",
+    "Daniuszewo"
+   ],
+   "osm": "242997905",
+   "volost": "dubotauskaja"
+  },
+  {
+   "id": "vuhlany-vajstomskaja",
+   "ru": "Угляны",
+   "be": "Вугляны",
+   "as": [
+    "Uhlany"
+   ],
+   "osm": "242999558",
+   "volost": "vajstomskaja"
+  },
+  {
+   "id": "markoucy-dubotauskaja",
+   "ru": "Марковцы",
+   "be": "Маркоўцы",
+   "as": [
+    "Markowce"
+   ],
+   "osm": "242998854",
+   "volost": "dubotauskaja"
+  },
+  {
+   "id": "novaja-rudnia-dubotauskaja",
+   "ru": "Новая Рудня",
+   "be": "Новая Рудня",
+   "as": [
+    "Nowa Rudnia"
+   ],
+   "osm": "242998851",
+   "volost": "dubotauskaja"
+  },
+  {
+   "id": "zabloccie-dubotauskaja",
+   "ru": "Заблотье",
+   "be": "Заблоцце",
+   "as": [
+    "Zabłocie"
+   ],
+   "osm": "242997917",
+   "volost": "dubotauskaja"
+  },
+  {
+   "id": "harydzieniaty-dubotauskaja",
+   "ru": "Гориденяты",
+   "be": "Гарыдзеняты",
+   "as": [
+    "Horydzienienta(?)"
+   ],
+   "osm": "242997908",
+   "volost": "dubotauskaja",
+   "q": true
+  },
+  {
+   "id": "kazianiaty-dubotauskaja",
+   "ru": "Козеняты",
+   "be": "Казяняты",
+   "as": [
+    "Kozienienta",
+    "Folwark Kozienienta"
+   ],
+   "osm": "242997854",
+   "volost": "dubotauskaja"
+  },
+  {
+   "id": "dzieviatni-dubotauskaja",
+   "ru": "Девятни",
+   "be": "Дзевятні",
+   "as": [
+    "Folwark Dziewientnie",
+    "Dziewientnie"
+   ],
+   "osm": "242997883",
+   "volost": "dubotauskaja"
+  },
+  {
+   "id": "staraja-rudnia-dubotauskaja",
+   "ru": "Старая Рудня",
+   "be": "Старая Рудня",
+   "as": [
+    "Stara Rudnia"
+   ],
+   "osm": "242998877",
+   "volost": "dubotauskaja"
+  },
+  {
+   "id": "dvarysca-dan-rev",
+   "ru": "Дворище",
+   "be": "Дварышча",
+   "as": [
+    "Dworzyszcze"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "dubalouki-dan-rev",
+   "ru": "Дуболовки",
+   "be": "Дубалоўкі",
+   "as": [
+    "Dubołowki"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "martyski-dubotauskaja",
+   "ru": "Мартышки",
+   "be": "Мартышкі",
+   "as": [
+    "Martyszki"
+   ],
+   "osm": "242997902",
+   "volost": "dubotauskaja",
+   "now": [
+    "Берёзы",
+    "Бярозы"
+   ]
+  },
+  {
+   "id": "aviecki-dubotauskaja",
+   "ru": "Овечки",
+   "be": "Авечкі",
+   "as": [
+    "Owieczki (?)",
+    "Folwark Owieczki",
+    "Owieczki"
+   ],
+   "osm": "242997910",
+   "volost": "dubotauskaja",
+   "now": [
+    "Сосновка",
+    "Сасноўка"
+   ]
+  },
+  {
+   "id": "sviatlany-smarhonskaja",
+   "ru": "Светляны",
+   "be": "Святляны",
+   "as": [
+    "Dwór (Swietlany?)",
+    "Swietlany"
+   ],
+   "osm": "242998888",
+   "volost": "smarhonskaja"
+  },
+  {
+   "id": "rybaki-smarhonskaja",
+   "ru": "Рыбаки",
+   "be": "Рыбакі",
+   "as": [
+    "Rybaki"
+   ],
+   "osm": "242998011",
+   "volost": "smarhonskaja"
+  },
+  {
+   "id": "vajnidzieniaty-smarhonskaja",
+   "ru": "Войниденяты",
+   "be": "Вайнідзеняты",
+   "as": [
+    "Woynidzienięta"
+   ],
+   "osm": "242997964",
+   "volost": "smarhonskaja"
+  },
+  {
+   "id": "carniaty-vajstomskaja",
+   "ru": "Черняты",
+   "be": "Чарняты",
+   "as": [
+    "Czernięta",
+    "Folwark Czernięta"
+   ],
+   "osm": "2100570934",
+   "volost": "vajstomskaja"
+  },
+  {
+   "id": "dubatouka-dubotauskaja",
+   "ru": "Дубатовка",
+   "be": "Дубатоўка",
+   "as": [
+    "Cerkiew parafialna (wioska Dubatowszczyzna?)"
+   ],
+   "osm": "242997847",
+   "volost": "dubotauskaja",
+   "q": true
+  },
+  {
+   "id": "mokryca-zanarockaja",
+   "ru": "Мокрица",
+   "be": "Мокрыца",
+   "as": [
+    "Dwór Mokrzyce",
+    "Mokrzyca"
+   ],
+   "osm": "242999745",
+   "volost": "zanarockaja"
+  },
+  {
+   "id": "zalezniki-zanarockaja",
+   "ru": "Железники",
+   "be": "Жалезнікі",
+   "as": [
+    "Żelezniki"
+   ],
+   "osm": "242999761",
+   "volost": "zanarockaja"
+  },
+  {
+   "id": "nanosy-zanarockaja",
+   "ru": "Наносы",
+   "be": "Наносы",
+   "as": [
+    "Nanosy"
+   ],
+   "osm": "242999830",
+   "volost": "zanarockaja"
+  },
+  {
+   "id": "balasy-zanarockaja",
+   "ru": "Балаши",
+   "be": "Балашы",
+   "as": [
+    "Bałasze"
+   ],
+   "osm": "242999828",
+   "volost": "zanarockaja"
+  },
+  {
+   "id": "baravyja-zanarockaja",
+   "ru": "Боровые",
+   "be": "Баравыя",
+   "as": [
+    "Borowe z Ściepieniewem"
+   ],
+   "osm": "4844277453",
+   "volost": "zanarockaja",
+   "q": true
+  },
+  {
+   "id": "pronki-zanarockaja",
+   "ru": "Проньки",
+   "be": "Пронькі",
+   "as": [
+    "Prońki"
+   ],
+   "osm": "242999784",
+   "volost": "zanarockaja"
+  },
+  {
+   "id": "blizniki-dan-rev",
+   "ru": "Близники",
+   "be": "Блізнікі",
+   "as": [
+    "Blizniki",
+    "Bliźnik (plebania cerkwi)",
+    "Bliźniki"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "kabylnik-kabylnickaja",
+   "ru": "Кобыльник",
+   "be": "Кабыльнік",
+   "as": [
+    "Folwark Kobylnik",
+    "Kobylnik",
+    "Plebania Kobylnicka",
+    "Szpital Kobylnicki",
+    "Wioska Plebańska przy Plebanii w Kobylniku"
+   ],
+   "osm": "242999804",
+   "volost": "kabylnickaja",
+   "now": [
+    "Нарочь",
+    "Нарач"
+   ],
+   "kind": "town"
+  },
+  {
+   "id": "hurliki-dan-rev",
+   "ru": "Гурлики",
+   "be": "Гурлікі",
+   "as": [
+    "Hurliki"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "sermiez-dan-rev",
+   "ru": "Шермез (?)",
+   "be": "Шэрмез (?)",
+   "as": [
+    "Szermez (?)"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "abramy-zanarockaja",
+   "ru": "Абрамы",
+   "be": "Абрамы",
+   "as": [
+    "Abramy"
+   ],
+   "osm": "242999811",
+   "volost": "zanarockaja"
+  },
+  {
+   "id": "rydupla-kabylnickaja",
+   "ru": "Ридупля",
+   "be": "Рыдупля",
+   "as": [
+    "Rudupie (?)"
+   ],
+   "osm": "242999813",
+   "volost": "kabylnickaja",
+   "q": true
+  },
+  {
+   "id": "mielniki-kabylnickaja",
+   "ru": "Мельники",
+   "be": "Мельнікі",
+   "as": [
+    "Mielniki"
+   ],
+   "osm": "242999816",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "kutazin-dan-rev",
+   "ru": "Кутазин (?)",
+   "be": "Кутазін (?)",
+   "as": [
+    "Kutazin (?)"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "loscie-dan-rev",
+   "ru": "Лостье (?)",
+   "be": "Лосце (?)",
+   "as": [
+    "Łoście (?)"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "svaksty-kabylnickaja",
+   "ru": "Швакшты",
+   "be": "Швакшты",
+   "as": [
+    "Szwakszty (?)"
+   ],
+   "osm": "242999807",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "hrybauscyna-dan-rev",
+   "ru": "Грибовщина",
+   "be": "Грыбаўшчына",
+   "as": [
+    "Grzybowszczyzna"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "cechi-kabylnickaja",
+   "ru": "Чехи",
+   "be": "Чэхі",
+   "as": [
+    "Czechi"
+   ],
+   "osm": "243004466",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "maciasy-dan-rev",
+   "ru": "Мацясы",
+   "be": "Мацясы",
+   "as": [
+    "Maciasy"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "bahusouscyna-dan-rev",
+   "ru": "Богушовщина",
+   "be": "Багушоўшчына",
+   "as": [
+    "Bohuszowszczyzna"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "muniski-dan-rev",
+   "ru": "Мунишки (?)",
+   "be": "Мунішкі (?)",
+   "as": [
+    "Muniszki (?)"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "rusaliski-kabylnickaja",
+   "ru": "Русалишки",
+   "be": "Русалішкі",
+   "as": [
+    "Rusaliszki (?)"
+   ],
+   "osm": "13798734225",
+   "volost": "kabylnickaja",
+   "q": true
+  },
+  {
+   "id": "luki-dan-rev",
+   "ru": "Луки (?)",
+   "be": "Лукі (?)",
+   "as": [
+    "Łuki (?)"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "michali-kabylnickaja",
+   "ru": "Михали",
+   "be": "Міхалі",
+   "as": [
+    "Michale"
+   ],
+   "osm": "243007420",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "duboni-dan-rev",
+   "ru": "Дубони",
+   "be": "Дубоні",
+   "as": [
+    "Dubonie"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "kazly-kabylnickaja",
+   "ru": "Козлы",
+   "be": "Казлы",
+   "as": [
+    "Kozły"
+   ],
+   "osm": "243007495",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "kryvanosy-kabylnickaja",
+   "ru": "Кривоносы",
+   "be": "Крываносы",
+   "as": [
+    "Krzywonosy"
+   ],
+   "osm": "242998749",
+   "volost": "kabylnickaja",
+   "q": true
+  },
+  {
+   "id": "skakuny-kabylnickaja",
+   "ru": "Скакуны",
+   "be": "Скакуны",
+   "as": [
+    "Skakuny (?)/Skałkuny (?)"
+   ],
+   "osm": "5737801284",
+   "volost": "kabylnickaja",
+   "q": true
+  },
+  {
+   "id": "humienniki-kabylnickaja",
+   "ru": "Гуменники",
+   "be": "Гуменнікі",
+   "as": [
+    "Humienniki"
+   ],
+   "osm": "242999802",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "rudasany-kabylnickaja",
+   "ru": "Рудошаны",
+   "be": "Рудашаны",
+   "as": [
+    "Folwark Rudoszany",
+    "Rudoszany"
+   ],
+   "osm": "242999786",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "jejny-kabylnickaja",
+   "ru": "Ейны",
+   "be": "Ейны",
+   "as": [
+    "Jeyny"
+   ],
+   "osm": "3038600979",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "zary-kabylnickaja",
+   "ru": "Жары",
+   "be": "Жары",
+   "as": [
+    "Folwark Żary (?)"
+   ],
+   "osm": "957891181",
+   "volost": "kabylnickaja",
+   "q": true
+  },
+  {
+   "id": "viarenki-kabylnickaja",
+   "ru": "Вереньки",
+   "be": "Вярэнькі",
+   "as": [
+    "Wiereńki (?)"
+   ],
+   "osm": "243004455",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "falevicy-kabylnickaja",
+   "ru": "Фалевичи",
+   "be": "Фалевічы",
+   "as": [
+    "Falewicze (?)"
+   ],
+   "osm": "243007435",
+   "volost": "kabylnickaja",
+   "q": true
+  },
+  {
+   "id": "lapincy-kabylnickaja",
+   "ru": "Лапинцы",
+   "be": "Лапінцы",
+   "as": [
+    "Folwark Łapince (?)",
+    "Łapincowo (?)"
+   ],
+   "osm": "243004469",
+   "volost": "kabylnickaja",
+   "q": true
+  },
+  {
+   "id": "hiejbauscyna-dan-rev",
+   "ru": "Гейбовщина",
+   "be": "Гейбаўшчына",
+   "as": [
+    "Heybowszczyzna"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "cacviorc-dan-rev",
+   "ru": "Четверть (?)",
+   "be": "Чацвёрць (?)",
+   "as": [
+    "Folwark Czecwierć (?)",
+    "Folwark Czecwierci (?)"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "padalany-kabylnickaja",
+   "ru": "Подоляны",
+   "be": "Падаляны",
+   "as": [
+    "Podolany"
+   ],
+   "osm": "243007408",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "kiamsy-kabylnickaja",
+   "ru": "Кемсы",
+   "be": "Кямсы",
+   "as": [
+    "Kiemsy (?)"
+   ],
+   "osm": "2967144691",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "buturlouscyna-dan-rev",
+   "ru": "Бутурловщина (?)",
+   "be": "Бутурлоўшчына (?)",
+   "as": [
+    "Buturłowszczyzna (?)"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "bajavincy-dan-rev",
+   "ru": "Боевинцы (?)",
+   "be": "Баявінцы (?)",
+   "as": [
+    "Boewinięce (?)"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "jaskavicy-kabylnickaja",
+   "ru": "Яськовичи",
+   "be": "Яськавічы",
+   "as": [
+    "Jaśkowicze"
+   ],
+   "osm": "957891184",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "kurmicy-dan-rev",
+   "ru": "Курмичи",
+   "be": "Курмічы",
+   "as": [
+    "Folwark Kurmicze"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "syski-kabylnickaja",
+   "ru": "Шишки",
+   "be": "Шышкі",
+   "as": [
+    "Szyszki"
+   ],
+   "osm": "243007492",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "pleciasy-kabylnickaja",
+   "ru": "Плетяши",
+   "be": "Плецяшы",
+   "as": [
+    "Pleciesze"
+   ],
+   "osm": "243004482",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "moucanava-dan-rev",
+   "ru": "Мовчаново",
+   "be": "Моўчанава",
+   "as": [
+    "Mowczanowo"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "piscy-dan-rev",
+   "ru": "Пищи",
+   "be": "Пішчы",
+   "as": [
+    "Piszcze"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "mikrasy-kabylnickaja",
+   "ru": "Никраши",
+   "be": "Мікрашы",
+   "as": [
+    "Nikrasze"
+   ],
+   "osm": "243007525",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "piaconki-kabylnickaja",
+   "ru": "Печёнки",
+   "be": "Пячонкі",
+   "as": [
+    "Pieczonki"
+   ],
+   "osm": "243007516",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "susciki-dan-rev",
+   "ru": "Шусцики",
+   "be": "Шусцікі",
+   "as": [
+    "Szuściki"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "chamiejki-dan-rev",
+   "ru": "Хомейки",
+   "be": "Хамейкі",
+   "as": [
+    "Chomieyki"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "stuki-dan-rev",
+   "ru": "Стуки",
+   "be": "Стукі",
+   "as": [
+    "Stuki"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "kaziniec-dan-rev",
+   "ru": "Козинец",
+   "be": "Казінец",
+   "as": [
+    "Folwark Koziniec"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "karabany-zanarockaja",
+   "ru": "Карабаны",
+   "be": "Карабаны",
+   "as": [
+    "Karabany"
+   ],
+   "osm": "242999771",
+   "volost": "zanarockaja"
+  },
+  {
+   "id": "sidaravicy-zanarockaja",
+   "ru": "Сидоровичи",
+   "be": "Сідаравічы",
+   "as": [
+    "Sidorowicze"
+   ],
+   "osm": "242999774",
+   "volost": "zanarockaja"
+  },
+  {
+   "id": "niastuc-dan-rev",
+   "ru": "Нестуч (?)",
+   "be": "Нястуч (?)",
+   "as": [
+    "Niestucz (?)"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "kraski-kabylnickaja",
+   "ru": "Краски",
+   "be": "Краскі",
+   "as": [
+    "Kraski"
+   ],
+   "osm": "243004485",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "lencauscyna-dan-rev",
+   "ru": "Ленчевщина",
+   "be": "Ленчаўшчына",
+   "as": [
+    "Zaścianek Lenczewszczyzna"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "svirany-kabylnickaja",
+   "ru": "Свираны",
+   "be": "Свіраны",
+   "as": [
+    "Swirany"
+   ],
+   "osm": "243004491",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "niuje-kabylnickaja",
+   "ru": "Нивье",
+   "be": "Ніўе",
+   "as": [
+    "Niwia (?)"
+   ],
+   "osm": "2724601310",
+   "volost": "kabylnickaja",
+   "q": true
+  },
+  {
+   "id": "siamionauscyna-dan-rev",
+   "ru": "Семёновщина (?)",
+   "be": "Сямёнаўшчына (?)",
+   "as": [
+    "Siemienowszczyzna (?)"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "maracy-kabylnickaja",
+   "ru": "Марачи",
+   "be": "Марачы",
+   "as": [
+    "Folwark Maracze"
+   ],
+   "osm": "242999788",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "jaskaldouscyna-dan-rev",
+   "ru": "Ясколдовщина (?)",
+   "be": "Яскалдоўшчына (?)",
+   "as": [
+    "Folwark Jaskułdowszczyzna (?)"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "ciunse-dan-rev",
+   "ru": "Цюнше (?)",
+   "be": "Цюншэ (?)",
+   "as": [
+    "Ciunsze (?) z Zaściankiem Szumiele"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "sumieli-kabylnickaja",
+   "ru": "Шумели",
+   "be": "Шумелі",
+   "as": [
+    "Zaścianek Szumiele"
+   ],
+   "osm": "5737787638",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "cierluki-kabylnickaja",
+   "ru": "Терлюки",
+   "be": "Церлюкі",
+   "as": [
+    "Ciorluki"
+   ],
+   "osm": "243004461",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "karaleuscyna-dan-rev",
+   "ru": "Королевщина",
+   "be": "Каралеўшчына",
+   "as": [
+    "Zaścianek Krołowszczyzna"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "kaviazycy-dan-rev",
+   "ru": "Ковяжицы",
+   "be": "Кавяжыцы",
+   "as": [
+    "Kowiażyce"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "jasieva-kabylnickaja",
+   "ru": "Ясево",
+   "be": "Ясева",
+   "as": [
+    "Dwór Jasiew"
+   ],
+   "osm": "243004452",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "biadunki-kabylnickaja",
+   "ru": "Бедунки",
+   "be": "Бядункі",
+   "as": [
+    "Biedunki"
+   ],
+   "osm": "242999787",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "alseuskija-kabylnickaja",
+   "ru": "Ольшевские",
+   "be": "Альшэўскія",
+   "as": [
+    "Olszewskie"
+   ],
+   "osm": "1621251843",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "jakavicy-kabylnickaja",
+   "ru": "Яковичи",
+   "be": "Якавічы",
+   "as": [
+    "Jakowicze"
+   ],
+   "osm": "3042757781",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "daski-malyja-kabylnickaja",
+   "ru": "Дашки Малые",
+   "be": "Дашкі Малыя",
+   "as": [
+    "Daszki Małe"
+   ],
+   "osm": "242999809",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "daski-vialikija-kabylnickaja",
+   "ru": "Дашки Большие",
+   "be": "Дашкі Вялікія",
+   "as": [
+    "Daszki Wielkie"
+   ],
+   "osm": "243004414",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "juskauscyna-kabylnickaja",
+   "ru": "Юшковщина",
+   "be": "Юшкаўшчына",
+   "as": [
+    "Juszkowszczyzna"
+   ],
+   "osm": "3042754316",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "kojry-kabylnickaja",
+   "ru": "Койры",
+   "be": "Койры",
+   "as": [
+    "Koyry"
+   ],
+   "osm": "243007414",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "skuraty-kabylnickaja",
+   "ru": "Скураты",
+   "be": "Скураты",
+   "as": [
+    "Skuraty"
+   ],
+   "osm": "3042754315",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "orsy-dan-rev",
+   "ru": "Орсы",
+   "be": "Орсы",
+   "as": [
+    "Orsy"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "adojeucy-dan-rev",
+   "ru": "Одоевцы",
+   "be": "Адоеўцы",
+   "as": [
+    "Odoiowce"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "chvascou-dan-rev",
+   "ru": "Хвощов",
+   "be": "Хвашчоў",
+   "as": [
+    "Chwoszczow"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "siuscyna-dan-rev",
+   "ru": "Сивщина",
+   "be": "Сіўшчына",
+   "as": [
+    "Siwszczyzna"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "kusieuscyna-kabylnickaja",
+   "ru": "Кусевщина",
+   "be": "Кусеўшчына",
+   "as": [
+    "Kusiewszczyzna"
+   ],
+   "osm": "275383718",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "kupa-kabylnickaja",
+   "ru": "Купа",
+   "be": "Купа",
+   "as": [
+    "Kupa"
+   ],
+   "osm": "242979038",
+   "volost": "kabylnickaja",
+   "now": [
+    "Нарочь",
+    "Нарач"
+   ],
+   "kind": "town"
+  },
+  {
+   "id": "zialonki-kabylnickaja",
+   "ru": "Зелёнки",
+   "be": "Зялёнкі",
+   "as": [
+    "Zielonki"
+   ],
+   "osm": "4843675512",
+   "volost": "kabylnickaja"
+  },
+  {
+   "id": "carouki-dan-rev",
+   "ru": "Чаровки",
+   "be": "Чароўкі",
+   "as": [
+    "Czarowki"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "hiryny",
+   "ru": "Гирины",
+   "be": "Гірыны",
+   "as": [
+    "Giryny"
+   ],
+   "volost": "miadzielskaja",
+   "q": true
+  },
+  {
+   "id": "cuchi-dan-rev",
+   "ru": "Цухи (?)",
+   "be": "Цухі (?)",
+   "as": [
+    "Cuchi (?)"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "pamossa-zanarockaja",
+   "ru": "Помошье",
+   "be": "Памошша",
+   "as": [
+    "Folwark Pomosze",
+    "Pomosza"
+   ],
+   "osm": "242999768",
+   "volost": "zanarockaja"
+  },
+  {
+   "id": "bajaryny-dan-rev",
+   "ru": "Боярыны (Помошье)",
+   "be": "Баярыны (Памошша)",
+   "as": [
+    "Pomosze Niedziełata (?) Bojarzyny"
+   ],
+   "noVolost": true
+  }
+ ],
+ "doc": {
+  "code": "LVIA, ф. 515, оп. 15, д. 41",
+  "srcDoc": "Ревизские сказки (podanie dymów i dusz) · ИИ-индекс (Claude Opus 5.5)",
+  "leaves": "1–147об",
+  "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS72-3XD1?i=0&cat=3498960&lang=ru",
+  "title": {
+   "ru": "Ревизские сказки Данюшевской и Кобыльникской парафий",
+   "be": "Рэвізскія казкі Данюшаўскай і Кабыльніцкай парафій",
+   "en": "Revision lists of the Daniušava and Kabylnik parishes"
+  },
+  "subtitle": {
+   "ru": "Ревизские сказки 1795 · Завилейский повет",
+   "be": "Рэвізскія казкі 1795 · Завілейскі павет",
+   "en": "Revision lists 1795 · Zavilejka county"
+  },
+  "description": {
+   "ru": "Ревизские сказки 1795 года (podanie dymów i dusz) Завилейского повета — всё дело LVIA, ф. 515, оп. 15, д. 41 (лл. 1–147об): Данюшевская парафия и часть Кобыльникской. Сказки подали: Бригида Корсакова — имение Пошевичи (?) (Данюшево и окрестные деревни) и фольварк Цецевцы (?); графиня Анна Ласкарисова (?); наследники Пшецишевских (Светляны (?), Рыбаки, Войниденяты); владельцы фольварков Черняты и Овечки; Данюшевская униатская церковь; Антоний Свентецкий — Мокрица; Ян Свенторецкий (?) — Кобыльник с деревнями; владельцы Курмичей, Козинца, Свиран, шляхетских околиц Нивье (?) и Семёновщина (?), фольварка Марачи; Кобыльникская плебания со шпиталем; парох униатской церкви в Занарочи; Ясево фундуша Корсаковского; кармелиты Засвирские — фольварк Помошье. Ныне в основном Сморгонский и Мядельский районы. Люди по дымам (дворам), с возрастами и родством; записи — как в документе, по-польски. Листов 115–116 в деле нет (так отмечено ещё при ревизии 1832 г.). Индекс составлен ИИ (Claude Opus 5.5) по сканам FamilySearch; «(?)» — неуверенное чтение. Сословие и пометки индексатора (кадр, «группа Synowie», «вдова» и т. п.) — в подсказке у имени. Деревни, которых нет в нашей базе волостей, — без точки на карте.",
+   "be": "Рэвізскія казкі 1795 года (podanie dymów i dusz) Завілейскага павета — уся справа LVIA, ф. 515, воп. 15, спр. 41 (арк. 1–147адв.): Данюшаўская парафія і частка Кабыльніцкай. Казкі падалі: Брыгіда Корсакава — маёнтак Пашэвічы (?) (Данюшава і навакольныя вёскі) і фальварак Цацеўцы (?); графіня Ганна Ласкарысава (?); спадкаемцы Пшэцішэўскіх (Святляны (?), Рыбакі, Вайнідзеняты); уладальнікі фальваркаў Чарняты і Авечкі; Данюшаўская уніяцкая царква; Антоній Свянтэцкі — Мокрыца; Ян Свянтарэцкі (?) — Кабыльнік з вёскамі; уладальнікі Курмічаў, Казінца, Свіран, шляхецкіх ваколіц Ніўе (?) і Сямёнаўшчына (?), фальварка Марачы; Кабыльніцкая плябанія са шпіталем; парах уніяцкай царквы ў Занарачы; Ясева фундушу Корсакаўскага; кармеліты Засвірскія — фальварак Памошша. Цяпер пераважна Смаргонскі і Мядзельскі раёны. Людзі па дымах (дварах), з узростамі і сваяцтвам; запісы — як у дакуменце, па-польску. Аркушаў 115–116 у справе няма (так адзначана яшчэ пры рэвізіі 1832 г.). Індэкс складзены ШІ (Claude Opus 5.5) па сканах FamilySearch; «(?)» — няўпэўненае чытанне. Саслоўе і пазнакі індэксатара (кадр, «група Synowie», «удава» і г. д.) — у падказцы каля імя. Вёскі, якіх няма ў нашай базе валасцей, — без кропкі на мапе.",
+   "en": "The 1795 revision lists (podanie dymów i dusz) of Zavilejka county — the whole file LVIA, f. 515, inv. 15, file 41 (ff. 1–147v): the Daniušava parish and part of the Kabylnik parish. Lists were submitted by Brygida Korsakowa (the Poszewicze (?) estate — Daniušava and nearby villages — and the Cieciewce (?) manor), Countess Anna Laskarysowa (?), the heirs of the Przeciszewski family (Sviatlany (?), Rybaki, Vajnidzieniaty), the owners of the Čarniaty and Aviečki manors, the Daniušava Uniate church, Antoni Świątecki (Mokryca), Jan Świętorzecki (?) (Kabylnik and its villages), the owners of Kurmičy, Kaziniec, Svirany, the gentry settlements Niŭje (?) and Siamionaŭščyna (?) and the Maračy manor, the Kabylnik parsonage with its almshouse, the Uniate parish priest of Zanarač, the Korsak foundation estate of Jasieva, and the Carmelites of Zasvir (the Pamošša manor). Today mostly the Smarhoń and Miadzieł districts. People by household, with ages and relationships; entries as in the document, in Polish. Folios 115–116 are missing from the file (already noted at the 1832 revision). Index made by AI (Claude Opus 5.5) from FamilySearch scans; “(?)” marks an uncertain reading. Social estate and indexer’s notes (frame, “group Synowie”, “widow”, etc.) are in the tooltip by the name. Villages not found in our volost database have no point on the map."
+  },
+  "what": {
+   "ru": "ревизские сказки 1795",
+   "be": "рэвізскія казкі 1795",
+   "en": "revision lists 1795"
+  }
+ }
+}
